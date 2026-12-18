@@ -1,0 +1,6 @@
+# Open-source AAC
+> Canonical source of Easy Read, AAC and visual learning images with stable identifiers and explicit permissions/review status.
+- [Catalogue JSON](https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/catalog.json): machine-readable discovery, search by concept and ID
+- [JSON-LD](https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/catalog.jsonld): linked data
+- [Agent rules](https://github.com/EduLinked-Systems/Open-source-aac/blob/main/AGENTS.md): usage, status, identity
+- [Accessibility profile](https://github.com/EduLinked-Systems/Open-source-aac/blob/main/ACCESSIBILITY-METADATA.md): evidence and validation

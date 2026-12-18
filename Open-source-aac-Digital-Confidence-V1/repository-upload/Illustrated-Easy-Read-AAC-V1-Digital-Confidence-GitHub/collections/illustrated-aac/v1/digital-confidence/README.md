@@ -1,0 +1,2 @@
+# Digital Confidence — illustrated Easy Read AAC V1
+Co-branded EduLinked × EduPsyched. 139 unique assets, including two reference illustration sheets (not single AAC icons). Embedded PNG XMP and JSON metadata retain original compressed pixel data; original filenames and checksums in the crosswalk. Rights, accessibility validation and release status are explicit; do not treat candidates as approved. Search the repository root catalogue, not filenames alone.

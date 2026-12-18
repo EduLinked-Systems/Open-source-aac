@@ -1,0 +1,12 @@
+retained_filename,removed_duplicate_filename,sha256,review_note
+edulinked_icon_start_here.png,"ChatGPT Image Jun 7, 2026, 10_09_38 AM.png",850bff9c5118068f599d7f89b42e2b31f74602badd21b10d694f012057abfabb,exact duplicate
+edulinked_icon_tablet.png,"ChatGPT Image Jun 7, 2026, 10_15_08 AM.png",9abff0976445f595b788f868f280b7007e26ee80cf03058f05481fd8ccd66aca,exact duplicate
+el-online-forms-things-needed-v01.png,"ChatGPT Image Jun 8, 2026, 11_41_14 AM.png",26a156acbc9f7a8be45cbca18e7f0705a57b817bb859efb5281be03870463928,exact duplicate
+el-online-forms-check-before-submit-v01.png,"ChatGPT Image Jun 8, 2026, 11_44_04 AM.png",accbf475129fb6eff5c41297d2d36f92ad080422d3bdbcade35630bdfed40447,exact duplicate
+el-online-safety-urgent-message-v01.png,"ChatGPT Image Jun 8, 2026, 12_22_57 PM.png",8182f7174bc6583311257f61869cf0d77745c90da58c59901e5fa1f63e7f2a94,exact duplicate
+el-accessibility-take-a-break-v01.png,el-accessibility-feel-stressed-v01.png,1550708d9dab0a7b5d6a85b2c97ad7e5b359a3f49504052f02a4f2bdb5f15509,conflicting semantic labels: review before indexing
+el-digital-confidence-getting-online-v01 (1).png,el-digital-confidence-start-here-v01.png,185cc8758708b1fd746dceee62db30aaa443cd5e29b6ab40b225ceeba42a005f,conflicting semantic labels: review before indexing
+el-digital-tools-devices-i-use-v01.png,el-digital-tools-devices-i-use-v01 (2).png,f56b97d2eaf66286f53bee62ff9eb1e53a6d093467f2ec508d4a9844f7040ca1,exact duplicate
+el-digital-tools-wifi-mobile-data-v01.png,el-digital-tools-wifi-mobile-data-v01 (2).png,40f2bbbf406228557c11113baeb22774b6332cd4b7da778e65b770513d40c619,exact duplicate
+el-online-safety-check-before-sharing-v01 (1).png,el-online-safety-urgent-message-v01 (2).png,91054fb4207181d7a41637477412b49c97b0fb7b48d7fad59446712994bf9ff2,conflicting semantic labels: review before indexing
+el-online-safety-check-before-sharing-v01 (2).png,el-online-safety-urgent-message-v01 (1).png,9218d041e9d0cffadbccc98c9ddaeaa930933ddde37a706d7b12a78c9c1c8ba8,conflicting semantic labels: review before indexing
