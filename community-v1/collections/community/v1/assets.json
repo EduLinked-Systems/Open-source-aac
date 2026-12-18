@@ -1,0 +1,2133 @@
+{
+  "schema_version": "2.0.0",
+  "collection_id": "EL-REALISTIC-EASY-READ-V1-COMMUNITY-ACCESS-PARTICIPATION",
+  "collection_name": "Community Access & Participation — Realistic Easy Read V1",
+  "co_brands": [
+    "EduLinked",
+    "EduPsyched"
+  ],
+  "assets": [
+    {
+      "id": "EL-ER-ACCESS-AAC-Choice-v01",
+      "version": "1.0.0",
+      "collection_id": "EL-REALISTIC-EASY-READ-V1-COMMUNITY-ACCESS-PARTICIPATION",
+      "title": "Choose AAC",
+      "canonical_filename": "EL-ER-ACCESS-AAC-Choice-v01.png",
+      "path": "collections/community/v1/images/EL-ER-ACCESS-AAC-Choice-v01.png",
+      "repo_path": "collections/community/v1/images/EL-ER-ACCESS-AAC-Choice-v01.png",
+      "primary_concept": "Choose AAC",
+      "plain_language_label": "Choose AAC",
+      "alt_text": "A participant points to a picture communication board while two people watch.",
+      "description": "A participant points to a picture communication board while two people watch.",
+      "easy_read_purpose": "Choose AAC",
+      "topic": "community-access-participation",
+      "subtopic": "communication and access choices",
+      "classification": [
+        "Easy Read",
+        "AAC visual learning support",
+        "Community accessibility"
+      ],
+      "asset_type": "realistic visual learning support",
+      "symbol_type": "realistic visual support",
+      "synonyms": [
+        "AAC",
+        "communication board",
+        "picture choice",
+        "communicate without speech"
+      ],
+      "keywords": [
+        "AAC",
+        "Choose AAC",
+        "Easy Read",
+        "communicate without speech",
+        "communication board",
+        "community access",
+        "disability inclusion",
+        "participation",
+        "picture choice"
+      ],
+      "language": "en-AU",
+      "co_brands": [
+        "EduLinked",
+        "EduPsyched"
+      ],
+      "branding_relationship": "co-branded collection presentation; legal ownership not inferred",
+      "copyright_holder": "NOASSERTION",
+      "licence": "NOASSERTION",
+      "licence_status": "pending-rights-verification",
+      "release_status": "candidate; rights and learner validation pending",
+      "source": "User-supplied EDULINKED EASY READ ACCESSIBILITY IMAGERY.zip",
+      "source_filenames": [
+        "EL-ER-ACCESS-AAC-Choice-v01.png"
+      ],
+      "original_filename": "EL-ER-ACCESS-AAC-Choice-v01.png",
+      "original_sha256": "b6064656ab9c9970d5dfb672ae1baeab5cd3669b734c7299fbdcc8f947fe9b25",
+      "media_type": "image/png",
+      "width_px": 1448,
+      "height_px": 1086,
+      "transparent_alpha": false,
+      "communication_function": [
+        "choose"
+      ],
+      "communication_function_status": "candidate based on source label and visual inspection",
+      "accessibility_review": "thumbnail visually inspected; learner validation pending",
+      "semantic_review_required": false,
+      "cognitive_accessibility_status": "not formally assessed",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "legibility_tests": [],
+      "visual_complexity": "not formally rated",
+      "use_constraints": [
+        "Use with plain-language labels; not validated for unlabelled AAC communication."
+      ],
+      "potential_learning_applications": [
+        "community programmes",
+        "accessible events",
+        "libraries",
+        "workshops",
+        "Assistive Access Curriculum Packs"
+      ],
+      "learning_outcomes_verified": false,
+      "related_asset_ids": [],
+      "related_concepts": [],
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/community/v1/images/EL-ER-ACCESS-AAC-Choice-v01.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/images/EL-ER-ACCESS-AAC-Choice-v01.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/assets.json",
+      "retrieval_status": "staged_not_uploaded",
+      "legacy_aliases_searchable": false,
+      "sha256": "b9de41fa78873c14e6b1c956d0ece0f73fcc7d7c3789364d80fca81c5c7420ef"
+    },
+    {
+      "id": "EL-ER-ACCESS-Ask-for-More-Time-v01",
+      "version": "1.0.0",
+      "collection_id": "EL-REALISTIC-EASY-READ-V1-COMMUNITY-ACCESS-PARTICIPATION",
+      "title": "Ask for more time",
+      "canonical_filename": "EL-ER-ACCESS-Ask-for-More-Time-v01.png",
+      "path": "collections/community/v1/images/EL-ER-ACCESS-Ask-for-More-Time-v01.png",
+      "repo_path": "collections/community/v1/images/EL-ER-ACCESS-Ask-for-More-Time-v01.png",
+      "primary_concept": "Ask for more time",
+      "plain_language_label": "Ask for more time",
+      "alt_text": "A participant gestures towards a printed resource while another person listens.",
+      "description": "A participant gestures towards a printed resource while another person listens.",
+      "easy_read_purpose": "Ask for more time",
+      "topic": "community-access-participation",
+      "subtopic": "communication and access choices",
+      "classification": [
+        "Easy Read",
+        "AAC visual learning support",
+        "Community accessibility"
+      ],
+      "asset_type": "realistic visual learning support",
+      "symbol_type": "realistic visual support",
+      "synonyms": [
+        "need more time",
+        "please wait",
+        "more time to respond",
+        "processing time"
+      ],
+      "keywords": [
+        "AAC",
+        "Ask for more time",
+        "Easy Read",
+        "community access",
+        "disability inclusion",
+        "more time to respond",
+        "need more time",
+        "participation",
+        "please wait",
+        "processing time"
+      ],
+      "language": "en-AU",
+      "co_brands": [
+        "EduLinked",
+        "EduPsyched"
+      ],
+      "branding_relationship": "co-branded collection presentation; legal ownership not inferred",
+      "copyright_holder": "NOASSERTION",
+      "licence": "NOASSERTION",
+      "licence_status": "pending-rights-verification",
+      "release_status": "candidate; rights and learner validation pending",
+      "source": "User-supplied EDULINKED EASY READ ACCESSIBILITY IMAGERY.zip",
+      "source_filenames": [
+        "EL-ER-ACCESS-Ask-for-More-Time-v01 (1).png",
+        "EL-ER-ACCESS-Ask-for-More-Time-v01.png"
+      ],
+      "original_filename": "EL-ER-ACCESS-Ask-for-More-Time-v01.png",
+      "original_sha256": "67c2f03b8fe71d3a99ba80c21eb0f0c982a9eecd243cb670c22672cac7b6cedf",
+      "media_type": "image/png",
+      "width_px": 1448,
+      "height_px": 1086,
+      "transparent_alpha": false,
+      "communication_function": [
+        "request"
+      ],
+      "communication_function_status": "candidate based on source label and visual inspection",
+      "accessibility_review": "thumbnail visually inspected; semantic review required",
+      "semantic_review_required": true,
+      "cognitive_accessibility_status": "not formally assessed",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "legibility_tests": [],
+      "visual_complexity": "not formally rated",
+      "use_constraints": [
+        "Use with plain-language labels; not validated for unlabelled AAC communication."
+      ],
+      "potential_learning_applications": [
+        "community programmes",
+        "accessible events",
+        "libraries",
+        "workshops",
+        "Assistive Access Curriculum Packs"
+      ],
+      "learning_outcomes_verified": false,
+      "related_asset_ids": [
+        "EL-ER-ACCESS-More-Time-v01"
+      ],
+      "related_concepts": [],
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/community/v1/images/EL-ER-ACCESS-Ask-for-More-Time-v01.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/images/EL-ER-ACCESS-Ask-for-More-Time-v01.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/assets.json",
+      "retrieval_status": "staged_not_uploaded",
+      "legacy_aliases_searchable": false,
+      "sha256": "a959dddf57d1e580d6894f3da0df7303b8354d348e6709450d0ba3d224e23e2a"
+    },
+    {
+      "id": "EL-ER-ACCESS-Auslan-Choice-v01",
+      "version": "1.0.0",
+      "collection_id": "EL-REALISTIC-EASY-READ-V1-COMMUNITY-ACCESS-PARTICIPATION",
+      "title": "Choose Auslan",
+      "canonical_filename": "EL-ER-ACCESS-Auslan-Choice-v01.png",
+      "path": "collections/community/v1/images/EL-ER-ACCESS-Auslan-Choice-v01.png",
+      "repo_path": "collections/community/v1/images/EL-ER-ACCESS-Auslan-Choice-v01.png",
+      "primary_concept": "Choose Auslan",
+      "plain_language_label": "Choose Auslan",
+      "alt_text": "A participant views a person signing on a laptop screen.",
+      "description": "A participant views a person signing on a laptop screen.",
+      "easy_read_purpose": "Choose Auslan",
+      "topic": "community-access-participation",
+      "subtopic": "communication and access choices",
+      "classification": [
+        "Easy Read",
+        "AAC visual learning support",
+        "Community accessibility"
+      ],
+      "asset_type": "realistic visual learning support",
+      "symbol_type": "realistic visual support",
+      "synonyms": [
+        "Australian Sign Language",
+        "sign language",
+        "interpreter",
+        "Auslan access"
+      ],
+      "keywords": [
+        "AAC",
+        "Auslan access",
+        "Australian Sign Language",
+        "Choose Auslan",
+        "Easy Read",
+        "community access",
+        "disability inclusion",
+        "interpreter",
+        "participation",
+        "sign language"
+      ],
+      "language": "en-AU",
+      "co_brands": [
+        "EduLinked",
+        "EduPsyched"
+      ],
+      "branding_relationship": "co-branded collection presentation; legal ownership not inferred",
+      "copyright_holder": "NOASSERTION",
+      "licence": "NOASSERTION",
+      "licence_status": "pending-rights-verification",
+      "release_status": "candidate; rights and learner validation pending",
+      "source": "User-supplied EDULINKED EASY READ ACCESSIBILITY IMAGERY.zip",
+      "source_filenames": [
+        "EL-ER-ACCESS-Auslan-Choice-v01 (1).png",
+        "EL-ER-ACCESS-Auslan-Choice-v01.png"
+      ],
+      "original_filename": "EL-ER-ACCESS-Auslan-Choice-v01.png",
+      "original_sha256": "bf422546b453f9393c4ca9bd83ecef8f803d0274ed5c400f739143f8746b2515",
+      "media_type": "image/png",
+      "width_px": 1448,
+      "height_px": 1086,
+      "transparent_alpha": false,
+      "communication_function": [
+        "choose"
+      ],
+      "communication_function_status": "candidate based on source label and visual inspection",
+      "accessibility_review": "thumbnail visually inspected; semantic review required",
+      "semantic_review_required": true,
+      "cognitive_accessibility_status": "not formally assessed",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "legibility_tests": [],
+      "visual_complexity": "not formally rated",
+      "use_constraints": [
+        "Use with plain-language labels; not validated for unlabelled AAC communication.",
+        "Do not treat signing depiction as verified Auslan instruction."
+      ],
+      "potential_learning_applications": [
+        "community programmes",
+        "accessible events",
+        "libraries",
+        "workshops",
+        "Assistive Access Curriculum Packs"
+      ],
+      "learning_outcomes_verified": false,
+      "related_asset_ids": [],
+      "related_concepts": [],
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/community/v1/images/EL-ER-ACCESS-Auslan-Choice-v01.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/images/EL-ER-ACCESS-Auslan-Choice-v01.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/assets.json",
+      "retrieval_status": "staged_not_uploaded",
+      "legacy_aliases_searchable": false,
+      "sha256": "6c64251bc4e8750b8bef1872ae4803c7aecee5b766ba682113bbf81bac09aaef"
+    },
+    {
+      "id": "EL-ER-ACCESS-Break-Before-Continuing-v01",
+      "version": "1.0.0",
+      "collection_id": "EL-REALISTIC-EASY-READ-V1-COMMUNITY-ACCESS-PARTICIPATION",
+      "title": "Take a break before continuing",
+      "canonical_filename": "EL-ER-ACCESS-Break-Before-Continuing-v01.png",
+      "path": "collections/community/v1/images/EL-ER-ACCESS-Break-Before-Continuing-v01.png",
+      "repo_path": "collections/community/v1/images/EL-ER-ACCESS-Break-Before-Continuing-v01.png",
+      "primary_concept": "Take a break before continuing",
+      "plain_language_label": "Take a break before continuing",
+      "alt_text": "A participant drinks water beside printed learning materials.",
+      "description": "A participant drinks water beside printed learning materials.",
+      "easy_read_purpose": "Take a break before continuing",
+      "topic": "community-access-participation",
+      "subtopic": "communication and access choices",
+      "classification": [
+        "Easy Read",
+        "AAC visual learning support",
+        "Community accessibility"
+      ],
+      "asset_type": "realistic visual learning support",
+      "symbol_type": "realistic visual support",
+      "synonyms": [
+        "break",
+        "rest",
+        "pause",
+        "stop for a while"
+      ],
+      "keywords": [
+        "AAC",
+        "Easy Read",
+        "Take a break before continuing",
+        "break",
+        "community access",
+        "disability inclusion",
+        "participation",
+        "pause",
+        "rest",
+        "stop for a while"
+      ],
+      "language": "en-AU",
+      "co_brands": [
+        "EduLinked",
+        "EduPsyched"
+      ],
+      "branding_relationship": "co-branded collection presentation; legal ownership not inferred",
+      "copyright_holder": "NOASSERTION",
+      "licence": "NOASSERTION",
+      "licence_status": "pending-rights-verification",
+      "release_status": "candidate; rights and learner validation pending",
+      "source": "User-supplied EDULINKED EASY READ ACCESSIBILITY IMAGERY.zip",
+      "source_filenames": [
+        "EL-ER-ACCESS-Break-Before-Continuing-v01.png"
+      ],
+      "original_filename": "EL-ER-ACCESS-Break-Before-Continuing-v01.png",
+      "original_sha256": "a871cb08dbe084fcc572ce81e865ed35a3407f66e53e23d66fb61565d0697aa4",
+      "media_type": "image/png",
+      "width_px": 1448,
+      "height_px": 1086,
+      "transparent_alpha": false,
+      "communication_function": [
+        "request"
+      ],
+      "communication_function_status": "candidate based on source label and visual inspection",
+      "accessibility_review": "thumbnail visually inspected; learner validation pending",
+      "semantic_review_required": false,
+      "cognitive_accessibility_status": "not formally assessed",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "legibility_tests": [],
+      "visual_complexity": "not formally rated",
+      "use_constraints": [
+        "Use with plain-language labels; not validated for unlabelled AAC communication."
+      ],
+      "potential_learning_applications": [
+        "community programmes",
+        "accessible events",
+        "libraries",
+        "workshops",
+        "Assistive Access Curriculum Packs"
+      ],
+      "learning_outcomes_verified": false,
+      "related_asset_ids": [],
+      "related_concepts": [],
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/community/v1/images/EL-ER-ACCESS-Break-Before-Continuing-v01.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/images/EL-ER-ACCESS-Break-Before-Continuing-v01.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/assets.json",
+      "retrieval_status": "staged_not_uploaded",
+      "legacy_aliases_searchable": false,
+      "sha256": "92c18174fac553bc2c105e050a299be00db601d25609e6a8324de1c8c4b4cbcd"
+    },
+    {
+      "id": "EL-ER-ACCESS-Captions-v01",
+      "version": "1.0.0",
+      "collection_id": "EL-REALISTIC-EASY-READ-V1-COMMUNITY-ACCESS-PARTICIPATION",
+      "title": "Use captions",
+      "canonical_filename": "EL-ER-ACCESS-Captions-v01.png",
+      "path": "collections/community/v1/images/EL-ER-ACCESS-Captions-v01.png",
+      "repo_path": "collections/community/v1/images/EL-ER-ACCESS-Captions-v01.png",
+      "primary_concept": "Use captions",
+      "plain_language_label": "Use captions",
+      "alt_text": "A viewer watches a video with a caption bar on a laptop.",
+      "description": "A viewer watches a video with a caption bar on a laptop.",
+      "easy_read_purpose": "Use captions",
+      "topic": "community-access-participation",
+      "subtopic": "communication and access choices",
+      "classification": [
+        "Easy Read",
+        "AAC visual learning support",
+        "Community accessibility"
+      ],
+      "asset_type": "realistic visual learning support",
+      "symbol_type": "realistic visual support",
+      "synonyms": [
+        "closed captions",
+        "subtitles",
+        "captioned video",
+        "read speech"
+      ],
+      "keywords": [
+        "AAC",
+        "Easy Read",
+        "Use captions",
+        "captioned video",
+        "closed captions",
+        "community access",
+        "disability inclusion",
+        "participation",
+        "read speech",
+        "subtitles"
+      ],
+      "language": "en-AU",
+      "co_brands": [
+        "EduLinked",
+        "EduPsyched"
+      ],
+      "branding_relationship": "co-branded collection presentation; legal ownership not inferred",
+      "copyright_holder": "NOASSERTION",
+      "licence": "NOASSERTION",
+      "licence_status": "pending-rights-verification",
+      "release_status": "candidate; rights and learner validation pending",
+      "source": "User-supplied EDULINKED EASY READ ACCESSIBILITY IMAGERY.zip",
+      "source_filenames": [
+        "EL-ER-ACCESS-Captions-v01.png"
+      ],
+      "original_filename": "EL-ER-ACCESS-Captions-v01.png",
+      "original_sha256": "42a0415e040697a97644a1d3a1a6ed51544834d6ef6e0e2a96cfe386afe00b34",
+      "media_type": "image/png",
+      "width_px": 1448,
+      "height_px": 1086,
+      "transparent_alpha": false,
+      "communication_function": [
+        "choose"
+      ],
+      "communication_function_status": "candidate based on source label and visual inspection",
+      "accessibility_review": "thumbnail visually inspected; learner validation pending",
+      "semantic_review_required": false,
+      "cognitive_accessibility_status": "not formally assessed",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "legibility_tests": [],
+      "visual_complexity": "not formally rated",
+      "use_constraints": [
+        "Use with plain-language labels; not validated for unlabelled AAC communication."
+      ],
+      "potential_learning_applications": [
+        "community programmes",
+        "accessible events",
+        "libraries",
+        "workshops",
+        "Assistive Access Curriculum Packs"
+      ],
+      "learning_outcomes_verified": false,
+      "related_asset_ids": [],
+      "related_concepts": [],
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/community/v1/images/EL-ER-ACCESS-Captions-v01.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/images/EL-ER-ACCESS-Captions-v01.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/assets.json",
+      "retrieval_status": "staged_not_uploaded",
+      "legacy_aliases_searchable": false,
+      "sha256": "efcbd4146c63dbad69f7f6a927e827031e24f466a973bf48748cbc10cac1ced7"
+    },
+    {
+      "id": "EL-ER-ACCESS-Check-Entrance-v01",
+      "version": "1.0.0",
+      "collection_id": "EL-REALISTIC-EASY-READ-V1-COMMUNITY-ACCESS-PARTICIPATION",
+      "title": "Check the entrance",
+      "canonical_filename": "EL-ER-ACCESS-Check-Entrance-v01.png",
+      "path": "collections/community/v1/images/EL-ER-ACCESS-Check-Entrance-v01.png",
+      "repo_path": "collections/community/v1/images/EL-ER-ACCESS-Check-Entrance-v01.png",
+      "primary_concept": "Check the entrance",
+      "plain_language_label": "Check the entrance",
+      "alt_text": "A person holding a document looks towards a building entrance.",
+      "description": "A person holding a document looks towards a building entrance.",
+      "easy_read_purpose": "Check the entrance",
+      "topic": "community-access-participation",
+      "subtopic": "communication and access choices",
+      "classification": [
+        "Easy Read",
+        "AAC visual learning support",
+        "Community accessibility"
+      ],
+      "asset_type": "realistic visual learning support",
+      "symbol_type": "realistic visual support",
+      "synonyms": [
+        "accessible entrance",
+        "check venue access",
+        "entry",
+        "doorway"
+      ],
+      "keywords": [
+        "AAC",
+        "Check the entrance",
+        "Easy Read",
+        "accessible entrance",
+        "check venue access",
+        "community access",
+        "disability inclusion",
+        "doorway",
+        "entry",
+        "participation"
+      ],
+      "language": "en-AU",
+      "co_brands": [
+        "EduLinked",
+        "EduPsyched"
+      ],
+      "branding_relationship": "co-branded collection presentation; legal ownership not inferred",
+      "copyright_holder": "NOASSERTION",
+      "licence": "NOASSERTION",
+      "licence_status": "pending-rights-verification",
+      "release_status": "candidate; rights and learner validation pending",
+      "source": "User-supplied EDULINKED EASY READ ACCESSIBILITY IMAGERY.zip",
+      "source_filenames": [
+        "EL-ER-ACCESS-Check-Entrance-v01 (1).png",
+        "EL-ER-ACCESS-Check-Entrance-v01.png"
+      ],
+      "original_filename": "EL-ER-ACCESS-Check-Entrance-v01.png",
+      "original_sha256": "ea0cbcc5a38a33806f4b77a7937e4acf51f8efdf386ecb76a47d67c04f2197fe",
+      "media_type": "image/png",
+      "width_px": 1448,
+      "height_px": 1086,
+      "transparent_alpha": false,
+      "communication_function": [
+        "navigate"
+      ],
+      "communication_function_status": "candidate based on source label and visual inspection",
+      "accessibility_review": "thumbnail visually inspected; learner validation pending",
+      "semantic_review_required": false,
+      "cognitive_accessibility_status": "not formally assessed",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "legibility_tests": [],
+      "visual_complexity": "not formally rated",
+      "use_constraints": [
+        "Use with plain-language labels; not validated for unlabelled AAC communication."
+      ],
+      "potential_learning_applications": [
+        "community programmes",
+        "accessible events",
+        "libraries",
+        "workshops",
+        "Assistive Access Curriculum Packs"
+      ],
+      "learning_outcomes_verified": false,
+      "related_asset_ids": [],
+      "related_concepts": [],
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/community/v1/images/EL-ER-ACCESS-Check-Entrance-v01.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/images/EL-ER-ACCESS-Check-Entrance-v01.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/assets.json",
+      "retrieval_status": "staged_not_uploaded",
+      "legacy_aliases_searchable": false,
+      "sha256": "ecd3f13592968829dcfe497efe408edaff7c4f3ee6aa1d2a1ecf6caa7dfa4636"
+    },
+    {
+      "id": "EL-ER-ACCESS-Choose-Communication-Method-v01",
+      "version": "1.0.0",
+      "collection_id": "EL-REALISTIC-EASY-READ-V1-COMMUNITY-ACCESS-PARTICIPATION",
+      "title": "Choose how to communicate",
+      "canonical_filename": "EL-ER-ACCESS-Choose-Communication-Method-v01.png",
+      "path": "collections/community/v1/images/EL-ER-ACCESS-Choose-Communication-Method-v01.png",
+      "repo_path": "collections/community/v1/images/EL-ER-ACCESS-Choose-Communication-Method-v01.png",
+      "primary_concept": "Choose how to communicate",
+      "plain_language_label": "Choose how to communicate",
+      "alt_text": "A participant has a pen, paper and picture communication tablet at a table with a partner.",
+      "description": "A participant has a pen, paper and picture communication tablet at a table with a partner.",
+      "easy_read_purpose": "Choose how to communicate",
+      "topic": "community-access-participation",
+      "subtopic": "communication and access choices",
+      "classification": [
+        "Easy Read",
+        "AAC visual learning support",
+        "Community accessibility"
+      ],
+      "asset_type": "realistic visual learning support",
+      "symbol_type": "realistic visual support",
+      "synonyms": [
+        "communication method",
+        "AAC",
+        "writing",
+        "communication choice"
+      ],
+      "keywords": [
+        "AAC",
+        "Choose how to communicate",
+        "Easy Read",
+        "communication choice",
+        "communication method",
+        "community access",
+        "disability inclusion",
+        "participation",
+        "writing"
+      ],
+      "language": "en-AU",
+      "co_brands": [
+        "EduLinked",
+        "EduPsyched"
+      ],
+      "branding_relationship": "co-branded collection presentation; legal ownership not inferred",
+      "copyright_holder": "NOASSERTION",
+      "licence": "NOASSERTION",
+      "licence_status": "pending-rights-verification",
+      "release_status": "candidate; rights and learner validation pending",
+      "source": "User-supplied EDULINKED EASY READ ACCESSIBILITY IMAGERY.zip",
+      "source_filenames": [
+        "EL-ER-ACCESS-Choose-Communication-Method-v01.png"
+      ],
+      "original_filename": "EL-ER-ACCESS-Choose-Communication-Method-v01.png",
+      "original_sha256": "fb14008351154a2dfda71225b74959483fcf733f5e45be65a99151f9551420b0",
+      "media_type": "image/png",
+      "width_px": 1448,
+      "height_px": 1086,
+      "transparent_alpha": false,
+      "communication_function": [
+        "choose"
+      ],
+      "communication_function_status": "candidate based on source label and visual inspection",
+      "accessibility_review": "thumbnail visually inspected; learner validation pending",
+      "semantic_review_required": false,
+      "cognitive_accessibility_status": "not formally assessed",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "legibility_tests": [],
+      "visual_complexity": "not formally rated",
+      "use_constraints": [
+        "Use with plain-language labels; not validated for unlabelled AAC communication."
+      ],
+      "potential_learning_applications": [
+        "community programmes",
+        "accessible events",
+        "libraries",
+        "workshops",
+        "Assistive Access Curriculum Packs"
+      ],
+      "learning_outcomes_verified": false,
+      "related_asset_ids": [],
+      "related_concepts": [],
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/community/v1/images/EL-ER-ACCESS-Choose-Communication-Method-v01.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/images/EL-ER-ACCESS-Choose-Communication-Method-v01.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/assets.json",
+      "retrieval_status": "staged_not_uploaded",
+      "legacy_aliases_searchable": false,
+      "sha256": "afd54780f6e4a8f64844288ef368eaa00166cd6ac0078b95a3fcb5b36a0011ad"
+    },
+    {
+      "id": "EL-ER-ACCESS-Choose-Seating-v01",
+      "version": "1.0.0",
+      "collection_id": "EL-REALISTIC-EASY-READ-V1-COMMUNITY-ACCESS-PARTICIPATION",
+      "title": "Choose where to sit",
+      "canonical_filename": "EL-ER-ACCESS-Choose-Seating-v01.png",
+      "path": "collections/community/v1/images/EL-ER-ACCESS-Choose-Seating-v01.png",
+      "repo_path": "collections/community/v1/images/EL-ER-ACCESS-Choose-Seating-v01.png",
+      "primary_concept": "Choose where to sit",
+      "plain_language_label": "Choose where to sit",
+      "alt_text": "A participant stands beside a chair and places a booklet on a table.",
+      "description": "A participant stands beside a chair and places a booklet on a table.",
+      "easy_read_purpose": "Choose where to sit",
+      "topic": "community-access-participation",
+      "subtopic": "communication and access choices",
+      "classification": [
+        "Easy Read",
+        "AAC visual learning support",
+        "Community accessibility"
+      ],
+      "asset_type": "realistic visual learning support",
+      "symbol_type": "realistic visual support",
+      "synonyms": [
+        "seating choice",
+        "choose a seat",
+        "accessible seating",
+        "where to sit"
+      ],
+      "keywords": [
+        "AAC",
+        "Choose where to sit",
+        "Easy Read",
+        "accessible seating",
+        "choose a seat",
+        "community access",
+        "disability inclusion",
+        "participation",
+        "seating choice",
+        "where to sit"
+      ],
+      "language": "en-AU",
+      "co_brands": [
+        "EduLinked",
+        "EduPsyched"
+      ],
+      "branding_relationship": "co-branded collection presentation; legal ownership not inferred",
+      "copyright_holder": "NOASSERTION",
+      "licence": "NOASSERTION",
+      "licence_status": "pending-rights-verification",
+      "release_status": "candidate; rights and learner validation pending",
+      "source": "User-supplied EDULINKED EASY READ ACCESSIBILITY IMAGERY.zip",
+      "source_filenames": [
+        "EL-ER-ACCESS-Choose-Seating-v01.png"
+      ],
+      "original_filename": "EL-ER-ACCESS-Choose-Seating-v01.png",
+      "original_sha256": "31628578eed64b8a61a1dfe70984e5c82c3ffbd019b6dfeda82cdb97bdb35d5b",
+      "media_type": "image/png",
+      "width_px": 1448,
+      "height_px": 1086,
+      "transparent_alpha": false,
+      "communication_function": [
+        "choose"
+      ],
+      "communication_function_status": "candidate based on source label and visual inspection",
+      "accessibility_review": "thumbnail visually inspected; learner validation pending",
+      "semantic_review_required": false,
+      "cognitive_accessibility_status": "not formally assessed",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "legibility_tests": [],
+      "visual_complexity": "not formally rated",
+      "use_constraints": [
+        "Use with plain-language labels; not validated for unlabelled AAC communication."
+      ],
+      "potential_learning_applications": [
+        "community programmes",
+        "accessible events",
+        "libraries",
+        "workshops",
+        "Assistive Access Curriculum Packs"
+      ],
+      "learning_outcomes_verified": false,
+      "related_asset_ids": [],
+      "related_concepts": [],
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/community/v1/images/EL-ER-ACCESS-Choose-Seating-v01.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/images/EL-ER-ACCESS-Choose-Seating-v01.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/assets.json",
+      "retrieval_status": "staged_not_uploaded",
+      "legacy_aliases_searchable": false,
+      "sha256": "94a147a99747c04940041235306db8a03a45f94e8456b54e4da9b1780996aad7"
+    },
+    {
+      "id": "EL-ER-ACCESS-Choose-Support-Person-v01",
+      "version": "1.0.0",
+      "collection_id": "EL-REALISTIC-EASY-READ-V1-COMMUNITY-ACCESS-PARTICIPATION",
+      "title": "Choose a support person",
+      "canonical_filename": "EL-ER-ACCESS-Choose-Support-Person-v01.png",
+      "path": "collections/community/v1/images/EL-ER-ACCESS-Choose-Support-Person-v01.png",
+      "repo_path": "collections/community/v1/images/EL-ER-ACCESS-Choose-Support-Person-v01.png",
+      "primary_concept": "Choose a support person",
+      "plain_language_label": "Choose a support person",
+      "alt_text": "Two people look at a printed resource together.",
+      "description": "Two people look at a printed resource together.",
+      "easy_read_purpose": "Choose a support person",
+      "topic": "community-access-participation",
+      "subtopic": "communication and access choices",
+      "classification": [
+        "Easy Read",
+        "AAC visual learning support",
+        "Community accessibility"
+      ],
+      "asset_type": "realistic visual learning support",
+      "symbol_type": "realistic visual support",
+      "synonyms": [
+        "support person",
+        "choose my supporter",
+        "communication partner",
+        "companion"
+      ],
+      "keywords": [
+        "AAC",
+        "Choose a support person",
+        "Easy Read",
+        "choose my supporter",
+        "communication partner",
+        "community access",
+        "companion",
+        "disability inclusion",
+        "participation",
+        "support person"
+      ],
+      "language": "en-AU",
+      "co_brands": [
+        "EduLinked",
+        "EduPsyched"
+      ],
+      "branding_relationship": "co-branded collection presentation; legal ownership not inferred",
+      "copyright_holder": "NOASSERTION",
+      "licence": "NOASSERTION",
+      "licence_status": "pending-rights-verification",
+      "release_status": "candidate; rights and learner validation pending",
+      "source": "User-supplied EDULINKED EASY READ ACCESSIBILITY IMAGERY.zip",
+      "source_filenames": [
+        "EL-ER-ACCESS-Choose-Support-Person-v01.png"
+      ],
+      "original_filename": "EL-ER-ACCESS-Choose-Support-Person-v01.png",
+      "original_sha256": "e65c228e9928adf7815095cc5602f09cc8cccb12aaf5a4e05b401efed841f5fc",
+      "media_type": "image/png",
+      "width_px": 1448,
+      "height_px": 1086,
+      "transparent_alpha": false,
+      "communication_function": [
+        "choose"
+      ],
+      "communication_function_status": "candidate based on source label and visual inspection",
+      "accessibility_review": "thumbnail visually inspected; semantic review required",
+      "semantic_review_required": true,
+      "cognitive_accessibility_status": "not formally assessed",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "legibility_tests": [],
+      "visual_complexity": "not formally rated",
+      "use_constraints": [
+        "Use with plain-language labels; not validated for unlabelled AAC communication."
+      ],
+      "potential_learning_applications": [
+        "community programmes",
+        "accessible events",
+        "libraries",
+        "workshops",
+        "Assistive Access Curriculum Packs"
+      ],
+      "learning_outcomes_verified": false,
+      "related_asset_ids": [],
+      "related_concepts": [],
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/community/v1/images/EL-ER-ACCESS-Choose-Support-Person-v01.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/images/EL-ER-ACCESS-Choose-Support-Person-v01.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/assets.json",
+      "retrieval_status": "staged_not_uploaded",
+      "legacy_aliases_searchable": false,
+      "sha256": "fcab354054202ac2b6243f940c2cc6113366fd1ed047ba5458e6f5ad6e72239e"
+    },
+    {
+      "id": "EL-ER-ACCESS-Hearing-Device-v01",
+      "version": "1.0.0",
+      "collection_id": "EL-REALISTIC-EASY-READ-V1-COMMUNITY-ACCESS-PARTICIPATION",
+      "title": "Use a hearing device",
+      "canonical_filename": "EL-ER-ACCESS-Hearing-Device-v01.png",
+      "path": "collections/community/v1/images/EL-ER-ACCESS-Hearing-Device-v01.png",
+      "repo_path": "collections/community/v1/images/EL-ER-ACCESS-Hearing-Device-v01.png",
+      "primary_concept": "Use a hearing device",
+      "plain_language_label": "Use a hearing device",
+      "alt_text": "A participant gestures during a group conversation at a table.",
+      "description": "A participant gestures during a group conversation at a table.",
+      "easy_read_purpose": "Use a hearing device",
+      "topic": "community-access-participation",
+      "subtopic": "communication and access choices",
+      "classification": [
+        "Easy Read",
+        "AAC visual learning support",
+        "Community accessibility"
+      ],
+      "asset_type": "realistic visual learning support",
+      "symbol_type": "realistic visual support",
+      "synonyms": [
+        "hearing aid",
+        "hearing access",
+        "hearing technology"
+      ],
+      "keywords": [
+        "AAC",
+        "Easy Read",
+        "Use a hearing device",
+        "community access",
+        "disability inclusion",
+        "hearing access",
+        "hearing aid",
+        "hearing technology",
+        "participation"
+      ],
+      "language": "en-AU",
+      "co_brands": [
+        "EduLinked",
+        "EduPsyched"
+      ],
+      "branding_relationship": "co-branded collection presentation; legal ownership not inferred",
+      "copyright_holder": "NOASSERTION",
+      "licence": "NOASSERTION",
+      "licence_status": "pending-rights-verification",
+      "release_status": "candidate; rights and learner validation pending",
+      "source": "User-supplied EDULINKED EASY READ ACCESSIBILITY IMAGERY.zip",
+      "source_filenames": [
+        "EL-ER-ACCESS-Hearing-Device-v01.png"
+      ],
+      "original_filename": "EL-ER-ACCESS-Hearing-Device-v01.png",
+      "original_sha256": "f7d0d99a517bf162cf982b4c3fb2b699ed09fb6f760df7705283bec787f022db",
+      "media_type": "image/png",
+      "width_px": 1448,
+      "height_px": 1086,
+      "transparent_alpha": false,
+      "communication_function": [
+        "request"
+      ],
+      "communication_function_status": "candidate based on source label and visual inspection",
+      "accessibility_review": "thumbnail visually inspected; semantic review required",
+      "semantic_review_required": true,
+      "cognitive_accessibility_status": "not formally assessed",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "legibility_tests": [],
+      "visual_complexity": "not formally rated",
+      "use_constraints": [
+        "Use with plain-language labels; not validated for unlabelled AAC communication.",
+        "Hearing device is not clearly identifiable at thumbnail scale."
+      ],
+      "potential_learning_applications": [
+        "community programmes",
+        "accessible events",
+        "libraries",
+        "workshops",
+        "Assistive Access Curriculum Packs"
+      ],
+      "learning_outcomes_verified": false,
+      "related_asset_ids": [],
+      "related_concepts": [],
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/community/v1/images/EL-ER-ACCESS-Hearing-Device-v01.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/images/EL-ER-ACCESS-Hearing-Device-v01.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/assets.json",
+      "retrieval_status": "staged_not_uploaded",
+      "legacy_aliases_searchable": false,
+      "sha256": "dfef772b2ad2a3fa7f234d35f7baeda2c39d44e2946918d067526a895a749aee"
+    },
+    {
+      "id": "EL-ER-ACCESS-Keyboard-Navigation-v01",
+      "version": "1.0.0",
+      "collection_id": "EL-REALISTIC-EASY-READ-V1-COMMUNITY-ACCESS-PARTICIPATION",
+      "title": "Use keyboard navigation",
+      "canonical_filename": "EL-ER-ACCESS-Keyboard-Navigation-v01.png",
+      "path": "collections/community/v1/images/EL-ER-ACCESS-Keyboard-Navigation-v01.png",
+      "repo_path": "collections/community/v1/images/EL-ER-ACCESS-Keyboard-Navigation-v01.png",
+      "primary_concept": "Use keyboard navigation",
+      "plain_language_label": "Use keyboard navigation",
+      "alt_text": "A participant uses the keyboard of an open laptop.",
+      "description": "A participant uses the keyboard of an open laptop.",
+      "easy_read_purpose": "Use keyboard navigation",
+      "topic": "community-access-participation",
+      "subtopic": "communication and access choices",
+      "classification": [
+        "Easy Read",
+        "AAC visual learning support",
+        "Community accessibility"
+      ],
+      "asset_type": "realistic visual learning support",
+      "symbol_type": "realistic visual support",
+      "synonyms": [
+        "keyboard access",
+        "keyboard controls",
+        "keyboard instead of mouse"
+      ],
+      "keywords": [
+        "AAC",
+        "Easy Read",
+        "Use keyboard navigation",
+        "community access",
+        "disability inclusion",
+        "keyboard access",
+        "keyboard controls",
+        "keyboard instead of mouse",
+        "participation"
+      ],
+      "language": "en-AU",
+      "co_brands": [
+        "EduLinked",
+        "EduPsyched"
+      ],
+      "branding_relationship": "co-branded collection presentation; legal ownership not inferred",
+      "copyright_holder": "NOASSERTION",
+      "licence": "NOASSERTION",
+      "licence_status": "pending-rights-verification",
+      "release_status": "candidate; rights and learner validation pending",
+      "source": "User-supplied EDULINKED EASY READ ACCESSIBILITY IMAGERY.zip",
+      "source_filenames": [
+        "EL-ER-ACCESS-Keyboard-Navigation-v01 (1).png",
+        "EL-ER-ACCESS-Keyboard-Navigation-v01.png"
+      ],
+      "original_filename": "EL-ER-ACCESS-Keyboard-Navigation-v01.png",
+      "original_sha256": "4a45191d5dd9000a95ea994b2f0bd2e0445a2aca480b1290fc43fcbb2254ffd7",
+      "media_type": "image/png",
+      "width_px": 1448,
+      "height_px": 1086,
+      "transparent_alpha": false,
+      "communication_function": [
+        "choose"
+      ],
+      "communication_function_status": "candidate based on source label and visual inspection",
+      "accessibility_review": "thumbnail visually inspected; learner validation pending",
+      "semantic_review_required": false,
+      "cognitive_accessibility_status": "not formally assessed",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "legibility_tests": [],
+      "visual_complexity": "not formally rated",
+      "use_constraints": [
+        "Use with plain-language labels; not validated for unlabelled AAC communication."
+      ],
+      "potential_learning_applications": [
+        "community programmes",
+        "accessible events",
+        "libraries",
+        "workshops",
+        "Assistive Access Curriculum Packs"
+      ],
+      "learning_outcomes_verified": false,
+      "related_asset_ids": [],
+      "related_concepts": [],
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/community/v1/images/EL-ER-ACCESS-Keyboard-Navigation-v01.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/images/EL-ER-ACCESS-Keyboard-Navigation-v01.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/assets.json",
+      "retrieval_status": "staged_not_uploaded",
+      "legacy_aliases_searchable": false,
+      "sha256": "81b5c3e1dabe01093bfccb522bb7c9b7fb8c1eb9c5ca5e11761f4d61b85eb83b"
+    },
+    {
+      "id": "EL-ER-ACCESS-Larger-Print-v01",
+      "version": "1.0.0",
+      "collection_id": "EL-REALISTIC-EASY-READ-V1-COMMUNITY-ACCESS-PARTICIPATION",
+      "title": "Choose larger print",
+      "canonical_filename": "EL-ER-ACCESS-Larger-Print-v01.png",
+      "path": "collections/community/v1/images/EL-ER-ACCESS-Larger-Print-v01.png",
+      "repo_path": "collections/community/v1/images/EL-ER-ACCESS-Larger-Print-v01.png",
+      "primary_concept": "Choose larger print",
+      "plain_language_label": "Choose larger print",
+      "alt_text": "A participant points to one of two printed sheets with different text sizes.",
+      "description": "A participant points to one of two printed sheets with different text sizes.",
+      "easy_read_purpose": "Choose larger print",
+      "topic": "community-access-participation",
+      "subtopic": "communication and access choices",
+      "classification": [
+        "Easy Read",
+        "AAC visual learning support",
+        "Community accessibility"
+      ],
+      "asset_type": "realistic visual learning support",
+      "symbol_type": "realistic visual support",
+      "synonyms": [
+        "large print",
+        "bigger text",
+        "large font",
+        "readable print"
+      ],
+      "keywords": [
+        "AAC",
+        "Choose larger print",
+        "Easy Read",
+        "bigger text",
+        "community access",
+        "disability inclusion",
+        "large font",
+        "large print",
+        "participation",
+        "readable print"
+      ],
+      "language": "en-AU",
+      "co_brands": [
+        "EduLinked",
+        "EduPsyched"
+      ],
+      "branding_relationship": "co-branded collection presentation; legal ownership not inferred",
+      "copyright_holder": "NOASSERTION",
+      "licence": "NOASSERTION",
+      "licence_status": "pending-rights-verification",
+      "release_status": "candidate; rights and learner validation pending",
+      "source": "User-supplied EDULINKED EASY READ ACCESSIBILITY IMAGERY.zip",
+      "source_filenames": [
+        "EL-ER-ACCESS-Larger-Print-v01.png"
+      ],
+      "original_filename": "EL-ER-ACCESS-Larger-Print-v01.png",
+      "original_sha256": "411280313472000edecd62f5c22c77bd31b271a0072ba81d79502d83ef0763c6",
+      "media_type": "image/png",
+      "width_px": 1448,
+      "height_px": 1086,
+      "transparent_alpha": false,
+      "communication_function": [
+        "request"
+      ],
+      "communication_function_status": "candidate based on source label and visual inspection",
+      "accessibility_review": "thumbnail visually inspected; learner validation pending",
+      "semantic_review_required": false,
+      "cognitive_accessibility_status": "not formally assessed",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "legibility_tests": [],
+      "visual_complexity": "not formally rated",
+      "use_constraints": [
+        "Use with plain-language labels; not validated for unlabelled AAC communication."
+      ],
+      "potential_learning_applications": [
+        "community programmes",
+        "accessible events",
+        "libraries",
+        "workshops",
+        "Assistive Access Curriculum Packs"
+      ],
+      "learning_outcomes_verified": false,
+      "related_asset_ids": [],
+      "related_concepts": [],
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/community/v1/images/EL-ER-ACCESS-Larger-Print-v01.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/images/EL-ER-ACCESS-Larger-Print-v01.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/assets.json",
+      "retrieval_status": "staged_not_uploaded",
+      "legacy_aliases_searchable": false,
+      "sha256": "8b2b56abf39ec8a81ee13c1bfb4dcd8fa42f7981215c7a66a0b9f3722985da18"
+    },
+    {
+      "id": "EL-ER-ACCESS-Listen-to-Information-v01",
+      "version": "1.0.0",
+      "collection_id": "EL-REALISTIC-EASY-READ-V1-COMMUNITY-ACCESS-PARTICIPATION",
+      "title": "Listen to information",
+      "canonical_filename": "EL-ER-ACCESS-Listen-to-Information-v01.png",
+      "path": "collections/community/v1/images/EL-ER-ACCESS-Listen-to-Information-v01.png",
+      "repo_path": "collections/community/v1/images/EL-ER-ACCESS-Listen-to-Information-v01.png",
+      "primary_concept": "Listen to information",
+      "plain_language_label": "Listen to information",
+      "alt_text": "A participant wears headphones beside a digital audio player.",
+      "description": "A participant wears headphones beside a digital audio player.",
+      "easy_read_purpose": "Listen to information",
+      "topic": "community-access-participation",
+      "subtopic": "communication and access choices",
+      "classification": [
+        "Easy Read",
+        "AAC visual learning support",
+        "Community accessibility"
+      ],
+      "asset_type": "realistic visual learning support",
+      "symbol_type": "realistic visual support",
+      "synonyms": [
+        "audio information",
+        "listen",
+        "spoken instructions",
+        "audio format"
+      ],
+      "keywords": [
+        "AAC",
+        "Easy Read",
+        "Listen to information",
+        "audio format",
+        "audio information",
+        "community access",
+        "disability inclusion",
+        "listen",
+        "participation",
+        "spoken instructions"
+      ],
+      "language": "en-AU",
+      "co_brands": [
+        "EduLinked",
+        "EduPsyched"
+      ],
+      "branding_relationship": "co-branded collection presentation; legal ownership not inferred",
+      "copyright_holder": "NOASSERTION",
+      "licence": "NOASSERTION",
+      "licence_status": "pending-rights-verification",
+      "release_status": "candidate; rights and learner validation pending",
+      "source": "User-supplied EDULINKED EASY READ ACCESSIBILITY IMAGERY.zip",
+      "source_filenames": [
+        "EL-ER-ACCESS-Listen-to-Information-v01.png"
+      ],
+      "original_filename": "EL-ER-ACCESS-Listen-to-Information-v01.png",
+      "original_sha256": "45a6e65335bfac70c556cfff02570bf6264f1b4cb7b8705daa4eed334019db2b",
+      "media_type": "image/png",
+      "width_px": 1448,
+      "height_px": 1086,
+      "transparent_alpha": false,
+      "communication_function": [
+        "choose"
+      ],
+      "communication_function_status": "candidate based on source label and visual inspection",
+      "accessibility_review": "thumbnail visually inspected; learner validation pending",
+      "semantic_review_required": false,
+      "cognitive_accessibility_status": "not formally assessed",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "legibility_tests": [],
+      "visual_complexity": "not formally rated",
+      "use_constraints": [
+        "Use with plain-language labels; not validated for unlabelled AAC communication."
+      ],
+      "potential_learning_applications": [
+        "community programmes",
+        "accessible events",
+        "libraries",
+        "workshops",
+        "Assistive Access Curriculum Packs"
+      ],
+      "learning_outcomes_verified": false,
+      "related_asset_ids": [],
+      "related_concepts": [],
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/community/v1/images/EL-ER-ACCESS-Listen-to-Information-v01.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/images/EL-ER-ACCESS-Listen-to-Information-v01.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/assets.json",
+      "retrieval_status": "staged_not_uploaded",
+      "legacy_aliases_searchable": false,
+      "sha256": "d324361b93681cc90786c58a8137e0f5bd3895b4eeefc986a4763d6f23d9cc4e"
+    },
+    {
+      "id": "EL-ER-ACCESS-Magnifier-v01",
+      "version": "1.0.0",
+      "collection_id": "EL-REALISTIC-EASY-READ-V1-COMMUNITY-ACCESS-PARTICIPATION",
+      "title": "Use a magnifier",
+      "canonical_filename": "EL-ER-ACCESS-Magnifier-v01.png",
+      "path": "collections/community/v1/images/EL-ER-ACCESS-Magnifier-v01.png",
+      "repo_path": "collections/community/v1/images/EL-ER-ACCESS-Magnifier-v01.png",
+      "primary_concept": "Use a magnifier",
+      "plain_language_label": "Use a magnifier",
+      "alt_text": "A participant holds a magnifying glass over a printed sheet.",
+      "description": "A participant holds a magnifying glass over a printed sheet.",
+      "easy_read_purpose": "Use a magnifier",
+      "topic": "community-access-participation",
+      "subtopic": "communication and access choices",
+      "classification": [
+        "Easy Read",
+        "AAC visual learning support",
+        "Community accessibility"
+      ],
+      "asset_type": "realistic visual learning support",
+      "symbol_type": "realistic visual support",
+      "synonyms": [
+        "magnification",
+        "zoom",
+        "magnifying glass",
+        "low vision access"
+      ],
+      "keywords": [
+        "AAC",
+        "Easy Read",
+        "Use a magnifier",
+        "community access",
+        "disability inclusion",
+        "low vision access",
+        "magnification",
+        "magnifying glass",
+        "participation",
+        "zoom"
+      ],
+      "language": "en-AU",
+      "co_brands": [
+        "EduLinked",
+        "EduPsyched"
+      ],
+      "branding_relationship": "co-branded collection presentation; legal ownership not inferred",
+      "copyright_holder": "NOASSERTION",
+      "licence": "NOASSERTION",
+      "licence_status": "pending-rights-verification",
+      "release_status": "candidate; rights and learner validation pending",
+      "source": "User-supplied EDULINKED EASY READ ACCESSIBILITY IMAGERY.zip",
+      "source_filenames": [
+        "EL-ER-ACCESS-Magnifier-v01.png"
+      ],
+      "original_filename": "EL-ER-ACCESS-Magnifier-v01.png",
+      "original_sha256": "7c21abd20da18d2891f8a03ec980e25956d0136428ed75b614d69e92364d43d6",
+      "media_type": "image/png",
+      "width_px": 1448,
+      "height_px": 1086,
+      "transparent_alpha": false,
+      "communication_function": [
+        "choose"
+      ],
+      "communication_function_status": "candidate based on source label and visual inspection",
+      "accessibility_review": "thumbnail visually inspected; learner validation pending",
+      "semantic_review_required": false,
+      "cognitive_accessibility_status": "not formally assessed",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "legibility_tests": [],
+      "visual_complexity": "not formally rated",
+      "use_constraints": [
+        "Use with plain-language labels; not validated for unlabelled AAC communication."
+      ],
+      "potential_learning_applications": [
+        "community programmes",
+        "accessible events",
+        "libraries",
+        "workshops",
+        "Assistive Access Curriculum Packs"
+      ],
+      "learning_outcomes_verified": false,
+      "related_asset_ids": [],
+      "related_concepts": [],
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/community/v1/images/EL-ER-ACCESS-Magnifier-v01.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/images/EL-ER-ACCESS-Magnifier-v01.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/assets.json",
+      "retrieval_status": "staged_not_uploaded",
+      "legacy_aliases_searchable": false,
+      "sha256": "57d0686e2388bf508a77143cf069d03f7cc5f5e04131dacf5ce22f8642de094e"
+    },
+    {
+      "id": "EL-ER-ACCESS-More-Time-v01",
+      "version": "1.0.0",
+      "collection_id": "EL-REALISTIC-EASY-READ-V1-COMMUNITY-ACCESS-PARTICIPATION",
+      "title": "Have more time",
+      "canonical_filename": "EL-ER-ACCESS-More-Time-v01.png",
+      "path": "collections/community/v1/images/EL-ER-ACCESS-More-Time-v01.png",
+      "repo_path": "collections/community/v1/images/EL-ER-ACCESS-More-Time-v01.png",
+      "primary_concept": "Have more time",
+      "plain_language_label": "Have more time",
+      "alt_text": "A participant writes in a workbook while others are in the background.",
+      "description": "A participant writes in a workbook while others are in the background.",
+      "easy_read_purpose": "Have more time",
+      "topic": "community-access-participation",
+      "subtopic": "communication and access choices",
+      "classification": [
+        "Easy Read",
+        "AAC visual learning support",
+        "Community accessibility"
+      ],
+      "asset_type": "realistic visual learning support",
+      "symbol_type": "realistic visual support",
+      "synonyms": [
+        "extra time",
+        "work at my pace",
+        "processing time",
+        "take my time"
+      ],
+      "keywords": [
+        "AAC",
+        "Easy Read",
+        "Have more time",
+        "community access",
+        "disability inclusion",
+        "extra time",
+        "participation",
+        "processing time",
+        "take my time",
+        "work at my pace"
+      ],
+      "language": "en-AU",
+      "co_brands": [
+        "EduLinked",
+        "EduPsyched"
+      ],
+      "branding_relationship": "co-branded collection presentation; legal ownership not inferred",
+      "copyright_holder": "NOASSERTION",
+      "licence": "NOASSERTION",
+      "licence_status": "pending-rights-verification",
+      "release_status": "candidate; rights and learner validation pending",
+      "source": "User-supplied EDULINKED EASY READ ACCESSIBILITY IMAGERY.zip",
+      "source_filenames": [
+        "EL-ER-ACCESS-More-Time-v01.png"
+      ],
+      "original_filename": "EL-ER-ACCESS-More-Time-v01.png",
+      "original_sha256": "deeed792bc509f36ebdb06c2090366ea758df9218b5767b94fe7827def4907cf",
+      "media_type": "image/png",
+      "width_px": 1448,
+      "height_px": 1086,
+      "transparent_alpha": false,
+      "communication_function": [
+        "request"
+      ],
+      "communication_function_status": "candidate based on source label and visual inspection",
+      "accessibility_review": "thumbnail visually inspected; learner validation pending",
+      "semantic_review_required": false,
+      "cognitive_accessibility_status": "not formally assessed",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "legibility_tests": [],
+      "visual_complexity": "not formally rated",
+      "use_constraints": [
+        "Use with plain-language labels; not validated for unlabelled AAC communication."
+      ],
+      "potential_learning_applications": [
+        "community programmes",
+        "accessible events",
+        "libraries",
+        "workshops",
+        "Assistive Access Curriculum Packs"
+      ],
+      "learning_outcomes_verified": false,
+      "related_asset_ids": [
+        "EL-ER-ACCESS-Ask-for-More-Time-v01"
+      ],
+      "related_concepts": [],
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/community/v1/images/EL-ER-ACCESS-More-Time-v01.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/images/EL-ER-ACCESS-More-Time-v01.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/assets.json",
+      "retrieval_status": "staged_not_uploaded",
+      "legacy_aliases_searchable": false,
+      "sha256": "1647809cbcec1f9cdefe64d5cfd248f17b37ae4bf6701a801d281a8fc4c0b94b"
+    },
+    {
+      "id": "EL-ER-ACCESS-Participation-Choice-v01",
+      "version": "1.0.0",
+      "collection_id": "EL-REALISTIC-EASY-READ-V1-COMMUNITY-ACCESS-PARTICIPATION",
+      "title": "Choose how to participate",
+      "canonical_filename": "EL-ER-ACCESS-Participation-Choice-v01.png",
+      "path": "collections/community/v1/images/EL-ER-ACCESS-Participation-Choice-v01.png",
+      "repo_path": "collections/community/v1/images/EL-ER-ACCESS-Participation-Choice-v01.png",
+      "primary_concept": "Choose how to participate",
+      "plain_language_label": "Choose how to participate",
+      "alt_text": "A participant writes on paper with a tablet nearby while a group meets in the background.",
+      "description": "A participant writes on paper with a tablet nearby while a group meets in the background.",
+      "easy_read_purpose": "Choose how to participate",
+      "topic": "community-access-participation",
+      "subtopic": "communication and access choices",
+      "classification": [
+        "Easy Read",
+        "AAC visual learning support",
+        "Community accessibility"
+      ],
+      "asset_type": "realistic visual learning support",
+      "symbol_type": "realistic visual support",
+      "synonyms": [
+        "participation choice",
+        "join in my own way",
+        "independent participation"
+      ],
+      "keywords": [
+        "AAC",
+        "Choose how to participate",
+        "Easy Read",
+        "community access",
+        "disability inclusion",
+        "independent participation",
+        "join in my own way",
+        "participation",
+        "participation choice"
+      ],
+      "language": "en-AU",
+      "co_brands": [
+        "EduLinked",
+        "EduPsyched"
+      ],
+      "branding_relationship": "co-branded collection presentation; legal ownership not inferred",
+      "copyright_holder": "NOASSERTION",
+      "licence": "NOASSERTION",
+      "licence_status": "pending-rights-verification",
+      "release_status": "candidate; rights and learner validation pending",
+      "source": "User-supplied EDULINKED EASY READ ACCESSIBILITY IMAGERY.zip",
+      "source_filenames": [
+        "EL-ER-ACCESS-Participation-Choice-v01.png"
+      ],
+      "original_filename": "EL-ER-ACCESS-Participation-Choice-v01.png",
+      "original_sha256": "bf1869e849f4c88f9cd7c254c894367114d269b91b05c7129f32755049448844",
+      "media_type": "image/png",
+      "width_px": 1448,
+      "height_px": 1086,
+      "transparent_alpha": false,
+      "communication_function": [
+        "choose"
+      ],
+      "communication_function_status": "candidate based on source label and visual inspection",
+      "accessibility_review": "thumbnail visually inspected; semantic review required",
+      "semantic_review_required": true,
+      "cognitive_accessibility_status": "not formally assessed",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "legibility_tests": [],
+      "visual_complexity": "not formally rated",
+      "use_constraints": [
+        "Use with plain-language labels; not validated for unlabelled AAC communication."
+      ],
+      "potential_learning_applications": [
+        "community programmes",
+        "accessible events",
+        "libraries",
+        "workshops",
+        "Assistive Access Curriculum Packs"
+      ],
+      "learning_outcomes_verified": false,
+      "related_asset_ids": [],
+      "related_concepts": [],
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/community/v1/images/EL-ER-ACCESS-Participation-Choice-v01.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/images/EL-ER-ACCESS-Participation-Choice-v01.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/assets.json",
+      "retrieval_status": "staged_not_uploaded",
+      "legacy_aliases_searchable": false,
+      "sha256": "afa7b6f8c159e1a794ee947f7e110e2a559eddb238a5627247b781d5d1490f5d"
+    },
+    {
+      "id": "EL-ER-ACCESS-Photo-Consent-v01",
+      "version": "1.0.0",
+      "collection_id": "EL-REALISTIC-EASY-READ-V1-COMMUNITY-ACCESS-PARTICIPATION",
+      "title": "Choose whether to be photographed",
+      "canonical_filename": "EL-ER-ACCESS-Photo-Consent-v01.png",
+      "path": "collections/community/v1/images/EL-ER-ACCESS-Photo-Consent-v01.png",
+      "repo_path": "collections/community/v1/images/EL-ER-ACCESS-Photo-Consent-v01.png",
+      "primary_concept": "Choose whether to be photographed",
+      "plain_language_label": "Choose whether to be photographed",
+      "alt_text": "A participant points to a card beside a crossed-out camera symbol.",
+      "description": "A participant points to a card beside a crossed-out camera symbol.",
+      "easy_read_purpose": "Choose whether to be photographed",
+      "topic": "community-access-participation",
+      "subtopic": "communication and access choices",
+      "classification": [
+        "Easy Read",
+        "AAC visual learning support",
+        "Community accessibility"
+      ],
+      "asset_type": "realistic visual learning support",
+      "symbol_type": "realistic visual support",
+      "synonyms": [
+        "photo consent",
+        "no photos",
+        "permission to photograph",
+        "privacy",
+        "photo choice"
+      ],
+      "keywords": [
+        "AAC",
+        "Choose whether to be photographed",
+        "Easy Read",
+        "community access",
+        "disability inclusion",
+        "no photos",
+        "participation",
+        "permission to photograph",
+        "photo choice",
+        "photo consent",
+        "privacy"
+      ],
+      "language": "en-AU",
+      "co_brands": [
+        "EduLinked",
+        "EduPsyched"
+      ],
+      "branding_relationship": "co-branded collection presentation; legal ownership not inferred",
+      "copyright_holder": "NOASSERTION",
+      "licence": "NOASSERTION",
+      "licence_status": "pending-rights-verification",
+      "release_status": "candidate; rights and learner validation pending",
+      "source": "User-supplied EDULINKED EASY READ ACCESSIBILITY IMAGERY.zip",
+      "source_filenames": [
+        "EL-ER-ACCESS-Photo-Consent-v01 (1).png",
+        "EL-ER-ACCESS-Photo-Consent-v01.png"
+      ],
+      "original_filename": "EL-ER-ACCESS-Photo-Consent-v01.png",
+      "original_sha256": "02ed4b0a2893bbe1c0a712833d1e2a04da7ad85e7f936fe085e747e10949f3b3",
+      "media_type": "image/png",
+      "width_px": 1448,
+      "height_px": 1086,
+      "transparent_alpha": false,
+      "communication_function": [
+        "consent"
+      ],
+      "communication_function_status": "candidate based on source label and visual inspection",
+      "accessibility_review": "thumbnail visually inspected; learner validation pending",
+      "semantic_review_required": false,
+      "cognitive_accessibility_status": "not formally assessed",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "legibility_tests": [],
+      "visual_complexity": "not formally rated",
+      "use_constraints": [
+        "Use with plain-language labels; not validated for unlabelled AAC communication."
+      ],
+      "potential_learning_applications": [
+        "community programmes",
+        "accessible events",
+        "libraries",
+        "workshops",
+        "Assistive Access Curriculum Packs"
+      ],
+      "learning_outcomes_verified": false,
+      "related_asset_ids": [],
+      "related_concepts": [],
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/community/v1/images/EL-ER-ACCESS-Photo-Consent-v01.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/images/EL-ER-ACCESS-Photo-Consent-v01.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/assets.json",
+      "retrieval_status": "staged_not_uploaded",
+      "legacy_aliases_searchable": false,
+      "sha256": "f3d11be8afe585712dbaa4bf25b0362726f98071575c11f901f9daa3218978a2"
+    },
+    {
+      "id": "EL-ER-ACCESS-Reachable-Materials-v01",
+      "version": "1.0.0",
+      "collection_id": "EL-REALISTIC-EASY-READ-V1-COMMUNITY-ACCESS-PARTICIPATION",
+      "title": "Keep materials within reach",
+      "canonical_filename": "EL-ER-ACCESS-Reachable-Materials-v01.png",
+      "path": "collections/community/v1/images/EL-ER-ACCESS-Reachable-Materials-v01.png",
+      "repo_path": "collections/community/v1/images/EL-ER-ACCESS-Reachable-Materials-v01.png",
+      "primary_concept": "Keep materials within reach",
+      "plain_language_label": "Keep materials within reach",
+      "alt_text": "A seated participant reaches for headphones beside a tablet and notebook.",
+      "description": "A seated participant reaches for headphones beside a tablet and notebook.",
+      "easy_read_purpose": "Keep materials within reach",
+      "topic": "community-access-participation",
+      "subtopic": "communication and access choices",
+      "classification": [
+        "Easy Read",
+        "AAC visual learning support",
+        "Community accessibility"
+      ],
+      "asset_type": "realistic visual learning support",
+      "symbol_type": "realistic visual support",
+      "synonyms": [
+        "reachable materials",
+        "accessible table",
+        "reach equipment",
+        "access materials"
+      ],
+      "keywords": [
+        "AAC",
+        "Easy Read",
+        "Keep materials within reach",
+        "access materials",
+        "accessible table",
+        "community access",
+        "disability inclusion",
+        "participation",
+        "reach equipment",
+        "reachable materials"
+      ],
+      "language": "en-AU",
+      "co_brands": [
+        "EduLinked",
+        "EduPsyched"
+      ],
+      "branding_relationship": "co-branded collection presentation; legal ownership not inferred",
+      "copyright_holder": "NOASSERTION",
+      "licence": "NOASSERTION",
+      "licence_status": "pending-rights-verification",
+      "release_status": "candidate; rights and learner validation pending",
+      "source": "User-supplied EDULINKED EASY READ ACCESSIBILITY IMAGERY.zip",
+      "source_filenames": [
+        "EL-ER-ACCESS-Reachable-Materials-v01 (1).png",
+        "EL-ER-ACCESS-Reachable-Materials-v01.png"
+      ],
+      "original_filename": "EL-ER-ACCESS-Reachable-Materials-v01.png",
+      "original_sha256": "241dd0fafb4bace86b9aebf958f51ff364de0ee7cd7d6576a5e34f0fcdefc258",
+      "media_type": "image/png",
+      "width_px": 1448,
+      "height_px": 1086,
+      "transparent_alpha": false,
+      "communication_function": [
+        "request"
+      ],
+      "communication_function_status": "candidate based on source label and visual inspection",
+      "accessibility_review": "thumbnail visually inspected; learner validation pending",
+      "semantic_review_required": false,
+      "cognitive_accessibility_status": "not formally assessed",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "legibility_tests": [],
+      "visual_complexity": "not formally rated",
+      "use_constraints": [
+        "Use with plain-language labels; not validated for unlabelled AAC communication."
+      ],
+      "potential_learning_applications": [
+        "community programmes",
+        "accessible events",
+        "libraries",
+        "workshops",
+        "Assistive Access Curriculum Packs"
+      ],
+      "learning_outcomes_verified": false,
+      "related_asset_ids": [],
+      "related_concepts": [],
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/community/v1/images/EL-ER-ACCESS-Reachable-Materials-v01.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/images/EL-ER-ACCESS-Reachable-Materials-v01.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/assets.json",
+      "retrieval_status": "staged_not_uploaded",
+      "legacy_aliases_searchable": false,
+      "sha256": "81c08c66f79c65814faab9d6faed3e9fb54b776aa021a94c6035bdeac8901c22"
+    },
+    {
+      "id": "EL-ER-ACCESS-Return-After-Break-v01",
+      "version": "1.0.0",
+      "collection_id": "EL-REALISTIC-EASY-READ-V1-COMMUNITY-ACCESS-PARTICIPATION",
+      "title": "Return after a break",
+      "canonical_filename": "EL-ER-ACCESS-Return-After-Break-v01.png",
+      "path": "collections/community/v1/images/EL-ER-ACCESS-Return-After-Break-v01.png",
+      "repo_path": "collections/community/v1/images/EL-ER-ACCESS-Return-After-Break-v01.png",
+      "primary_concept": "Return after a break",
+      "plain_language_label": "Return after a break",
+      "alt_text": "A person stands beside a table where several participants sit.",
+      "description": "A person stands beside a table where several participants sit.",
+      "easy_read_purpose": "Return after a break",
+      "topic": "community-access-participation",
+      "subtopic": "communication and access choices",
+      "classification": [
+        "Easy Read",
+        "AAC visual learning support",
+        "Community accessibility"
+      ],
+      "asset_type": "realistic visual learning support",
+      "symbol_type": "realistic visual support",
+      "synonyms": [
+        "come back after break",
+        "rejoin activity",
+        "return to group"
+      ],
+      "keywords": [
+        "AAC",
+        "Easy Read",
+        "Return after a break",
+        "come back after break",
+        "community access",
+        "disability inclusion",
+        "participation",
+        "rejoin activity",
+        "return to group"
+      ],
+      "language": "en-AU",
+      "co_brands": [
+        "EduLinked",
+        "EduPsyched"
+      ],
+      "branding_relationship": "co-branded collection presentation; legal ownership not inferred",
+      "copyright_holder": "NOASSERTION",
+      "licence": "NOASSERTION",
+      "licence_status": "pending-rights-verification",
+      "release_status": "candidate; rights and learner validation pending",
+      "source": "User-supplied EDULINKED EASY READ ACCESSIBILITY IMAGERY.zip",
+      "source_filenames": [
+        "EL-ER-ACCESS-Return-After-Break-v01.png"
+      ],
+      "original_filename": "EL-ER-ACCESS-Return-After-Break-v01.png",
+      "original_sha256": "dfbcb4737a93f90c33113431ea94791ad3e4a6a751482a784931e16373f9fe5f",
+      "media_type": "image/png",
+      "width_px": 1448,
+      "height_px": 1086,
+      "transparent_alpha": false,
+      "communication_function": [
+        "navigate"
+      ],
+      "communication_function_status": "candidate based on source label and visual inspection",
+      "accessibility_review": "thumbnail visually inspected; semantic review required",
+      "semantic_review_required": true,
+      "cognitive_accessibility_status": "not formally assessed",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "legibility_tests": [],
+      "visual_complexity": "not formally rated",
+      "use_constraints": [
+        "Use with plain-language labels; not validated for unlabelled AAC communication."
+      ],
+      "potential_learning_applications": [
+        "community programmes",
+        "accessible events",
+        "libraries",
+        "workshops",
+        "Assistive Access Curriculum Packs"
+      ],
+      "learning_outcomes_verified": false,
+      "related_asset_ids": [],
+      "related_concepts": [],
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/community/v1/images/EL-ER-ACCESS-Return-After-Break-v01.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/images/EL-ER-ACCESS-Return-After-Break-v01.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/assets.json",
+      "retrieval_status": "staged_not_uploaded",
+      "legacy_aliases_searchable": false,
+      "sha256": "d733015e963808bea24db6d24cf4bef44bba44820e392eb86016bd433bd25100"
+    },
+    {
+      "id": "EL-ER-ACCESS-Review-With-Support-v01",
+      "version": "1.0.0",
+      "collection_id": "EL-REALISTIC-EASY-READ-V1-COMMUNITY-ACCESS-PARTICIPATION",
+      "title": "Review with support",
+      "canonical_filename": "EL-ER-ACCESS-Review-With-Support-v01.png",
+      "path": "collections/community/v1/images/EL-ER-ACCESS-Review-With-Support-v01.png",
+      "repo_path": "collections/community/v1/images/EL-ER-ACCESS-Review-With-Support-v01.png",
+      "primary_concept": "Review with support",
+      "plain_language_label": "Review with support",
+      "alt_text": "Two people look at a printed sheet together.",
+      "description": "Two people look at a printed sheet together.",
+      "easy_read_purpose": "Review with support",
+      "topic": "community-access-participation",
+      "subtopic": "communication and access choices",
+      "classification": [
+        "Easy Read",
+        "AAC visual learning support",
+        "Community accessibility"
+      ],
+      "asset_type": "realistic visual learning support",
+      "symbol_type": "realistic visual support",
+      "synonyms": [
+        "review together",
+        "read with support",
+        "help understand",
+        "check information"
+      ],
+      "keywords": [
+        "AAC",
+        "Easy Read",
+        "Review with support",
+        "check information",
+        "community access",
+        "disability inclusion",
+        "help understand",
+        "participation",
+        "read with support",
+        "review together"
+      ],
+      "language": "en-AU",
+      "co_brands": [
+        "EduLinked",
+        "EduPsyched"
+      ],
+      "branding_relationship": "co-branded collection presentation; legal ownership not inferred",
+      "copyright_holder": "NOASSERTION",
+      "licence": "NOASSERTION",
+      "licence_status": "pending-rights-verification",
+      "release_status": "candidate; rights and learner validation pending",
+      "source": "User-supplied EDULINKED EASY READ ACCESSIBILITY IMAGERY.zip",
+      "source_filenames": [
+        "EL-ER-ACCESS-Review-With-Support-v01.png"
+      ],
+      "original_filename": "EL-ER-ACCESS-Review-With-Support-v01.png",
+      "original_sha256": "1d2185ed6ef623e63caa8bd80ccaca3f76cad8fe2d8f615fdff39eff594dee2c",
+      "media_type": "image/png",
+      "width_px": 1448,
+      "height_px": 1086,
+      "transparent_alpha": false,
+      "communication_function": [
+        "request"
+      ],
+      "communication_function_status": "candidate based on source label and visual inspection",
+      "accessibility_review": "thumbnail visually inspected; learner validation pending",
+      "semantic_review_required": false,
+      "cognitive_accessibility_status": "not formally assessed",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "legibility_tests": [],
+      "visual_complexity": "not formally rated",
+      "use_constraints": [
+        "Use with plain-language labels; not validated for unlabelled AAC communication."
+      ],
+      "potential_learning_applications": [
+        "community programmes",
+        "accessible events",
+        "libraries",
+        "workshops",
+        "Assistive Access Curriculum Packs"
+      ],
+      "learning_outcomes_verified": false,
+      "related_asset_ids": [],
+      "related_concepts": [],
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/community/v1/images/EL-ER-ACCESS-Review-With-Support-v01.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/images/EL-ER-ACCESS-Review-With-Support-v01.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/assets.json",
+      "retrieval_status": "staged_not_uploaded",
+      "legacy_aliases_searchable": false,
+      "sha256": "dcee12df4b71b6f2bd5397b53eb2ccbf4f9bad71b74b6e9f1e4b6e7d98df51c6"
+    },
+    {
+      "id": "EL-ER-ACCESS-Stop-Activity-v01",
+      "version": "1.0.0",
+      "collection_id": "EL-REALISTIC-EASY-READ-V1-COMMUNITY-ACCESS-PARTICIPATION",
+      "title": "Stop an activity",
+      "canonical_filename": "EL-ER-ACCESS-Stop-Activity-v01.png",
+      "path": "collections/community/v1/images/EL-ER-ACCESS-Stop-Activity-v01.png",
+      "repo_path": "collections/community/v1/images/EL-ER-ACCESS-Stop-Activity-v01.png",
+      "primary_concept": "Stop an activity",
+      "plain_language_label": "Stop an activity",
+      "alt_text": "A participant holds a palm above a closed booklet while a partner watches.",
+      "description": "A participant holds a palm above a closed booklet while a partner watches.",
+      "easy_read_purpose": "Stop an activity",
+      "topic": "community-access-participation",
+      "subtopic": "communication and access choices",
+      "classification": [
+        "Easy Read",
+        "AAC visual learning support",
+        "Community accessibility"
+      ],
+      "asset_type": "realistic visual learning support",
+      "symbol_type": "realistic visual support",
+      "synonyms": [
+        "stop",
+        "I want to stop",
+        "end activity",
+        "withdraw",
+        "refuse"
+      ],
+      "keywords": [
+        "AAC",
+        "Easy Read",
+        "I want to stop",
+        "Stop an activity",
+        "community access",
+        "disability inclusion",
+        "end activity",
+        "participation",
+        "refuse",
+        "stop",
+        "withdraw"
+      ],
+      "language": "en-AU",
+      "co_brands": [
+        "EduLinked",
+        "EduPsyched"
+      ],
+      "branding_relationship": "co-branded collection presentation; legal ownership not inferred",
+      "copyright_holder": "NOASSERTION",
+      "licence": "NOASSERTION",
+      "licence_status": "pending-rights-verification",
+      "release_status": "candidate; rights and learner validation pending",
+      "source": "User-supplied EDULINKED EASY READ ACCESSIBILITY IMAGERY.zip",
+      "source_filenames": [
+        "EL-ER-ACCESS-Stop-Activity-v01.png"
+      ],
+      "original_filename": "EL-ER-ACCESS-Stop-Activity-v01.png",
+      "original_sha256": "f692cb4710932243542d374ea167292595406867133b64b246b70d795d0fc7ac",
+      "media_type": "image/png",
+      "width_px": 1448,
+      "height_px": 1086,
+      "transparent_alpha": false,
+      "communication_function": [
+        "refuse"
+      ],
+      "communication_function_status": "candidate based on source label and visual inspection",
+      "accessibility_review": "thumbnail visually inspected; semantic review required",
+      "semantic_review_required": true,
+      "cognitive_accessibility_status": "not formally assessed",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "legibility_tests": [],
+      "visual_complexity": "not formally rated",
+      "use_constraints": [
+        "Use with plain-language labels; not validated for unlabelled AAC communication."
+      ],
+      "potential_learning_applications": [
+        "community programmes",
+        "accessible events",
+        "libraries",
+        "workshops",
+        "Assistive Access Curriculum Packs"
+      ],
+      "learning_outcomes_verified": false,
+      "related_asset_ids": [],
+      "related_concepts": [],
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/community/v1/images/EL-ER-ACCESS-Stop-Activity-v01.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/images/EL-ER-ACCESS-Stop-Activity-v01.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/assets.json",
+      "retrieval_status": "staged_not_uploaded",
+      "legacy_aliases_searchable": false,
+      "sha256": "d87def5a963b307c99f6902b59e684ab9649aec9ea8a59bc7e94d62fc5753b4a"
+    },
+    {
+      "id": "EL-ER-ACCESS-Visual-Schedule-v01",
+      "version": "1.0.0",
+      "collection_id": "EL-REALISTIC-EASY-READ-V1-COMMUNITY-ACCESS-PARTICIPATION",
+      "title": "Use a visual schedule",
+      "canonical_filename": "EL-ER-ACCESS-Visual-Schedule-v01.png",
+      "path": "collections/community/v1/images/EL-ER-ACCESS-Visual-Schedule-v01.png",
+      "repo_path": "collections/community/v1/images/EL-ER-ACCESS-Visual-Schedule-v01.png",
+      "primary_concept": "Use a visual schedule",
+      "plain_language_label": "Use a visual schedule",
+      "alt_text": "A participant holds up a page with a sequence of picture-based rows.",
+      "description": "A participant holds up a page with a sequence of picture-based rows.",
+      "easy_read_purpose": "Use a visual schedule",
+      "topic": "community-access-participation",
+      "subtopic": "communication and access choices",
+      "classification": [
+        "Easy Read",
+        "AAC visual learning support",
+        "Community accessibility"
+      ],
+      "asset_type": "realistic visual learning support",
+      "symbol_type": "realistic visual support",
+      "synonyms": [
+        "visual timetable",
+        "picture schedule",
+        "what happens next",
+        "routine"
+      ],
+      "keywords": [
+        "AAC",
+        "Easy Read",
+        "Use a visual schedule",
+        "community access",
+        "disability inclusion",
+        "participation",
+        "picture schedule",
+        "routine",
+        "visual timetable",
+        "what happens next"
+      ],
+      "language": "en-AU",
+      "co_brands": [
+        "EduLinked",
+        "EduPsyched"
+      ],
+      "branding_relationship": "co-branded collection presentation; legal ownership not inferred",
+      "copyright_holder": "NOASSERTION",
+      "licence": "NOASSERTION",
+      "licence_status": "pending-rights-verification",
+      "release_status": "candidate; rights and learner validation pending",
+      "source": "User-supplied EDULINKED EASY READ ACCESSIBILITY IMAGERY.zip",
+      "source_filenames": [
+        "EL-ER-ACCESS-Visual-Schedule-v01.png"
+      ],
+      "original_filename": "EL-ER-ACCESS-Visual-Schedule-v01.png",
+      "original_sha256": "fded693ef149d9a418fbb4e590e36d0dba79efa2c6b82845c2c60d2bd9f77963",
+      "media_type": "image/png",
+      "width_px": 1448,
+      "height_px": 1086,
+      "transparent_alpha": false,
+      "communication_function": [
+        "navigate"
+      ],
+      "communication_function_status": "candidate based on source label and visual inspection",
+      "accessibility_review": "thumbnail visually inspected; learner validation pending",
+      "semantic_review_required": false,
+      "cognitive_accessibility_status": "not formally assessed",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "legibility_tests": [],
+      "visual_complexity": "not formally rated",
+      "use_constraints": [
+        "Use with plain-language labels; not validated for unlabelled AAC communication."
+      ],
+      "potential_learning_applications": [
+        "community programmes",
+        "accessible events",
+        "libraries",
+        "workshops",
+        "Assistive Access Curriculum Packs"
+      ],
+      "learning_outcomes_verified": false,
+      "related_asset_ids": [],
+      "related_concepts": [],
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/community/v1/images/EL-ER-ACCESS-Visual-Schedule-v01.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/images/EL-ER-ACCESS-Visual-Schedule-v01.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/assets.json",
+      "retrieval_status": "staged_not_uploaded",
+      "legacy_aliases_searchable": false,
+      "sha256": "ce6d4024f7b5cd536a8f1463c7e615ba0b041d06549fe08eb0cae662474fa806"
+    },
+    {
+      "id": "EL-ER-ACCESS-Written-Instructions-v01",
+      "version": "1.0.0",
+      "collection_id": "EL-REALISTIC-EASY-READ-V1-COMMUNITY-ACCESS-PARTICIPATION",
+      "title": "Use written instructions",
+      "canonical_filename": "EL-ER-ACCESS-Written-Instructions-v01.png",
+      "path": "collections/community/v1/images/EL-ER-ACCESS-Written-Instructions-v01.png",
+      "repo_path": "collections/community/v1/images/EL-ER-ACCESS-Written-Instructions-v01.png",
+      "primary_concept": "Use written instructions",
+      "plain_language_label": "Use written instructions",
+      "alt_text": "A participant reads a sheet of printed instructions while another person observes.",
+      "description": "A participant reads a sheet of printed instructions while another person observes.",
+      "easy_read_purpose": "Use written instructions",
+      "topic": "community-access-participation",
+      "subtopic": "communication and access choices",
+      "classification": [
+        "Easy Read",
+        "AAC visual learning support",
+        "Community accessibility"
+      ],
+      "asset_type": "realistic visual learning support",
+      "symbol_type": "realistic visual support",
+      "synonyms": [
+        "written information",
+        "read instructions",
+        "written steps",
+        "printed instructions"
+      ],
+      "keywords": [
+        "AAC",
+        "Easy Read",
+        "Use written instructions",
+        "community access",
+        "disability inclusion",
+        "participation",
+        "printed instructions",
+        "read instructions",
+        "written information",
+        "written steps"
+      ],
+      "language": "en-AU",
+      "co_brands": [
+        "EduLinked",
+        "EduPsyched"
+      ],
+      "branding_relationship": "co-branded collection presentation; legal ownership not inferred",
+      "copyright_holder": "NOASSERTION",
+      "licence": "NOASSERTION",
+      "licence_status": "pending-rights-verification",
+      "release_status": "candidate; rights and learner validation pending",
+      "source": "User-supplied EDULINKED EASY READ ACCESSIBILITY IMAGERY.zip",
+      "source_filenames": [
+        "EL-ER-ACCESS-Written-Instructions-v01.png"
+      ],
+      "original_filename": "EL-ER-ACCESS-Written-Instructions-v01.png",
+      "original_sha256": "302d4e87b255217e92fb74bc2a42ef9231465f4c3be82b37f0f6aa04d7173598",
+      "media_type": "image/png",
+      "width_px": 1448,
+      "height_px": 1086,
+      "transparent_alpha": false,
+      "communication_function": [
+        "choose"
+      ],
+      "communication_function_status": "candidate based on source label and visual inspection",
+      "accessibility_review": "thumbnail visually inspected; learner validation pending",
+      "semantic_review_required": false,
+      "cognitive_accessibility_status": "not formally assessed",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "legibility_tests": [],
+      "visual_complexity": "not formally rated",
+      "use_constraints": [
+        "Use with plain-language labels; not validated for unlabelled AAC communication."
+      ],
+      "potential_learning_applications": [
+        "community programmes",
+        "accessible events",
+        "libraries",
+        "workshops",
+        "Assistive Access Curriculum Packs"
+      ],
+      "learning_outcomes_verified": false,
+      "related_asset_ids": [],
+      "related_concepts": [],
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/community/v1/images/EL-ER-ACCESS-Written-Instructions-v01.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/images/EL-ER-ACCESS-Written-Instructions-v01.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/community/v1/assets.json",
+      "retrieval_status": "staged_not_uploaded",
+      "legacy_aliases_searchable": false,
+      "sha256": "f102dea99d6d182bb86a7a6b721070ccb2f0b44628e50a538ba20a8885dbe782"
+    }
+  ]
+}
