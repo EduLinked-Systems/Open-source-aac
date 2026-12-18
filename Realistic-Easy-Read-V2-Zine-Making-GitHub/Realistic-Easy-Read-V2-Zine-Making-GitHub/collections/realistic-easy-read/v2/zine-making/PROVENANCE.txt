@@ -1,0 +1,12 @@
+Margins & Voices — Ipswich Reflections | Assistive Access Curriculum Pack prototype
+Semantic revision review — 18 December 2026
+Source: https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices
+V05 original 47 IDs and source SHA-256 values preserved.
+Context source: https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Rollos_World_Ipswich_Heritage_Archive_V03/metadata/bremer-evidence.csv
+Rights review: https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Rollos_World_Ipswich_Heritage_Archive_V03/metadata/Rollos_World_V03_Rights_and_Institutional_Checks.md
+Learning context: https://github.com/Sarah-Ailish-McLoughlin/Ipswich-City-Council-Project-Margins-Voices/blob/main/Margins_Voices_Open_Learning_Resources_GitHub_V05_RELEASE/text/MV-LEARN-008--zines-changed-the-world-learning-guide.txt
+Original educational content: CC BY 4.0 as authorised by applicant; preserve original credits.
+Rollo's World is a separate family-led archive: Ateisha Rollason, family archival author; Teish the Bird Publications, archival custodian. No uncleared historic poster, photograph, artwork, record sleeve or third-party image reproduced in these editorial illustrations. No scene is evidence of an actual event. Historical themes are based on retained archive records and oral testimony; the visual details are contemporary editorial interpretation. The oral testimony source is Ian Davies, interviewer Phil Parker, State Library of Queensland, 18372532080-0003 (CC BY 4.0 transcript); https://digital.slq.qld.gov.au/delivery/DeliveryManagerServlet?dps_func=stream&dps_pid=FL3802967.
+No changes made to GitHub; no public release, print order, or accuracy/comprehension certification. Review gate remains open.
+
+Small-size visual review: all 47 reviewed on 128px and 64px contact sheets. Main actions remain broadly visible at 128px; detailed booklet/page illustrations and several distinctions are not reliable at 64px. Use large card artwork with text labels; do not claim unaided symbol comprehension or AAC validation. Some retained secondary imagery remains generic where needed to preserve the core action.
