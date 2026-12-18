@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0.0",
+  "collection_id": "EL-REALISTIC-EASY-READ-V1-DIGITAL-CONFIDENCE",
+  "collection_name": "Realistic Easy Read V1 - Digital Confidence",
+  "topic": "digital-confidence",
+  "assets": [
+    {
+      "id": "EL-DIG-Community-WiFi-v01",
+      "version": "1.0.0",
+      "collection_id": "EL-REALISTIC-EASY-READ-V1-DIGITAL-CONFIDENCE",
+      "title": "Use community Wi-Fi",
+      "topic": "digital-confidence",
+      "subtopic": "connectivity",
+      "keywords": [
+        "digital confidence",
+        "digital literacy",
+        "realistic easy read",
+        "public wifi",
+        "internet access",
+        "library",
+        "wireless network",
+        "community internet",
+        "safe connection"
+      ],
+      "alt_text": "A person holds a smartphone beside a Wi-Fi symbol on a table in a library.",
+      "easy_read_purpose": "Find and use community internet access.",
+      "language": "en-AU",
+      "path": "collections/realistic-easy-read/v1/digital-confidence/images/EL-DIG-Community-WiFi-v01.png",
+      "media_type": "image/png",
+      "width_px": 1448,
+      "height_px": 1086,
+      "sha256": "ca59cede6674b3cb60e7f0678fa3377dae0dee79a3d1e8f4b1f3180c8c35922e",
+      "source_filenames": [
+        "EL-DIG-Community-WiFi-v01 (1).png"
+      ],
+      "source": "User supplied DIGITAL CONFIDENCE.zip, 2026-12-18",
+      "licence": "NOASSERTION",
+      "licence_status": "pending-rights-verification",
+      "accessibility_review": "Visual thumbnail reviewed; full semantic and accessibility approval pending",
+      "asset_type": "realistic visual learning support"
+    },
+    {
+      "id": "EL-DIG-Private-Password-v01",
+      "version": "1.0.0",
+      "collection_id": "EL-REALISTIC-EASY-READ-V1-DIGITAL-CONFIDENCE",
+      "title": "Keep your password private",
+      "topic": "digital-confidence",
+      "subtopic": "password-security",
+      "keywords": [
+        "digital confidence",
+        "digital literacy",
+        "realistic easy read",
+        "password",
+        "login",
+        "authentication",
+        "credentials",
+        "account security",
+        "private password"
+      ],
+      "alt_text": "A person sits at a laptop showing a lock and masked password field, with a checklist beside it.",
+      "easy_read_purpose": "Keep your password private.",
+      "language": "en-AU",
+      "path": "collections/realistic-easy-read/v1/digital-confidence/images/EL-DIG-Private-Password-v01.png",
+      "media_type": "image/png",
+      "width_px": 1448,
+      "height_px": 1086,
+      "sha256": "bf9aa414f871e232b8ed23d9ba7c152b0b60880585e00fae2e3edcd0663b29c1",
+      "source_filenames": [
+        "EL-DIG-Private-Password-v01 (1).png"
+      ],
+      "source": "User supplied DIGITAL CONFIDENCE.zip, 2026-12-18",
+      "licence": "NOASSERTION",
+      "licence_status": "pending-rights-verification",
+      "accessibility_review": "Visual thumbnail reviewed; full semantic and accessibility approval pending",
+      "asset_type": "realistic visual learning support"
+    },
+    {
+      "id": "EL-DIG-Profile-Privacy-Choice-v01",
+      "version": "1.0.0",
+      "collection_id": "EL-REALISTIC-EASY-READ-V1-DIGITAL-CONFIDENCE",
+      "title": "Choose profile privacy settings",
+      "topic": "digital-confidence",
+      "subtopic": "online-privacy",
+      "keywords": [
+        "digital confidence",
+        "digital literacy",
+        "realistic easy read",
+        "privacy settings",
+        "social media",
+        "profile visibility",
+        "personal information",
+        "account privacy",
+        "sharing permissions"
+      ],
+      "alt_text": "A person looks at a laptop displaying a profile symbol, a shield with a lock and two toggle switches.",
+      "easy_read_purpose": "Choose who can see your profile information.",
+      "language": "en-AU",
+      "path": "collections/realistic-easy-read/v1/digital-confidence/images/EL-DIG-Profile-Privacy-Choice-v01.jpg",
+      "media_type": "image/jpeg",
+      "width_px": 376,
+      "height_px": 333,
+      "sha256": "98af2ffabb252f31f3c08f72554bce267ad35dd6015e71434d57d881c239f0e9",
+      "source_filenames": [
+        "EL-DIG-Profile-Privacy-Choice-v01 (1).jpg"
+      ],
+      "source": "User supplied DIGITAL CONFIDENCE.zip, 2026-12-18",
+      "licence": "NOASSERTION",
+      "licence_status": "pending-rights-verification",
+      "accessibility_review": "Visual thumbnail reviewed; full semantic and accessibility approval pending",
+      "asset_type": "realistic visual learning support"
+    },
+    {
+      "id": "EL-DIG-Suspicious-Message-v01",
+      "version": "1.0.0",
+      "collection_id": "EL-REALISTIC-EASY-READ-V1-DIGITAL-CONFIDENCE",
+      "title": "Recognise a suspicious message",
+      "topic": "digital-confidence",
+      "subtopic": "online-safety",
+      "keywords": [
+        "digital confidence",
+        "digital literacy",
+        "realistic easy read",
+        "scam",
+        "phishing",
+        "fraud",
+        "suspicious text",
+        "SMS",
+        "message safety",
+        "stop and check"
+      ],
+      "alt_text": "A person looks thoughtfully at a smartphone while sitting at a table.",
+      "easy_read_purpose": "Stop and check a message that may be suspicious.",
+      "language": "en-AU",
+      "path": "collections/realistic-easy-read/v1/digital-confidence/images/EL-DIG-Suspicious-Message-v01.png",
+      "media_type": "image/png",
+      "width_px": 1448,
+      "height_px": 1086,
+      "sha256": "d95def096acaf265c60811f1784cdc49461bb0af2a8163678062612febba1cf4",
+      "source_filenames": [
+        "EL-DIG-Suspicious-Message-v01 (1).png"
+      ],
+      "source": "User supplied DIGITAL CONFIDENCE.zip, 2026-12-18",
+      "licence": "NOASSERTION",
+      "licence_status": "pending-rights-verification",
+      "accessibility_review": "Visual thumbnail reviewed; full semantic and accessibility approval pending",
+      "asset_type": "realistic visual learning support"
+    }
+  ]
+}
