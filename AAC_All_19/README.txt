@@ -1,0 +1,1 @@
+19 distinct verified review-only ZIPs; 155 asset records. Batch 19 restored from original archive. Batches 01–18 unchanged. Extract one package at a time. Conditional publication authority is not execution. Existing accessibility and rights limitations retained. No publication.
