@@ -1,0 +1,29 @@
+{
+  "package_id": "EL-SELF-DIRECTED-LEARNING-HISTORICAL-17",
+  "asset_count": 3,
+  "release_status": "review-only",
+  "originals_preserved": true,
+  "assets": [
+    {
+      "id": "historical-17-ask-for-help",
+      "path": "collections/illustrated-aac/historical/self-directed-learning-17/images/self-directed-learning-ask-for-help.png",
+      "sha256": "991cd729041005f7c0ab6ae828037b0a4d3eee20f46c8499bb66a7564d31f70e",
+      "source_file_id": "file_00000000dcd0820ba39eed7171a1a402"
+    },
+    {
+      "id": "historical-17-choose-one-sheet",
+      "path": "collections/illustrated-aac/historical/self-directed-learning-17/images/self-directed-learning-choose-one-sheet.png",
+      "sha256": "0a7cb674bb5e19a871a31fdbbae2a7dddf72437b7d852ae1c6c2b46efe627774",
+      "source_file_id": "file_00000000701c81f6abb2852c4297a92a"
+    },
+    {
+      "id": "historical-17-take-a-break",
+      "path": "collections/illustrated-aac/historical/self-directed-learning-17/images/self-directed-learning-take-a-break.png",
+      "sha256": "73b8cb70c6613a115729fd7b3783730f2a700281757954c07bd01dffc2f0f95a",
+      "source_file_id": "file_0000000024b0820b9fef4006779c4eb3"
+    }
+  ],
+  "licence": "CC-BY-NC-4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending."
+}

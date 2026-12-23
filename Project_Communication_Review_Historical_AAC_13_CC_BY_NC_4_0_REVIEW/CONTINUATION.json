@@ -1,0 +1,61 @@
+{
+  "package_id": "EL-PROJECT-COMMUNICATION-REVIEW-HISTORICAL-13",
+  "date": "2026-12-19",
+  "status": "verified ZIP; review-only",
+  "previous_package": "EL-BUSINESS-STRUCTURES-RAINBOW-OUTLINE-HISTORICAL-12",
+  "completed_august_october_source_members": [
+    "older_aac/bb-aac-015-supplier-agreement-centered-transparent.png",
+    "older_aac/bb-aac-017-business-setup-checklist-centered-transparent.png",
+    "older_aac/Rainbow Business Compliance Icon Set.png",
+    "older_aac/Rainbow Outline Business Icon Set.png",
+    "older_aac/AAC Communication Icons Grid.png",
+    "older_aac/EduLinked Communication Access Cards.png",
+    "older_aac/Inclusive AAC Communication Icon Sheet.png",
+    "older_aac/Amplify Youth AAC Icon Gallery.png",
+    "older_aac/Amplify Youth AAC Icon Set.png",
+    "older_aac/AAC Pictogram Icon Grid.png",
+    "older_aac/AAC Zine and Consent Icon Set.png",
+    "older_aac/Auslan Icon Set Resource Sheet.png",
+    "older_aac/business-bytes-original-aac-contact-sheet.png"
+  ],
+  "remaining_originals_in_recovery_zip": 0,
+  "source": "ChatGPT Library",
+  "selected_original_count": 3,
+  "source_file_ids": [
+    "file_0000000011dc820bb83da676474d7147",
+    "file_0000000000ac820bbd775543dc6416c5",
+    "file_000000008594820b8e97c4c766676468"
+  ],
+  "source_members": [
+    "el-aac-about-this-project-v01.png",
+    "el-aac-communication-choice-person-choosing-communication-method-v01.png",
+    "el-aac-human-review-required-v01.png"
+  ],
+  "source_hashes": [
+    "22a2c4be8a6fc5d5eb82cfc218da76a9d3d232da1c83bd05253cbaeaf88f79ae",
+    "3b9e7d368e7060e7b8c0fbe9022ee6d5912201cd8861791f5e46217c0668c2ba",
+    "1a95dda59dd0bc555d4ea904a7b33a8ce9a2acede46a40c12778bd6b8e5ee240"
+  ],
+  "asset_ids": [
+    "el-aac-about-this-project-v01",
+    "el-aac-communication-choice-person-choosing-communication-method-v01",
+    "el-aac-human-review-required-v01"
+  ],
+  "derived_asset_count": 3,
+  "cumulative_packages": 13,
+  "cumulative_individual_assets": 137,
+  "cumulative_additional_cards": 8,
+  "catalogue_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/aac-seo/catalog.json",
+  "catalogue_blob_sha": "52e26c36322b8376b6501a984748c4ab6c1c4e5a",
+  "catalogue_source_tree_sha": "eaf5e394d1b6516e02bce313d5ee9df9487544d8",
+  "catalogue_asset_count": 247,
+  "supplemental_count": 2,
+  "next_action": "Select next coherent November historical collection; exclude these three filenames and their (1) variants unless proven semantically distinct; check November 3 trusted-wifi/wifi-settings/password-privacy/block/report family against catalogue before materializing. Do not repackage August–October. Gallery not available through current tools; use Library originals.",
+  "rights": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+  "external_mutations": false,
+  "actions_dispatches": 0,
+  "regeneration": 0,
+  "licence": "CC-BY-NC-4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending."
+}

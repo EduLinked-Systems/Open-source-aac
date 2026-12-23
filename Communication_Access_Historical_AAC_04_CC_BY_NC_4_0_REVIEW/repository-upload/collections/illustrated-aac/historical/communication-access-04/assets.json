@@ -1,0 +1,873 @@
+{
+  "schema_version": "2.0.0",
+  "collection_id": "EL-COMMUNICATION-ACCESS-ILLUSTRATED-HISTORICAL-04",
+  "title": "Historical communication access illustrations",
+  "asset_count": 8,
+  "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+  "assets": [
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-ca-h04-communication-options",
+      "id_authority": "Package-local provisional ID; canonical SharePoint binding pending",
+      "collection_id": "EL-COMMUNICATION-ACCESS-ILLUSTRATED-HISTORICAL-04",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-black-outline",
+      "topic": "communication-access",
+      "subtopic": "communication-options",
+      "primary_concept": "Communication options",
+      "plain_language_label": "I can communicate in different ways",
+      "title": "Communication options",
+      "alt_text": "A person surrounded by pictures of speech, a symbol board, hand gestures and writing.",
+      "description": "A person surrounded by pictures of speech, a symbol board, hand gestures and writing.",
+      "keywords": [
+        "multimodal communication",
+        "communication choice",
+        "communication preferences",
+        "AAC",
+        "writing",
+        "gesture",
+        "Easy Read",
+        "AAC",
+        "EduLinked"
+      ],
+      "synonyms": [
+        "I can communicate in different ways"
+      ],
+      "canonical_filename": "el-ca-h04-communication-options.png",
+      "repo_path": "collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-communication-options.png",
+      "path": "collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-communication-options.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-communication-options.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-communication-options.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/communication-access-04/assets.json",
+      "media_type": "image/png",
+      "width_px": 538,
+      "height_px": 538,
+      "transparent_alpha": true,
+      "sha256": "4c138af147372787183238419d2f7e018234321171f9886a918a1330b1f8295b",
+      "source_filenames": [
+        "AAC Communication Icons Grid.png"
+      ],
+      "source_archive_member": "older_aac/AAC Communication Icons Grid.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "ea21c4bdd0a3945188124f20ff6216eb1682eb5364ff4231ba91bdf39d78ee6c",
+      "source_crop_box_px": [
+        0,
+        0,
+        538,
+        389
+      ],
+      "source": "Original sheet preserved byte-for-byte; crop and transparent square padding; divider masked outside figure",
+      "original_generation_date": null,
+      "original_generation_date_range": "August–October 2026 (reported recovery range; exact date unverified)",
+      "original_prompt_status": "Targeted historical chat search found no match; labels inferred from imagery",
+      "classification": [
+        "Easy Read",
+        "AAC candidate",
+        "communication access"
+      ],
+      "programmes": [],
+      "co_brands": [],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128px white-background preview; learner validation pending",
+      "semantic_review": "Candidate inferred from image",
+      "cognitive_accessibility": "pending",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "accessibility_approval": "pending",
+      "communication_function": [
+        "express preferences"
+      ],
+      "communication_function_status": "Candidate, not validated",
+      "symbol_type": "contextual illustration",
+      "asset_type": "illustration",
+      "representation": "pictorial",
+      "complexity": "high",
+      "use_constraints": [
+        "Pair with plain-language labels and confirm intended meaning with user.",
+        "Do not infer consent or comprehension from a selected symbol.",
+        "Respect all communication modalities; do not infer a persons abilities from the symbol."
+      ],
+      "metadata_embedding": "external JSON; original preserved"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-ca-h04-conversation",
+      "id_authority": "Package-local provisional ID; canonical SharePoint binding pending",
+      "collection_id": "EL-COMMUNICATION-ACCESS-ILLUSTRATED-HISTORICAL-04",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-black-outline",
+      "topic": "communication-access",
+      "subtopic": "conversation",
+      "primary_concept": "Conversation",
+      "plain_language_label": "Talk with me",
+      "title": "Conversation",
+      "alt_text": "Two overlapping blue and green speech bubbles.",
+      "description": "Two overlapping blue and green speech bubbles.",
+      "keywords": [
+        "conversation",
+        "chat",
+        "talk",
+        "interaction",
+        "speech bubbles",
+        "Easy Read",
+        "AAC",
+        "EduLinked"
+      ],
+      "synonyms": [
+        "Talk with me"
+      ],
+      "canonical_filename": "el-ca-h04-conversation.png",
+      "repo_path": "collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-conversation.png",
+      "path": "collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-conversation.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-conversation.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-conversation.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/communication-access-04/assets.json",
+      "media_type": "image/png",
+      "width_px": 530,
+      "height_px": 530,
+      "transparent_alpha": true,
+      "sha256": "d59ab5b7c386bd343475bf3778283f2b311d43736f32b1a1e3e0c551f7b30af3",
+      "source_filenames": [
+        "AAC Communication Icons Grid.png"
+      ],
+      "source_archive_member": "older_aac/AAC Communication Icons Grid.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "ea21c4bdd0a3945188124f20ff6216eb1682eb5364ff4231ba91bdf39d78ee6c",
+      "source_crop_box_px": [
+        550,
+        0,
+        1080,
+        357
+      ],
+      "source": "Original sheet preserved byte-for-byte; crop and transparent square padding",
+      "original_generation_date": null,
+      "original_generation_date_range": "August–October 2026 (reported recovery range; exact date unverified)",
+      "original_prompt_status": "Targeted historical chat search found no match; labels inferred from imagery",
+      "classification": [
+        "Easy Read",
+        "AAC candidate",
+        "communication access"
+      ],
+      "programmes": [],
+      "co_brands": [],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128px white-background preview; learner validation pending",
+      "semantic_review": "Candidate inferred from image",
+      "cognitive_accessibility": "pending",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "accessibility_approval": "pending",
+      "communication_function": [
+        "request interaction"
+      ],
+      "communication_function_status": "Candidate, not validated",
+      "symbol_type": "candidate communication pictogram",
+      "asset_type": "illustration",
+      "representation": "pictorial",
+      "complexity": "low",
+      "use_constraints": [
+        "Pair with plain-language labels and confirm intended meaning with user.",
+        "Do not infer consent or comprehension from a selected symbol.",
+        "Respect all communication modalities; do not infer a persons abilities from the symbol."
+      ],
+      "metadata_embedding": "external JSON; original preserved"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-ca-h04-aac-device",
+      "id_authority": "Package-local provisional ID; canonical SharePoint binding pending",
+      "collection_id": "EL-COMMUNICATION-ACCESS-ILLUSTRATED-HISTORICAL-04",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-black-outline",
+      "topic": "communication-access",
+      "subtopic": "aac-device",
+      "primary_concept": "AAC device",
+      "plain_language_label": "I use AAC",
+      "title": "AAC device",
+      "alt_text": "A tablet displaying six colourful picture buttons.",
+      "description": "A tablet displaying six colourful picture buttons.",
+      "keywords": [
+        "AAC device",
+        "communication tablet",
+        "symbol board",
+        "picture communication",
+        "speech generating device",
+        "Easy Read",
+        "AAC",
+        "EduLinked"
+      ],
+      "synonyms": [
+        "I use AAC"
+      ],
+      "canonical_filename": "el-ca-h04-aac-device.png",
+      "repo_path": "collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-aac-device.png",
+      "path": "collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-aac-device.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-aac-device.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-aac-device.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/communication-access-04/assets.json",
+      "media_type": "image/png",
+      "width_px": 532,
+      "height_px": 532,
+      "transparent_alpha": true,
+      "sha256": "e4771715592137bd9563c1a832792d625f960104439bef711737652eb13ed9d3",
+      "source_filenames": [
+        "AAC Communication Icons Grid.png"
+      ],
+      "source_archive_member": "older_aac/AAC Communication Icons Grid.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "ea21c4bdd0a3945188124f20ff6216eb1682eb5364ff4231ba91bdf39d78ee6c",
+      "source_crop_box_px": [
+        1091,
+        0,
+        1623,
+        357
+      ],
+      "source": "Original sheet preserved byte-for-byte; crop and transparent square padding",
+      "original_generation_date": null,
+      "original_generation_date_range": "August–October 2026 (reported recovery range; exact date unverified)",
+      "original_prompt_status": "Targeted historical chat search found no match; labels inferred from imagery",
+      "classification": [
+        "Easy Read",
+        "AAC candidate",
+        "communication access"
+      ],
+      "programmes": [],
+      "co_brands": [],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128px white-background preview; learner validation pending",
+      "semantic_review": "Candidate inferred from image",
+      "cognitive_accessibility": "pending",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "accessibility_approval": "pending",
+      "communication_function": [
+        "identify communication method"
+      ],
+      "communication_function_status": "Candidate, not validated",
+      "symbol_type": "candidate communication pictogram",
+      "asset_type": "illustration",
+      "representation": "pictorial",
+      "complexity": "medium",
+      "use_constraints": [
+        "Pair with plain-language labels and confirm intended meaning with user.",
+        "Do not infer consent or comprehension from a selected symbol.",
+        "Respect all communication modalities; do not infer a persons abilities from the symbol."
+      ],
+      "metadata_embedding": "external JSON; original preserved"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-ca-h04-hand-gestures",
+      "id_authority": "Package-local provisional ID; canonical SharePoint binding pending",
+      "collection_id": "EL-COMMUNICATION-ACCESS-ILLUSTRATED-HISTORICAL-04",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-black-outline",
+      "topic": "communication-access",
+      "subtopic": "hand-gestures",
+      "primary_concept": "Hand gestures",
+      "plain_language_label": "Use signs or gestures",
+      "title": "Hand gestures",
+      "alt_text": "Two hands making gestures with fingers curved into circles.",
+      "description": "Two hands making gestures with fingers curved into circles.",
+      "keywords": [
+        "gesture",
+        "signing",
+        "visual communication",
+        "hand signs",
+        "communication method",
+        "Easy Read",
+        "AAC",
+        "EduLinked"
+      ],
+      "synonyms": [
+        "Use signs or gestures"
+      ],
+      "canonical_filename": "el-ca-h04-hand-gestures.png",
+      "repo_path": "collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-hand-gestures.png",
+      "path": "collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-hand-gestures.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-hand-gestures.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-hand-gestures.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/communication-access-04/assets.json",
+      "media_type": "image/png",
+      "width_px": 538,
+      "height_px": 538,
+      "transparent_alpha": true,
+      "sha256": "10344f465fb51b11293a2a015b600527e8988c9592a8f1c00f9d81848981cf02",
+      "source_filenames": [
+        "AAC Communication Icons Grid.png"
+      ],
+      "source_archive_member": "older_aac/AAC Communication Icons Grid.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "ea21c4bdd0a3945188124f20ff6216eb1682eb5364ff4231ba91bdf39d78ee6c",
+      "source_crop_box_px": [
+        1634,
+        0,
+        2172,
+        357
+      ],
+      "source": "Original sheet preserved byte-for-byte; crop and transparent square padding",
+      "original_generation_date": null,
+      "original_generation_date_range": "August–October 2026 (reported recovery range; exact date unverified)",
+      "original_prompt_status": "Targeted historical chat search found no match; labels inferred from imagery",
+      "classification": [
+        "Easy Read",
+        "AAC candidate",
+        "communication access"
+      ],
+      "programmes": [],
+      "co_brands": [],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128px white-background preview; learner validation pending",
+      "semantic_review": "Candidate inferred from image",
+      "cognitive_accessibility": "pending",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "accessibility_approval": "pending",
+      "communication_function": [
+        "identify communication method"
+      ],
+      "communication_function_status": "Candidate, not validated",
+      "symbol_type": "candidate communication pictogram",
+      "asset_type": "illustration",
+      "representation": "pictorial",
+      "complexity": "low",
+      "use_constraints": [
+        "Pair with plain-language labels and confirm intended meaning with user.",
+        "Do not infer consent or comprehension from a selected symbol.",
+        "Hand gestures are generic illustrations, not verified Auslan signs."
+      ],
+      "metadata_embedding": "external JSON; original preserved"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-ca-h04-writing",
+      "id_authority": "Package-local provisional ID; canonical SharePoint binding pending",
+      "collection_id": "EL-COMMUNICATION-ACCESS-ILLUSTRATED-HISTORICAL-04",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-black-outline",
+      "topic": "communication-access",
+      "subtopic": "writing",
+      "primary_concept": "Writing",
+      "plain_language_label": "Write it down",
+      "title": "Writing",
+      "alt_text": "A white document with black lines and a yellow pencil.",
+      "description": "A white document with black lines and a yellow pencil.",
+      "keywords": [
+        "write",
+        "writing",
+        "written information",
+        "written communication",
+        "pencil",
+        "Easy Read",
+        "AAC",
+        "EduLinked"
+      ],
+      "synonyms": [
+        "Write it down"
+      ],
+      "canonical_filename": "el-ca-h04-writing.png",
+      "repo_path": "collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-writing.png",
+      "path": "collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-writing.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-writing.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-writing.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/communication-access-04/assets.json",
+      "media_type": "image/png",
+      "width_px": 538,
+      "height_px": 538,
+      "transparent_alpha": true,
+      "sha256": "a34f6cc6098ddd116c6f206178f1b1a41a590989a0462cd1bc475c499b507c94",
+      "source_filenames": [
+        "AAC Communication Icons Grid.png"
+      ],
+      "source_archive_member": "older_aac/AAC Communication Icons Grid.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "ea21c4bdd0a3945188124f20ff6216eb1682eb5364ff4231ba91bdf39d78ee6c",
+      "source_crop_box_px": [
+        0,
+        389,
+        538,
+        724
+      ],
+      "source": "Original sheet preserved byte-for-byte; crop and transparent square padding",
+      "original_generation_date": null,
+      "original_generation_date_range": "August–October 2026 (reported recovery range; exact date unverified)",
+      "original_prompt_status": "Targeted historical chat search found no match; labels inferred from imagery",
+      "classification": [
+        "Easy Read",
+        "AAC candidate",
+        "communication access"
+      ],
+      "programmes": [],
+      "co_brands": [],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128px white-background preview; learner validation pending",
+      "semantic_review": "Candidate inferred from image",
+      "cognitive_accessibility": "pending",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "accessibility_approval": "pending",
+      "communication_function": [
+        "request written information"
+      ],
+      "communication_function_status": "Candidate, not validated",
+      "symbol_type": "candidate communication pictogram",
+      "asset_type": "illustration",
+      "representation": "pictorial",
+      "complexity": "low",
+      "use_constraints": [
+        "Pair with plain-language labels and confirm intended meaning with user.",
+        "Do not infer consent or comprehension from a selected symbol.",
+        "Respect all communication modalities; do not infer a persons abilities from the symbol."
+      ],
+      "metadata_embedding": "external JSON; original preserved"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-ca-h04-speaking",
+      "id_authority": "Package-local provisional ID; canonical SharePoint binding pending",
+      "collection_id": "EL-COMMUNICATION-ACCESS-ILLUSTRATED-HISTORICAL-04",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-black-outline",
+      "topic": "communication-access",
+      "subtopic": "speaking",
+      "primary_concept": "Speaking",
+      "plain_language_label": "Speak",
+      "title": "Speaking",
+      "alt_text": "A side profile of a person with three sound lines coming from their mouth.",
+      "description": "A side profile of a person with three sound lines coming from their mouth.",
+      "keywords": [
+        "speech",
+        "speaking",
+        "voice",
+        "oral communication",
+        "Easy Read",
+        "AAC",
+        "EduLinked"
+      ],
+      "synonyms": [
+        "Speak"
+      ],
+      "canonical_filename": "el-ca-h04-speaking.png",
+      "repo_path": "collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-speaking.png",
+      "path": "collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-speaking.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-speaking.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-speaking.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/communication-access-04/assets.json",
+      "media_type": "image/png",
+      "width_px": 530,
+      "height_px": 530,
+      "transparent_alpha": true,
+      "sha256": "2ff3114583925f7bbc935b0808a1d5f16fefb2e08a1385f6b20067bec5b589c1",
+      "source_filenames": [
+        "AAC Communication Icons Grid.png"
+      ],
+      "source_archive_member": "older_aac/AAC Communication Icons Grid.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "ea21c4bdd0a3945188124f20ff6216eb1682eb5364ff4231ba91bdf39d78ee6c",
+      "source_crop_box_px": [
+        550,
+        367,
+        1080,
+        724
+      ],
+      "source": "Original sheet preserved byte-for-byte; crop and transparent square padding",
+      "original_generation_date": null,
+      "original_generation_date_range": "August–October 2026 (reported recovery range; exact date unverified)",
+      "original_prompt_status": "Targeted historical chat search found no match; labels inferred from imagery",
+      "classification": [
+        "Easy Read",
+        "AAC candidate",
+        "communication access"
+      ],
+      "programmes": [],
+      "co_brands": [],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128px white-background preview; learner validation pending",
+      "semantic_review": "Candidate inferred from image",
+      "cognitive_accessibility": "pending",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "accessibility_approval": "pending",
+      "communication_function": [
+        "identify communication method"
+      ],
+      "communication_function_status": "Candidate, not validated",
+      "symbol_type": "candidate communication pictogram",
+      "asset_type": "illustration",
+      "representation": "pictorial",
+      "complexity": "low",
+      "use_constraints": [
+        "Pair with plain-language labels and confirm intended meaning with user.",
+        "Do not infer consent or comprehension from a selected symbol.",
+        "Respect all communication modalities; do not infer a persons abilities from the symbol."
+      ],
+      "metadata_embedding": "external JSON; original preserved"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-ca-h04-listening",
+      "id_authority": "Package-local provisional ID; canonical SharePoint binding pending",
+      "collection_id": "EL-COMMUNICATION-ACCESS-ILLUSTRATED-HISTORICAL-04",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-black-outline",
+      "topic": "communication-access",
+      "subtopic": "listening",
+      "primary_concept": "Listening",
+      "plain_language_label": "Listen",
+      "title": "Listening",
+      "alt_text": "An ear with three sound lines beside it.",
+      "description": "An ear with three sound lines beside it.",
+      "keywords": [
+        "listen",
+        "listening",
+        "hearing",
+        "sound",
+        "auditory communication",
+        "Easy Read",
+        "AAC",
+        "EduLinked"
+      ],
+      "synonyms": [
+        "Listen"
+      ],
+      "canonical_filename": "el-ca-h04-listening.png",
+      "repo_path": "collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-listening.png",
+      "path": "collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-listening.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-listening.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-listening.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/communication-access-04/assets.json",
+      "media_type": "image/png",
+      "width_px": 532,
+      "height_px": 532,
+      "transparent_alpha": true,
+      "sha256": "b63ff0662e1743c460bd5d8281d45f605e83a3958f09662828978fbc814edfd1",
+      "source_filenames": [
+        "AAC Communication Icons Grid.png"
+      ],
+      "source_archive_member": "older_aac/AAC Communication Icons Grid.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "ea21c4bdd0a3945188124f20ff6216eb1682eb5364ff4231ba91bdf39d78ee6c",
+      "source_crop_box_px": [
+        1091,
+        367,
+        1623,
+        724
+      ],
+      "source": "Original sheet preserved byte-for-byte; crop and transparent square padding",
+      "original_generation_date": null,
+      "original_generation_date_range": "August–October 2026 (reported recovery range; exact date unverified)",
+      "original_prompt_status": "Targeted historical chat search found no match; labels inferred from imagery",
+      "classification": [
+        "Easy Read",
+        "AAC candidate",
+        "communication access"
+      ],
+      "programmes": [],
+      "co_brands": [],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128px white-background preview; learner validation pending",
+      "semantic_review": "Candidate inferred from image",
+      "cognitive_accessibility": "pending",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "accessibility_approval": "pending",
+      "communication_function": [
+        "request attention"
+      ],
+      "communication_function_status": "Candidate, not validated",
+      "symbol_type": "candidate communication pictogram",
+      "asset_type": "illustration",
+      "representation": "pictorial",
+      "complexity": "low",
+      "use_constraints": [
+        "Pair with plain-language labels and confirm intended meaning with user.",
+        "Do not infer consent or comprehension from a selected symbol.",
+        "Respect all communication modalities; do not infer a persons abilities from the symbol."
+      ],
+      "metadata_embedding": "external JSON; original preserved"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-ca-h04-positive-feedback",
+      "id_authority": "Package-local provisional ID; canonical SharePoint binding pending",
+      "collection_id": "EL-COMMUNICATION-ACCESS-ILLUSTRATED-HISTORICAL-04",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-black-outline",
+      "topic": "communication-access",
+      "subtopic": "positive-feedback",
+      "primary_concept": "Positive feedback",
+      "plain_language_label": "That is good",
+      "title": "Positive feedback",
+      "alt_text": "A smiling person giving a thumbs-up beside a green check mark.",
+      "description": "A smiling person giving a thumbs-up beside a green check mark.",
+      "keywords": [
+        "positive feedback",
+        "good",
+        "approval",
+        "thumbs up",
+        "check mark",
+        "Easy Read",
+        "AAC",
+        "EduLinked"
+      ],
+      "synonyms": [
+        "That is good"
+      ],
+      "canonical_filename": "el-ca-h04-positive-feedback.png",
+      "repo_path": "collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-positive-feedback.png",
+      "path": "collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-positive-feedback.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-positive-feedback.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/communication-access-04/images/el-ca-h04-positive-feedback.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/communication-access-04/assets.json",
+      "media_type": "image/png",
+      "width_px": 538,
+      "height_px": 538,
+      "transparent_alpha": true,
+      "sha256": "068cec89284ce75bbfb3e991a4be395134ec083979072d549d286f60c5f5ea15",
+      "source_filenames": [
+        "AAC Communication Icons Grid.png"
+      ],
+      "source_archive_member": "older_aac/AAC Communication Icons Grid.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "ea21c4bdd0a3945188124f20ff6216eb1682eb5364ff4231ba91bdf39d78ee6c",
+      "source_crop_box_px": [
+        1634,
+        367,
+        2172,
+        724
+      ],
+      "source": "Original sheet preserved byte-for-byte; crop and transparent square padding",
+      "original_generation_date": null,
+      "original_generation_date_range": "August–October 2026 (reported recovery range; exact date unverified)",
+      "original_prompt_status": "Targeted historical chat search found no match; labels inferred from imagery",
+      "classification": [
+        "Easy Read",
+        "AAC candidate",
+        "communication access"
+      ],
+      "programmes": [],
+      "co_brands": [],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128px white-background preview; learner validation pending",
+      "semantic_review": "Candidate inferred from image",
+      "cognitive_accessibility": "pending",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "accessibility_approval": "pending",
+      "communication_function": [
+        "express positive feedback"
+      ],
+      "communication_function_status": "Candidate, not validated",
+      "symbol_type": "candidate communication pictogram",
+      "asset_type": "illustration",
+      "representation": "pictorial",
+      "complexity": "low",
+      "use_constraints": [
+        "Pair with plain-language labels and confirm intended meaning with user.",
+        "Do not infer consent or comprehension from a selected symbol.",
+        "Respect all communication modalities; do not infer a persons abilities from the symbol."
+      ],
+      "metadata_embedding": "external JSON; original preserved"
+    }
+  ]
+}

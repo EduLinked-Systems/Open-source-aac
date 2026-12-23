@@ -1,0 +1,39 @@
+{
+  "package_id": "EL-BUSINESS-COMPLIANCE-RAINBOW-OUTLINE-HISTORICAL-02",
+  "date": "2026-12-18",
+  "source_archive": "Older_AAC_Originals_Recovery.zip",
+  "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+  "source_archive_file_id": "file_0000000029d4820b9f634f815a16f9ed",
+  "source_archive_original_count": 13,
+  "selected_original_count": 1,
+  "source_members": [
+    "older_aac/Rainbow Business Compliance Icon Set.png"
+  ],
+  "derived_asset_count": 4,
+  "asset_ids": [
+    "el-bc-h02-abn",
+    "el-bc-h02-business-finances",
+    "el-bc-h02-business-protection",
+    "el-bc-h02-business-registration"
+  ],
+  "completed_prior_package": "EL-BUSINESS-BYTES-RAINBOW-OUTLINE-HISTORICAL-01",
+  "completed_source_members": [
+    "older_aac/bb-aac-015-supplier-agreement-centered-transparent.png",
+    "older_aac/bb-aac-017-business-setup-checklist-centered-transparent.png",
+    "older_aac/Rainbow Business Compliance Icon Set.png"
+  ],
+  "remaining_originals_in_recovery_zip": 10,
+  "catalogue_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/aac-seo/catalog.json",
+  "catalogue_source_tree_sha": "eaf5e394d1b6516e02bce313d5ee9df9487544d8",
+  "catalogue_asset_count": 247,
+  "supplemental_count": 2,
+  "duplicate_check": "No matching business compliance, insurance, registration, ABN, tax invoice, bookkeeping, business tax, business licence or rainbow business names/concepts in current fetched catalogue; no exact sheet hash in Rainbow-AAC-V1-REVIEW(1) catalogue. Unregistered files and visual near-duplicates not exhaustively checked.",
+  "rights": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+  "licence": "CC-BY-NC-4.0",
+  "status": "review-only; non-commercial licence authorised; not published; semantic and learner validation pending",
+  "next_action": "Select one other unpublished family from remaining 10 originals after this ZIP is verified; do not repackage source members above.",
+  "external_mutations": false,
+  "actions_dispatches": 0,
+  "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending."
+}

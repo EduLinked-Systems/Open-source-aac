@@ -1,0 +1,25 @@
+7db1d6614ea65ec9687e6caacb34242f7254da9dc45f229950220321129ee279  CONTINUATION.json
+457aeb1065fc0118c51de97fe7d378a2fbf10a1d10161ad543c7fa9c142a5ac0  README.md
+41601dcda01fa4170abd90df4caf000c037c517c873a534e94fe69e73ecef24a  repository-upload/collections/illustrated-aac/historical/communication-self-advocacy-05/LICENSE.md
+6b16285aeea6239030af674176ea65e5c5b023f7a2ac414331cbbc230da006b5  repository-upload/collections/illustrated-aac/historical/communication-self-advocacy-05/assets.json
+d724db7e01acaee815c5d01ea91576ff471eda89b20ab0462ac0d42e53b0992f  repository-upload/collections/illustrated-aac/historical/communication-self-advocacy-05/cards/el-csa-h05-aac-response-time-card.png
+f3b851c869f561eaf9b48cc1e46181e7830a8b6449a91e5cafe3c1be9bcf8d4f  repository-upload/collections/illustrated-aac/historical/communication-self-advocacy-05/cards/el-csa-h05-break-card.png
+c4b1f7569d4d80b41a06fa64f13609913b2e6e92f72a59f6085fe3d3a30e5e1b  repository-upload/collections/illustrated-aac/historical/communication-self-advocacy-05/cards/el-csa-h05-easy-read-card.png
+2f9b5b07e471c10cfa477a571e7458c0c44e2f928fcf66a4672fd560c65b34cf  repository-upload/collections/illustrated-aac/historical/communication-self-advocacy-05/cards/el-csa-h05-more-time-card.png
+6009e382b635e743800f94a37da2ab7a0c1694bc1c7443ab83b71123ae448b11  repository-upload/collections/illustrated-aac/historical/communication-self-advocacy-05/cards/el-csa-h05-not-understand-card.png
+ed1468a78b21c3fedd31af1d695c29a20233e81a689c390294f9e1a3bf2d2bff  repository-upload/collections/illustrated-aac/historical/communication-self-advocacy-05/cards/el-csa-h05-one-question-card.png
+ce0d51e4cd8b252934d342130a30621e855342407f7571956335dcb922f76e96  repository-upload/collections/illustrated-aac/historical/communication-self-advocacy-05/cards/el-csa-h05-write-down-card.png
+b2b937888e67f2549cc16fd6107c4ea6b50dd7a894c623d28538a0f349b1aa6b  repository-upload/collections/illustrated-aac/historical/communication-self-advocacy-05/cards/el-csa-h05-written-summary-card.png
+5770b000d98c4acf70e9a7fde4d608a38aecf7a3f65bfaa5d75331612196a02c  repository-upload/collections/illustrated-aac/historical/communication-self-advocacy-05/images/el-csa-h05-aac-response-time.png
+dc00fc09e4cf4e9c3f685460acb75bfb3cf192a98fe32ef33ed19ac2bbda0b02  repository-upload/collections/illustrated-aac/historical/communication-self-advocacy-05/images/el-csa-h05-break.png
+4cedeabf1776a0052ece571d9670ecc8b6846a04c89fc1b5e8606e28bd3f78f4  repository-upload/collections/illustrated-aac/historical/communication-self-advocacy-05/images/el-csa-h05-easy-read.png
+7227dfc7330ef7e437249604917c0a934f0887f87678cb120f7dfa573dfa7301  repository-upload/collections/illustrated-aac/historical/communication-self-advocacy-05/images/el-csa-h05-more-time.png
+3fb95bac9c6266ecab05c1c80e2f7774f49a4ecca32d3615df2a972d388652b8  repository-upload/collections/illustrated-aac/historical/communication-self-advocacy-05/images/el-csa-h05-not-understand.png
+303d4bc4cef30e2608a4f1400bdfa6d4310e797977e306929651282d57802bef  repository-upload/collections/illustrated-aac/historical/communication-self-advocacy-05/images/el-csa-h05-one-question.png
+edc362f63d0211c3e050b943e453650b99de2cdee0c3d1c39ed9e5563042132a  repository-upload/collections/illustrated-aac/historical/communication-self-advocacy-05/images/el-csa-h05-write-down.png
+73b38c1c654e054a86c0c34892f448b0e818c5d59075bf9aec44c4aa02896864  repository-upload/collections/illustrated-aac/historical/communication-self-advocacy-05/images/el-csa-h05-written-summary.png
+95f860fb2805bbc6c7647110eed1248f579563d01e6d260caf72ecdb10b3ac89  review/QA.md
+25a4bcd04d47c68d0db532c56b623b35dbbebaecb5dded36c51395c6a3f65ad1  review/asset.schema.json
+c1bad5c88ac7eddb01174bf670cb73cdddac8483f0195dd71469ceb5e61237ae  review/catalog-delta.csv
+980ce32fcf416b948af4f077a675fb29f26ec0b3e59e902b77ea760d0673274e  review/originals/EduLinked Communication Access Cards.png
+105b6f5563f391c087452f55b7a606a58f1d1315f7f759118dbe37caa15e0680  review/size-check.png

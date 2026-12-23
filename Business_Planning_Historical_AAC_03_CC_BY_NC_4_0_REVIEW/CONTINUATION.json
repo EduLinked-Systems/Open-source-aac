@@ -1,0 +1,41 @@
+{
+  "package_id": "EL-BUSINESS-PLANNING-RAINBOW-OUTLINE-HISTORICAL-03",
+  "date": "2026-12-18",
+  "source_archive": "Older_AAC_Originals_Recovery.zip",
+  "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+  "source_archive_file_id": "file_0000000029d4820b9f634f815a16f9ed",
+  "source_archive_original_count": 13,
+  "selected_original_count": 1,
+  "source_members": [
+    "older_aac/Rainbow Outline Business Icon Set.png"
+  ],
+  "derived_asset_count": 4,
+  "asset_ids": [
+    "el-bp-h03-financial-planning",
+    "el-bp-h03-community-partnership",
+    "el-bp-h03-agreement-discussion",
+    "el-bp-h03-business-risk"
+  ],
+  "completed_prior_package": "EL-BUSINESS-COMPLIANCE-RAINBOW-OUTLINE-HISTORICAL-02",
+  "completed_source_members": [
+    "older_aac/bb-aac-015-supplier-agreement-centered-transparent.png",
+    "older_aac/bb-aac-017-business-setup-checklist-centered-transparent.png",
+    "older_aac/Rainbow Business Compliance Icon Set.png",
+    "older_aac/Rainbow Outline Business Icon Set.png"
+  ],
+  "remaining_originals_in_recovery_zip": 9,
+  "catalogue_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/aac-seo/catalog.json",
+  "catalogue_source_tree_sha": "47209152768c8d91ca67aad380472226b3b8cbf9",
+  "catalogue_asset_count": 247,
+  "supplemental_count": 2,
+  "duplicate_check": "2026-12-18 live GitHub tree and 247-asset aac-seo/catalog.json: no matching business concepts or filenames. Rainbow-AAC-V1-REVIEW.zip: no matching original filename or exact source-sheet SHA256. Agreement and finance concepts overlap prior packages, but source artwork is visibly distinct. Near-duplicate imagery beyond those checks not excluded.",
+  "rights": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+  "licence": "CC-BY-NC-4.0",
+  "status": "review-only; non-commercial licence authorised; publication and learner validation pending",
+  "next_action": "Select one remaining coherent unpublished family; exclude all four completed source members; nine originals remain. Business Bytes contact sheet may be a duplicate reference and should be checked before counting as new assets.",
+  "external_mutations": false,
+  "actions_dispatches": 0,
+  "catalogue_blob_sha": "52e26c36322b8376b6501a984748c4ab6c1c4e5a",
+  "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending."
+}

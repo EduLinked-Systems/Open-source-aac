@@ -1,0 +1,302 @@
+{
+  "schema_version": "2.0.0",
+  "collection_id": "EL-BUSINESS-BYTES-RAINBOW-OUTLINE-HISTORICAL-01",
+  "title": "Business Bytes — historical rainbow outline icons, batch 01",
+  "asset_count": 2,
+  "release_status": "packaged; non-commercial licence authorised; publication not executed; learner validation pending",
+  "assets": [
+    {
+      "id": "bb-aac-015",
+      "id_authority": "Original filename identifier retained; canonical SharePoint binding unverified",
+      "collection_id": "EL-BUSINESS-BYTES-RAINBOW-OUTLINE-HISTORICAL-01",
+      "version": "historical-unversioned",
+      "style": "rainbow-outline",
+      "topic": "business-bytes",
+      "subtopic": "supplier-agreement",
+      "primary_concept": "Supplier agreement",
+      "plain_language_label": "Supplier agreement",
+      "title": "Supplier agreement",
+      "alt_text": "Two outlined people shake hands beneath a document with a signature mark.",
+      "description": "Two outlined people shake hands beneath a document with a signature mark.",
+      "keywords": [
+        "supplier agreement",
+        "supplier contract",
+        "business agreement",
+        "contract",
+        "handshake",
+        "supplier",
+        "agreement",
+        "business bytes",
+        "AAC",
+        "Easy Read",
+        "rainbow outline"
+      ],
+      "synonyms": [
+        "An agreement with a supplier",
+        "Supplier contract"
+      ],
+      "language": "en-AU",
+      "path": "collections/rainbow-outline/historical/business-bytes-01/images/bb-aac-015-supplier-agreement-centered-transparent.png",
+      "canonical_filename": "bb-aac-015-supplier-agreement-centered-transparent.png",
+      "repo_path": "collections/rainbow-outline/historical/business-bytes-01/images/bb-aac-015-supplier-agreement-centered-transparent.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/rainbow-outline/historical/business-bytes-01/images/bb-aac-015-supplier-agreement-centered-transparent.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/rainbow-outline/historical/business-bytes-01/images/bb-aac-015-supplier-agreement-centered-transparent.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/rainbow-outline/historical/business-bytes-01/assets.json",
+      "media_type": "image/png",
+      "width_px": 800,
+      "height_px": 800,
+      "transparent_alpha": true,
+      "visible_bounds_px": [
+        96,
+        154,
+        704,
+        646
+      ],
+      "sha256": "ebb89935bed79dfc4416c494040e8482d8f7caed01a53caf213d70695a34f821",
+      "source_filenames": [
+        "bb-aac-015-supplier-agreement-centered-transparent.png"
+      ],
+      "source": "Older_AAC_Originals_Recovery.zip; original PNG bytes retained without transformation",
+      "source_archive_member": "older_aac/bb-aac-015-supplier-agreement-centered-transparent.png",
+      "source_archive_date": "2026-12-18",
+      "original_generation_date": null,
+      "original_generation_date_range": "August–October 2026 (reported recovery range, not verified for individual asset)",
+      "original_prompt_status": "not recovered",
+      "classification": [
+        "Easy Read",
+        "AAC or visual learning support",
+        "Business Bytes"
+      ],
+      "programmes": [
+        "Business Bytes"
+      ],
+      "co_brands": [],
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "licence": "CC-BY-NC-4.0",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "release_status": "packaged; non-commercial licence authorised; publication not executed; learner validation pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "Visual inspection at 64px and 128px on white and dark; learner validation pending",
+      "semantic_review": "needs-review",
+      "cognitive_accessibility": "pending",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "accessibility_approval": "pending",
+      "communication_function": [
+        "inform",
+        "navigate learning"
+      ],
+      "communication_function_status": "candidate; instructional topic, not a direct consent/choice symbol",
+      "symbol_type": "contextual illustration",
+      "asset_type": "contextual illustration",
+      "representation": "mixed",
+      "complexity": "medium",
+      "use_constraints": [
+        "Use as a topic illustration for a supplier agreement; not evidence of agreement or consent.",
+        "Provide the accompanying plain-language label; do not rely on colour alone.",
+        "Use at 128px or larger where practical; test with intended users."
+      ],
+      "legibility_tests": [
+        {
+          "size_px": 64,
+          "background": "white",
+          "outcome": "review: thin pale lines and document details",
+          "method": "Manual visual inspection of Lanczos thumbnail composited on background",
+          "reviewer": "AI visual review",
+          "date": "2026-12-18"
+        },
+        {
+          "size_px": 64,
+          "background": "#222222",
+          "outcome": "review: small details",
+          "method": "Manual visual inspection of Lanczos thumbnail composited on background",
+          "reviewer": "AI visual review",
+          "date": "2026-12-18"
+        },
+        {
+          "size_px": 128,
+          "background": "white",
+          "outcome": "review: yellow line contrast; concept more visible",
+          "method": "Manual visual inspection of Lanczos thumbnail composited on background",
+          "reviewer": "AI visual review",
+          "date": "2026-12-18"
+        },
+        {
+          "size_px": 128,
+          "background": "#222222",
+          "outcome": "pass: main shapes visually distinguishable; not a comprehension test",
+          "method": "Manual visual inspection of Lanczos thumbnail composited on background",
+          "reviewer": "AI visual review",
+          "date": "2026-12-18"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "metadata_embedding": "external metadata only; original bytes retained",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd"
+    },
+    {
+      "id": "bb-aac-017",
+      "id_authority": "Original filename identifier retained; canonical SharePoint binding unverified",
+      "collection_id": "EL-BUSINESS-BYTES-RAINBOW-OUTLINE-HISTORICAL-01",
+      "version": "historical-unversioned",
+      "style": "rainbow-outline",
+      "topic": "business-bytes",
+      "subtopic": "business-setup-checklist",
+      "primary_concept": "Business setup checklist",
+      "plain_language_label": "Business setup checklist",
+      "title": "Business setup checklist",
+      "alt_text": "An outlined person points to a clipboard with three checked boxes.",
+      "description": "An outlined person points to a clipboard with three checked boxes.",
+      "keywords": [
+        "business setup checklist",
+        "start a business",
+        "business planning",
+        "checklist",
+        "business setup",
+        "tasks",
+        "business bytes",
+        "AAC",
+        "Easy Read",
+        "rainbow outline"
+      ],
+      "synonyms": [
+        "Business start-up checklist",
+        "Things to do to start a business"
+      ],
+      "language": "en-AU",
+      "path": "collections/rainbow-outline/historical/business-bytes-01/images/bb-aac-017-business-setup-checklist-centered-transparent.png",
+      "canonical_filename": "bb-aac-017-business-setup-checklist-centered-transparent.png",
+      "repo_path": "collections/rainbow-outline/historical/business-bytes-01/images/bb-aac-017-business-setup-checklist-centered-transparent.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/rainbow-outline/historical/business-bytes-01/images/bb-aac-017-business-setup-checklist-centered-transparent.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/rainbow-outline/historical/business-bytes-01/images/bb-aac-017-business-setup-checklist-centered-transparent.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/rainbow-outline/historical/business-bytes-01/assets.json",
+      "media_type": "image/png",
+      "width_px": 800,
+      "height_px": 800,
+      "transparent_alpha": true,
+      "visible_bounds_px": [
+        96,
+        139,
+        704,
+        660
+      ],
+      "sha256": "7236ec23b016a849c2c6e97dfc5f4a61ef316916fbb3e1e410b3a08ef2b9fada",
+      "source_filenames": [
+        "bb-aac-017-business-setup-checklist-centered-transparent.png"
+      ],
+      "source": "Older_AAC_Originals_Recovery.zip; original PNG bytes retained without transformation",
+      "source_archive_member": "older_aac/bb-aac-017-business-setup-checklist-centered-transparent.png",
+      "source_archive_date": "2026-12-18",
+      "original_generation_date": null,
+      "original_generation_date_range": "August–October 2026 (reported recovery range, not verified for individual asset)",
+      "original_prompt_status": "not recovered",
+      "classification": [
+        "Easy Read",
+        "AAC or visual learning support",
+        "Business Bytes"
+      ],
+      "programmes": [
+        "Business Bytes"
+      ],
+      "co_brands": [],
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "licence": "CC-BY-NC-4.0",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "release_status": "packaged; non-commercial licence authorised; publication not executed; learner validation pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "Visual inspection at 64px and 128px on white and dark; learner validation pending",
+      "semantic_review": "needs-review",
+      "cognitive_accessibility": "pending",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "accessibility_approval": "pending",
+      "communication_function": [
+        "inform",
+        "navigate learning"
+      ],
+      "communication_function_status": "candidate; instructional topic, not a direct consent/choice symbol",
+      "symbol_type": "contextual illustration",
+      "asset_type": "contextual illustration",
+      "representation": "mixed",
+      "complexity": "medium",
+      "use_constraints": [
+        "Use as a topic illustration for business setup tasks; not evidence that tasks have been completed.",
+        "Provide the accompanying plain-language label; do not rely on colour alone.",
+        "Use at 128px or larger where practical; test with intended users."
+      ],
+      "legibility_tests": [
+        {
+          "size_px": 64,
+          "background": "white",
+          "outcome": "review: thin pale lines and document details",
+          "method": "Manual visual inspection of Lanczos thumbnail composited on background",
+          "reviewer": "AI visual review",
+          "date": "2026-12-18"
+        },
+        {
+          "size_px": 64,
+          "background": "#222222",
+          "outcome": "review: small details",
+          "method": "Manual visual inspection of Lanczos thumbnail composited on background",
+          "reviewer": "AI visual review",
+          "date": "2026-12-18"
+        },
+        {
+          "size_px": 128,
+          "background": "white",
+          "outcome": "review: yellow line contrast; concept more visible",
+          "method": "Manual visual inspection of Lanczos thumbnail composited on background",
+          "reviewer": "AI visual review",
+          "date": "2026-12-18"
+        },
+        {
+          "size_px": 128,
+          "background": "#222222",
+          "outcome": "pass: main shapes visually distinguishable; not a comprehension test",
+          "method": "Manual visual inspection of Lanczos thumbnail composited on background",
+          "reviewer": "AI visual review",
+          "date": "2026-12-18"
+        }
+      ],
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "metadata_embedding": "external metadata only; original bytes retained",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd"
+    }
+  ]
+}

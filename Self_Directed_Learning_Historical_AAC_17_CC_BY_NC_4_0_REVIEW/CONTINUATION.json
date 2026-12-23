@@ -1,0 +1,61 @@
+{
+  "completed_august_october_source_members": [
+    "older_aac/bb-aac-015-supplier-agreement-centered-transparent.png",
+    "older_aac/bb-aac-017-business-setup-checklist-centered-transparent.png",
+    "older_aac/Rainbow Business Compliance Icon Set.png",
+    "older_aac/Rainbow Outline Business Icon Set.png",
+    "older_aac/AAC Communication Icons Grid.png",
+    "older_aac/EduLinked Communication Access Cards.png",
+    "older_aac/Inclusive AAC Communication Icon Sheet.png",
+    "older_aac/Amplify Youth AAC Icon Gallery.png",
+    "older_aac/Amplify Youth AAC Icon Set.png",
+    "older_aac/AAC Pictogram Icon Grid.png",
+    "older_aac/AAC Zine and Consent Icon Set.png",
+    "older_aac/Auslan Icon Set Resource Sheet.png",
+    "older_aac/business-bytes-original-aac-contact-sheet.png"
+  ],
+  "remaining_originals_in_recovery_zip": 0,
+  "catalogue_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/aac-seo/catalog.json",
+  "catalogue_blob_sha": "52e26c36322b8376b6501a984748c4ab6c1c4e5a",
+  "catalogue_source_tree_sha": "eaf5e394d1b6516e02bce313d5ee9df9487544d8",
+  "catalogue_asset_count": 247,
+  "supplemental_count": 2,
+  "cumulative_additional_cards": 8,
+  "package_id": "EL-SELF-DIRECTED-LEARNING-HISTORICAL-17",
+  "date": "2026-12-19",
+  "status": "verified ZIP; review-only",
+  "previous_package": "EL-CLEAR-COMMUNICATION-HISTORICAL-16",
+  "source": "ChatGPT Library",
+  "selected_original_count": 3,
+  "source_file_ids": [
+    "file_00000000dcd0820ba39eed7171a1a402",
+    "file_00000000701c81f6abb2852c4297a92a",
+    "file_0000000024b0820b9fef4006779c4eb3"
+  ],
+  "source_members": [
+    "Asking for help, staying in control.png",
+    "Choosing one manageable practice sheet.png",
+    "Taking a calm learning break.png"
+  ],
+  "source_hashes": [
+    "991cd729041005f7c0ab6ae828037b0a4d3eee20f46c8499bb66a7564d31f70e",
+    "0a7cb674bb5e19a871a31fdbbae2a7dddf72437b7d852ae1c6c2b46efe627774",
+    "73b8cb70c6613a115729fd7b3783730f2a700281757954c07bd01dffc2f0f95a"
+  ],
+  "asset_ids": [
+    "historical-17-ask-for-help",
+    "historical-17-choose-one-sheet",
+    "historical-17-take-a-break"
+  ],
+  "derived_asset_count": 3,
+  "cumulative_packages": 17,
+  "cumulative_individual_assets": 152,
+  "rights": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+  "external_mutations": false,
+  "actions_dispatches": 0,
+  "regeneration": 0,
+  "next_action": "Exclude completed batches 01–17. Missing-date feedback variant from Nov 4 deferred for semantic duplicate review against batch 16; next distinct November family from Library. Do not repeat completed originals, gallery or SharePoint probes.",
+  "licence": "CC-BY-NC-4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending."
+}

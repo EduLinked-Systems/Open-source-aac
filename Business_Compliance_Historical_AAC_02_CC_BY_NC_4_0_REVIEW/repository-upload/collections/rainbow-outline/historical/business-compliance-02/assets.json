@@ -1,0 +1,454 @@
+{
+  "schema_version": "2.0.0",
+  "collection_id": "EL-BUSINESS-COMPLIANCE-RAINBOW-OUTLINE-HISTORICAL-02",
+  "title": "Historical rainbow outline business compliance icons",
+  "asset_count": 4,
+  "release_status": "review-only; non-commercial licence authorised; not published; semantic and learner validation pending",
+  "assets": [
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-bc-h02-abn",
+      "id_authority": "Package-local provisional identifier; canonical SharePoint ID pending",
+      "collection_id": "EL-BUSINESS-COMPLIANCE-RAINBOW-OUTLINE-HISTORICAL-02",
+      "version": "historical-unversioned",
+      "style": "rainbow-outline",
+      "topic": "business-compliance",
+      "subtopic": "abn",
+      "primary_concept": "Australian Business Number (ABN)",
+      "plain_language_label": "Get an ABN",
+      "title": "Australian Business Number (ABN)",
+      "alt_text": "A rainbow outline of a person thinking beside a sign marked ABN.",
+      "description": "A rainbow outline of a person thinking beside a sign marked ABN.",
+      "keywords": [
+        "Australian Business Number",
+        "ABN",
+        "business number",
+        "business setup",
+        "business registration",
+        "rainbow outline",
+        "Easy Read",
+        "AAC",
+        "Business Bytes"
+      ],
+      "synonyms": [
+        "Get an ABN"
+      ],
+      "canonical_filename": "el-bc-h02-abn.png",
+      "repo_path": "collections/rainbow-outline/historical/business-compliance-02/images/el-bc-h02-abn.png",
+      "path": "collections/rainbow-outline/historical/business-compliance-02/images/el-bc-h02-abn.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/rainbow-outline/historical/business-compliance-02/images/el-bc-h02-abn.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/rainbow-outline/historical/business-compliance-02/images/el-bc-h02-abn.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/rainbow-outline/historical/business-compliance-02/assets.json",
+      "media_type": "image/png",
+      "width_px": 543,
+      "height_px": 543,
+      "transparent_alpha": false,
+      "sha256": "0fc0cb05f832a029afd049e902aea4cdc53d63bdeac1a65b015b0c040d462d4f",
+      "source_filenames": [
+        "Rainbow Business Compliance Icon Set.png"
+      ],
+      "source_archive_member": "older_aac/Rainbow Business Compliance Icon Set.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "1d1f14981e532e76eac7794592428f59c4a13b03f24e4153bf8f472a590dffc1",
+      "source_crop_box_px": [
+        0,
+        90,
+        543,
+        633
+      ],
+      "source": "Original sheet retained byte-for-byte; derived PNG is an unresized rectangular crop, opaque white background",
+      "original_generation_date": null,
+      "original_generation_date_range": "August–October 2026 (reported recovery range; exact date unverified)",
+      "original_prompt_status": "not recovered; filename and visible content support topic; labels inferred",
+      "classification": [
+        "Easy Read",
+        "visual learning support"
+      ],
+      "programmes": [
+        "Business Bytes (candidate contextual association)"
+      ],
+      "co_brands": [],
+      "release_status": "review-only; non-commercial licence authorised; not published; semantic and learner validation pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "Visual 64/128px inspection on original white background; learner validation pending",
+      "semantic_review": "candidate inferred from image",
+      "cognitive_accessibility": "pending",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "accessibility_approval": "pending",
+      "communication_function": [
+        "inform",
+        "navigate learning"
+      ],
+      "communication_function_status": "candidate contextual learning use; not a standalone validated AAC symbol",
+      "symbol_type": "contextual illustration",
+      "asset_type": "contextual illustration",
+      "representation": "mixed",
+      "complexity": "medium",
+      "use_constraints": [
+        "Pair with plain-language text; do not rely on colour alone.",
+        "Use at 128px or larger when practical; test with intended users.",
+        "Illustrative only: does not prove registration, compliance, insurance, or financial status."
+      ],
+      "metadata_embedding": "external JSON; source original preserved"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-bc-h02-business-finances",
+      "id_authority": "Package-local provisional identifier; canonical SharePoint ID pending",
+      "collection_id": "EL-BUSINESS-COMPLIANCE-RAINBOW-OUTLINE-HISTORICAL-02",
+      "version": "historical-unversioned",
+      "style": "rainbow-outline",
+      "topic": "business-compliance",
+      "subtopic": "business-finances",
+      "primary_concept": "Business financial records",
+      "plain_language_label": "Manage business money",
+      "title": "Business financial records",
+      "alt_text": "A rainbow outline of a person using a laptop beside a business document with a dollar sign and calculator.",
+      "description": "A rainbow outline of a person using a laptop beside a business document with a dollar sign and calculator.",
+      "keywords": [
+        "business finances",
+        "financial records",
+        "bookkeeping",
+        "business invoice",
+        "accounting",
+        "calculator",
+        "rainbow outline",
+        "Easy Read",
+        "AAC",
+        "Business Bytes"
+      ],
+      "synonyms": [
+        "Manage business money"
+      ],
+      "canonical_filename": "el-bc-h02-business-finances.png",
+      "repo_path": "collections/rainbow-outline/historical/business-compliance-02/images/el-bc-h02-business-finances.png",
+      "path": "collections/rainbow-outline/historical/business-compliance-02/images/el-bc-h02-business-finances.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/rainbow-outline/historical/business-compliance-02/images/el-bc-h02-business-finances.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/rainbow-outline/historical/business-compliance-02/images/el-bc-h02-business-finances.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/rainbow-outline/historical/business-compliance-02/assets.json",
+      "media_type": "image/png",
+      "width_px": 543,
+      "height_px": 543,
+      "transparent_alpha": false,
+      "sha256": "f6d419bed31a8d5104f17b5d339c97fbd0ea78627509ee312227e84d2969b8b3",
+      "source_filenames": [
+        "Rainbow Business Compliance Icon Set.png"
+      ],
+      "source_archive_member": "older_aac/Rainbow Business Compliance Icon Set.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "1d1f14981e532e76eac7794592428f59c4a13b03f24e4153bf8f472a590dffc1",
+      "source_crop_box_px": [
+        543,
+        90,
+        1086,
+        633
+      ],
+      "source": "Original sheet retained byte-for-byte; derived PNG is an unresized rectangular crop, opaque white background",
+      "original_generation_date": null,
+      "original_generation_date_range": "August–October 2026 (reported recovery range; exact date unverified)",
+      "original_prompt_status": "not recovered; filename and visible content support topic; labels inferred",
+      "classification": [
+        "Easy Read",
+        "visual learning support"
+      ],
+      "programmes": [
+        "Business Bytes (candidate contextual association)"
+      ],
+      "co_brands": [],
+      "release_status": "review-only; non-commercial licence authorised; not published; semantic and learner validation pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "Visual 64/128px inspection on original white background; learner validation pending",
+      "semantic_review": "candidate inferred from image",
+      "cognitive_accessibility": "pending",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "accessibility_approval": "pending",
+      "communication_function": [
+        "inform",
+        "navigate learning"
+      ],
+      "communication_function_status": "candidate contextual learning use; not a standalone validated AAC symbol",
+      "symbol_type": "contextual illustration",
+      "asset_type": "contextual illustration",
+      "representation": "mixed",
+      "complexity": "medium",
+      "use_constraints": [
+        "Pair with plain-language text; do not rely on colour alone.",
+        "Use at 128px or larger when practical; test with intended users.",
+        "Illustrative only: does not prove registration, compliance, insurance, or financial status."
+      ],
+      "metadata_embedding": "external JSON; source original preserved"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-bc-h02-business-protection",
+      "id_authority": "Package-local provisional identifier; canonical SharePoint ID pending",
+      "collection_id": "EL-BUSINESS-COMPLIANCE-RAINBOW-OUTLINE-HISTORICAL-02",
+      "version": "historical-unversioned",
+      "style": "rainbow-outline",
+      "topic": "business-compliance",
+      "subtopic": "business-protection",
+      "primary_concept": "Business protection",
+      "plain_language_label": "Protect your business",
+      "title": "Business protection",
+      "alt_text": "A rainbow outline of a person beside a shop and a shield containing a check mark.",
+      "description": "A rainbow outline of a person beside a shop and a shield containing a check mark.",
+      "keywords": [
+        "business protection",
+        "business insurance",
+        "risk management",
+        "shop",
+        "shield",
+        "rainbow outline",
+        "Easy Read",
+        "AAC",
+        "Business Bytes"
+      ],
+      "synonyms": [
+        "Protect your business"
+      ],
+      "canonical_filename": "el-bc-h02-business-protection.png",
+      "repo_path": "collections/rainbow-outline/historical/business-compliance-02/images/el-bc-h02-business-protection.png",
+      "path": "collections/rainbow-outline/historical/business-compliance-02/images/el-bc-h02-business-protection.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/rainbow-outline/historical/business-compliance-02/images/el-bc-h02-business-protection.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/rainbow-outline/historical/business-compliance-02/images/el-bc-h02-business-protection.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/rainbow-outline/historical/business-compliance-02/assets.json",
+      "media_type": "image/png",
+      "width_px": 543,
+      "height_px": 543,
+      "transparent_alpha": false,
+      "sha256": "42d49ad9f55bf7e1c866acbba84c11b422a8848ec8212652da690a1973c1ba6e",
+      "source_filenames": [
+        "Rainbow Business Compliance Icon Set.png"
+      ],
+      "source_archive_member": "older_aac/Rainbow Business Compliance Icon Set.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "1d1f14981e532e76eac7794592428f59c4a13b03f24e4153bf8f472a590dffc1",
+      "source_crop_box_px": [
+        1086,
+        90,
+        1629,
+        633
+      ],
+      "source": "Original sheet retained byte-for-byte; derived PNG is an unresized rectangular crop, opaque white background",
+      "original_generation_date": null,
+      "original_generation_date_range": "August–October 2026 (reported recovery range; exact date unverified)",
+      "original_prompt_status": "not recovered; filename and visible content support topic; labels inferred",
+      "classification": [
+        "Easy Read",
+        "visual learning support"
+      ],
+      "programmes": [
+        "Business Bytes (candidate contextual association)"
+      ],
+      "co_brands": [],
+      "release_status": "review-only; non-commercial licence authorised; not published; semantic and learner validation pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "Visual 64/128px inspection on original white background; learner validation pending",
+      "semantic_review": "candidate inferred from image",
+      "cognitive_accessibility": "pending",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "accessibility_approval": "pending",
+      "communication_function": [
+        "inform",
+        "navigate learning"
+      ],
+      "communication_function_status": "candidate contextual learning use; not a standalone validated AAC symbol",
+      "symbol_type": "contextual illustration",
+      "asset_type": "contextual illustration",
+      "representation": "mixed",
+      "complexity": "medium",
+      "use_constraints": [
+        "Pair with plain-language text; do not rely on colour alone.",
+        "Use at 128px or larger when practical; test with intended users.",
+        "Illustrative only: does not prove registration, compliance, insurance, or financial status."
+      ],
+      "metadata_embedding": "external JSON; source original preserved"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-bc-h02-business-registration",
+      "id_authority": "Package-local provisional identifier; canonical SharePoint ID pending",
+      "collection_id": "EL-BUSINESS-COMPLIANCE-RAINBOW-OUTLINE-HISTORICAL-02",
+      "version": "historical-unversioned",
+      "style": "rainbow-outline",
+      "topic": "business-compliance",
+      "subtopic": "business-registration",
+      "primary_concept": "Business registration and licences",
+      "plain_language_label": "Register your business",
+      "title": "Business registration and licences",
+      "alt_text": "A rainbow outline of a person holding a certificate beside a building with columns.",
+      "description": "A rainbow outline of a person holding a certificate beside a building with columns.",
+      "keywords": [
+        "business registration",
+        "business licence",
+        "business permit",
+        "certificate",
+        "government",
+        "rainbow outline",
+        "Easy Read",
+        "AAC",
+        "Business Bytes"
+      ],
+      "synonyms": [
+        "Register your business"
+      ],
+      "canonical_filename": "el-bc-h02-business-registration.png",
+      "repo_path": "collections/rainbow-outline/historical/business-compliance-02/images/el-bc-h02-business-registration.png",
+      "path": "collections/rainbow-outline/historical/business-compliance-02/images/el-bc-h02-business-registration.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/rainbow-outline/historical/business-compliance-02/images/el-bc-h02-business-registration.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/rainbow-outline/historical/business-compliance-02/images/el-bc-h02-business-registration.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/rainbow-outline/historical/business-compliance-02/assets.json",
+      "media_type": "image/png",
+      "width_px": 543,
+      "height_px": 543,
+      "transparent_alpha": false,
+      "sha256": "ed836a9a06a8973dfb7fce810bad8f5ebddf68387d5496edaa3a53374d648ba0",
+      "source_filenames": [
+        "Rainbow Business Compliance Icon Set.png"
+      ],
+      "source_archive_member": "older_aac/Rainbow Business Compliance Icon Set.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "1d1f14981e532e76eac7794592428f59c4a13b03f24e4153bf8f472a590dffc1",
+      "source_crop_box_px": [
+        1629,
+        90,
+        2172,
+        633
+      ],
+      "source": "Original sheet retained byte-for-byte; derived PNG is an unresized rectangular crop, opaque white background",
+      "original_generation_date": null,
+      "original_generation_date_range": "August–October 2026 (reported recovery range; exact date unverified)",
+      "original_prompt_status": "not recovered; filename and visible content support topic; labels inferred",
+      "classification": [
+        "Easy Read",
+        "visual learning support"
+      ],
+      "programmes": [
+        "Business Bytes (candidate contextual association)"
+      ],
+      "co_brands": [],
+      "release_status": "review-only; non-commercial licence authorised; not published; semantic and learner validation pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "Visual 64/128px inspection on original white background; learner validation pending",
+      "semantic_review": "candidate inferred from image",
+      "cognitive_accessibility": "pending",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "accessibility_approval": "pending",
+      "communication_function": [
+        "inform",
+        "navigate learning"
+      ],
+      "communication_function_status": "candidate contextual learning use; not a standalone validated AAC symbol",
+      "symbol_type": "contextual illustration",
+      "asset_type": "contextual illustration",
+      "representation": "mixed",
+      "complexity": "medium",
+      "use_constraints": [
+        "Pair with plain-language text; do not rely on colour alone.",
+        "Use at 128px or larger when practical; test with intended users.",
+        "Illustrative only: does not prove registration, compliance, insurance, or financial status."
+      ],
+      "metadata_embedding": "external JSON; source original preserved"
+    }
+  ]
+}

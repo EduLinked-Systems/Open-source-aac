@@ -1,0 +1,31 @@
+{
+  "package_id": "EL-BUSINESS-BYTES-RAINBOW-OUTLINE-HISTORICAL-01",
+  "date": "2026-12-18",
+  "source_archive": "Older_AAC_Originals_Recovery.zip",
+  "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+  "source_archive_library_file_id": "libfile_1de7f4df6f0881919fd660dff4c45651",
+  "source_archive_original_count": 13,
+  "selected_original_count": 2,
+  "asset_ids": [
+    "bb-aac-015",
+    "bb-aac-017"
+  ],
+  "status": "packaged; non-commercial licence authorised; publication not executed; learner validation pending",
+  "repository_revision_inspected": "47209152768c8d91ca67aad380472226b3b8cbf9",
+  "catalogue_count_at_revision": 247,
+  "catalogue_exact_name_and_concept_search": "No matches for these two identifiers, filenames or concepts in the fetched catalogue; no claim about unregistered files",
+  "schema_source": "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/asset.schema.json",
+  "register_checks": [
+    "https://graph.microsoft.com/v1.0/drives/b!5DG3BsBd9kyx5QLa70UenoVM8b6e_p5DhIYUNPzfS4361iVFjTaoTJ3AFqKk5-gF/items/01BCIIBQTH47AC3HGWPNFY7SBRPFPZSBEG",
+    "https://graph.microsoft.com/v1.0/drives/b!5DG3BsBd9kyx5QLa70UenoVM8b6e_p5DhIYUNPzfS4361iVFjTaoTJ3AFqKk5-gF/items/01BCIIBQSMNF76N7Q2XFH2UKOUIM2ZKODY"
+  ],
+  "register_exact_binding": "not found in checked text; source IDs retained",
+  "rights": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+  "next_action": "Package complete locally. Preserve pending learner validation and historical metadata as improvement tasks. Next run may select one remaining coherent family; no publication without separate approval.",
+  "remaining_originals_in_recovery_zip": 11,
+  "external_mutations": false,
+  "actions_dispatches": 0,
+  "licence": "CC-BY-NC-4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending."
+}
