@@ -1,0 +1,463 @@
+{
+  "schema_version": "2.0.0",
+  "collection_id": "EL-BUSINESS-STRUCTURES-RAINBOW-OUTLINE-HISTORICAL-12",
+  "title": "Business Bytes: business structures and ownership",
+  "asset_count": 4,
+  "release_status": "review-only; publication, learner validation and repository licence compatibility pending",
+  "assets": [
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-bb-h12-business-structures-comparison",
+      "id_authority": "Package-local provisional identifier; original printed slug preserved; canonical binding pending",
+      "collection_id": "EL-BUSINESS-STRUCTURES-RAINBOW-OUTLINE-HISTORICAL-12",
+      "version": "historical-unversioned",
+      "style": "rainbow-outline",
+      "topic": "business-bytes",
+      "subtopic": "business-structures-comparison",
+      "primary_concept": "Compare business structures",
+      "plain_language_label": "Compare ways to own a business",
+      "title": "Compare business structures",
+      "alt_text": "A person considers three options shown as one person, two people and a building.",
+      "description": "A person considers three options shown as one person, two people and a building.",
+      "keywords": [
+        "sole trader",
+        "partnership",
+        "company",
+        "business structure",
+        "compare ownership",
+        "Business Bytes",
+        "rainbow outline",
+        "Easy Read",
+        "AAC"
+      ],
+      "synonyms": [
+        "Compare ways to own a business"
+      ],
+      "canonical_filename": "business-structures-comparison.png",
+      "repo_path": "collections/rainbow-outline/historical/business-structures-12/images/business-structures-comparison.png",
+      "path": "collections/rainbow-outline/historical/business-structures-12/images/business-structures-comparison.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/rainbow-outline/historical/business-structures-12/images/business-structures-comparison.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/rainbow-outline/historical/business-structures-12/images/business-structures-comparison.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/rainbow-outline/historical/business-structures-12/assets.json",
+      "media_type": "image/png",
+      "width_px": 420,
+      "height_px": 420,
+      "transparent_alpha": false,
+      "sha256": "5116d391dfa7f0765282cf6cd74ce8b79a964d6e0e1ba0d5191235e308981952",
+      "source_filenames": [
+        "business-bytes-original-aac-contact-sheet.png"
+      ],
+      "source_archive_member": "older_aac/business-bytes-original-aac-contact-sheet.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "bf4ad2341ca99fca974514de97e41bd433039523d6641a7557d472f06cdf324e",
+      "source_crop_box_px": [
+        40,
+        40,
+        460,
+        460
+      ],
+      "source": "Original contact sheet retained byte-for-byte; 420px square RGB crop, no resampling or background removal; printed caption retained in metadata",
+      "original_generation_date": null,
+      "original_generation_date_range": "August–October 2026 (reported recovery range; exact date unverified)",
+      "original_prompt_status": "Targeted historical conversation search found no exact matching prompt; printed labels and file name provide contextual intent",
+      "classification": [
+        "Easy Read",
+        "visual learning support"
+      ],
+      "programmes": [
+        "Business Bytes (source filename association)"
+      ],
+      "co_brands": [],
+      "release_status": "review-only; publication, learner validation and repository licence compatibility pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "Visually inspected 64px and 128px on white; thin pale outlines especially at 64px; 128px or larger and plain-language text advised; learner validation pending",
+      "semantic_review": "Printed slug recovered; plain-language label and description inferred; legal wording review pending",
+      "cognitive_accessibility": "pending",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "accessibility_approval": "pending",
+      "communication_function": [
+        "inform",
+        "navigate learning",
+        "discuss options"
+      ],
+      "communication_function_status": "Candidate learning topic illustration, not validated standalone AAC",
+      "symbol_type": "contextual illustration",
+      "asset_type": "contextual illustration",
+      "representation": "mixed",
+      "complexity": "medium",
+      "use_constraints": [
+        "Pair with plain-language text; do not rely on colour alone.",
+        "Use at 128px or larger and check with intended users.",
+        "Illustration only; does not establish ownership, legal status, agreement or consent."
+      ],
+      "metadata_embedding": "External JSON; original retained",
+      "original_printed_label": "business-structures-comparison",
+      "evidence_binding_status": "Inherited candidate references from batch 03; not newly validated or direct symbol evidence"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-bb-h12-partnership-ownership",
+      "id_authority": "Package-local provisional identifier; original printed slug preserved; canonical binding pending",
+      "collection_id": "EL-BUSINESS-STRUCTURES-RAINBOW-OUTLINE-HISTORICAL-12",
+      "version": "historical-unversioned",
+      "style": "rainbow-outline",
+      "topic": "business-bytes",
+      "subtopic": "partnership-ownership",
+      "primary_concept": "Partnership ownership",
+      "plain_language_label": "Own a business together",
+      "title": "Partnership ownership",
+      "alt_text": "Two people hold a document together.",
+      "description": "Two people hold a document together.",
+      "keywords": [
+        "partnership",
+        "shared ownership",
+        "business partners",
+        "joint ownership",
+        "Business Bytes",
+        "rainbow outline",
+        "Easy Read",
+        "AAC"
+      ],
+      "synonyms": [
+        "Own a business together"
+      ],
+      "canonical_filename": "partnership-ownership.png",
+      "repo_path": "collections/rainbow-outline/historical/business-structures-12/images/partnership-ownership.png",
+      "path": "collections/rainbow-outline/historical/business-structures-12/images/partnership-ownership.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/rainbow-outline/historical/business-structures-12/images/partnership-ownership.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/rainbow-outline/historical/business-structures-12/images/partnership-ownership.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/rainbow-outline/historical/business-structures-12/assets.json",
+      "media_type": "image/png",
+      "width_px": 420,
+      "height_px": 420,
+      "transparent_alpha": false,
+      "sha256": "a7101680cfa8a537dfe1e90108c52f24b58a9f7e38e87f26996df2ccf25b7410",
+      "source_filenames": [
+        "business-bytes-original-aac-contact-sheet.png"
+      ],
+      "source_archive_member": "older_aac/business-bytes-original-aac-contact-sheet.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "bf4ad2341ca99fca974514de97e41bd433039523d6641a7557d472f06cdf324e",
+      "source_crop_box_px": [
+        540,
+        40,
+        960,
+        460
+      ],
+      "source": "Original contact sheet retained byte-for-byte; 420px square RGB crop, no resampling or background removal; printed caption retained in metadata",
+      "original_generation_date": null,
+      "original_generation_date_range": "August–October 2026 (reported recovery range; exact date unverified)",
+      "original_prompt_status": "Targeted historical conversation search found no exact matching prompt; printed labels and file name provide contextual intent",
+      "classification": [
+        "Easy Read",
+        "visual learning support"
+      ],
+      "programmes": [
+        "Business Bytes (source filename association)"
+      ],
+      "co_brands": [],
+      "release_status": "review-only; publication, learner validation and repository licence compatibility pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "Visually inspected 64px and 128px on white; thin pale outlines especially at 64px; 128px or larger and plain-language text advised; learner validation pending",
+      "semantic_review": "Printed slug recovered; plain-language label and description inferred; legal wording review pending",
+      "cognitive_accessibility": "pending",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "accessibility_approval": "pending",
+      "communication_function": [
+        "inform",
+        "navigate learning",
+        "discuss options"
+      ],
+      "communication_function_status": "Candidate learning topic illustration, not validated standalone AAC",
+      "symbol_type": "contextual illustration",
+      "asset_type": "contextual illustration",
+      "representation": "mixed",
+      "complexity": "medium",
+      "use_constraints": [
+        "Pair with plain-language text; do not rely on colour alone.",
+        "Use at 128px or larger and check with intended users.",
+        "Illustration only; does not establish ownership, legal status, agreement or consent."
+      ],
+      "metadata_embedding": "External JSON; original retained",
+      "original_printed_label": "partnership-ownership",
+      "evidence_binding_status": "Inherited candidate references from batch 03; not newly validated or direct symbol evidence"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-bb-h12-company-separate-entity",
+      "id_authority": "Package-local provisional identifier; original printed slug preserved; canonical binding pending",
+      "collection_id": "EL-BUSINESS-STRUCTURES-RAINBOW-OUTLINE-HISTORICAL-12",
+      "version": "historical-unversioned",
+      "style": "rainbow-outline",
+      "topic": "business-bytes",
+      "subtopic": "company-separate-entity",
+      "primary_concept": "Company as a separate entity",
+      "plain_language_label": "A company is separate from its owners",
+      "title": "Company as a separate entity",
+      "alt_text": "A person stands beside a building, separated by a vertical dotted line.",
+      "description": "A person stands beside a building, separated by a vertical dotted line.",
+      "keywords": [
+        "company",
+        "separate legal entity",
+        "business ownership",
+        "incorporation",
+        "Business Bytes",
+        "rainbow outline",
+        "Easy Read",
+        "AAC"
+      ],
+      "synonyms": [
+        "A company is separate from its owners"
+      ],
+      "canonical_filename": "company-separate-entity.png",
+      "repo_path": "collections/rainbow-outline/historical/business-structures-12/images/company-separate-entity.png",
+      "path": "collections/rainbow-outline/historical/business-structures-12/images/company-separate-entity.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/rainbow-outline/historical/business-structures-12/images/company-separate-entity.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/rainbow-outline/historical/business-structures-12/images/company-separate-entity.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/rainbow-outline/historical/business-structures-12/assets.json",
+      "media_type": "image/png",
+      "width_px": 420,
+      "height_px": 420,
+      "transparent_alpha": false,
+      "sha256": "164d6bb697c0ad2322ac066fb6b8bc08d0e1cd8c12ef8995ce978e172f8ea3aa",
+      "source_filenames": [
+        "business-bytes-original-aac-contact-sheet.png"
+      ],
+      "source_archive_member": "older_aac/business-bytes-original-aac-contact-sheet.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "bf4ad2341ca99fca974514de97e41bd433039523d6641a7557d472f06cdf324e",
+      "source_crop_box_px": [
+        40,
+        550,
+        460,
+        970
+      ],
+      "source": "Original contact sheet retained byte-for-byte; 420px square RGB crop, no resampling or background removal; printed caption retained in metadata",
+      "original_generation_date": null,
+      "original_generation_date_range": "August–October 2026 (reported recovery range; exact date unverified)",
+      "original_prompt_status": "Targeted historical conversation search found no exact matching prompt; printed labels and file name provide contextual intent",
+      "classification": [
+        "Easy Read",
+        "visual learning support"
+      ],
+      "programmes": [
+        "Business Bytes (source filename association)"
+      ],
+      "co_brands": [],
+      "release_status": "review-only; publication, learner validation and repository licence compatibility pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "Visually inspected 64px and 128px on white; thin pale outlines especially at 64px; 128px or larger and plain-language text advised; learner validation pending",
+      "semantic_review": "Printed slug recovered; plain-language label and description inferred; legal wording review pending",
+      "cognitive_accessibility": "pending",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "accessibility_approval": "pending",
+      "communication_function": [
+        "inform",
+        "navigate learning",
+        "discuss options"
+      ],
+      "communication_function_status": "Candidate learning topic illustration, not validated standalone AAC",
+      "symbol_type": "contextual illustration",
+      "asset_type": "contextual illustration",
+      "representation": "mixed",
+      "complexity": "medium",
+      "use_constraints": [
+        "Pair with plain-language text; do not rely on colour alone.",
+        "Use at 128px or larger and check with intended users.",
+        "Illustration only; does not establish ownership, legal status, agreement or consent."
+      ],
+      "metadata_embedding": "External JSON; original retained",
+      "original_printed_label": "company-separate-entity",
+      "evidence_binding_status": "Inherited candidate references from batch 03; not newly validated or direct symbol evidence"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-bb-h12-member-discussion",
+      "id_authority": "Package-local provisional identifier; original printed slug preserved; canonical binding pending",
+      "collection_id": "EL-BUSINESS-STRUCTURES-RAINBOW-OUTLINE-HISTORICAL-12",
+      "version": "historical-unversioned",
+      "style": "rainbow-outline",
+      "topic": "business-bytes",
+      "subtopic": "member-discussion",
+      "primary_concept": "Member discussion",
+      "plain_language_label": "Talk with other members",
+      "title": "Member discussion",
+      "alt_text": "Three people gather around a document.",
+      "description": "Three people gather around a document.",
+      "keywords": [
+        "members",
+        "group discussion",
+        "business meeting",
+        "governance",
+        "participation",
+        "Business Bytes",
+        "rainbow outline",
+        "Easy Read",
+        "AAC"
+      ],
+      "synonyms": [
+        "Talk with other members"
+      ],
+      "canonical_filename": "member-discussion.png",
+      "repo_path": "collections/rainbow-outline/historical/business-structures-12/images/member-discussion.png",
+      "path": "collections/rainbow-outline/historical/business-structures-12/images/member-discussion.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/rainbow-outline/historical/business-structures-12/images/member-discussion.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/rainbow-outline/historical/business-structures-12/images/member-discussion.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/rainbow-outline/historical/business-structures-12/assets.json",
+      "media_type": "image/png",
+      "width_px": 420,
+      "height_px": 420,
+      "transparent_alpha": false,
+      "sha256": "164ae21f413f95a4e69befb1d1d5b8296ef884d98bfac76a1fcaa82df143fd45",
+      "source_filenames": [
+        "business-bytes-original-aac-contact-sheet.png"
+      ],
+      "source_archive_member": "older_aac/business-bytes-original-aac-contact-sheet.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "bf4ad2341ca99fca974514de97e41bd433039523d6641a7557d472f06cdf324e",
+      "source_crop_box_px": [
+        540,
+        550,
+        960,
+        970
+      ],
+      "source": "Original contact sheet retained byte-for-byte; 420px square RGB crop, no resampling or background removal; printed caption retained in metadata",
+      "original_generation_date": null,
+      "original_generation_date_range": "August–October 2026 (reported recovery range; exact date unverified)",
+      "original_prompt_status": "Targeted historical conversation search found no exact matching prompt; printed labels and file name provide contextual intent",
+      "classification": [
+        "Easy Read",
+        "visual learning support"
+      ],
+      "programmes": [
+        "Business Bytes (source filename association)"
+      ],
+      "co_brands": [],
+      "release_status": "review-only; publication, learner validation and repository licence compatibility pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "Visually inspected 64px and 128px on white; thin pale outlines especially at 64px; 128px or larger and plain-language text advised; learner validation pending",
+      "semantic_review": "Printed slug recovered; plain-language label and description inferred; legal wording review pending",
+      "cognitive_accessibility": "pending",
+      "learner_validation": {
+        "status": "pending"
+      },
+      "accessibility_approval": "pending",
+      "communication_function": [
+        "inform",
+        "navigate learning",
+        "discuss options"
+      ],
+      "communication_function_status": "Candidate learning topic illustration, not validated standalone AAC",
+      "symbol_type": "contextual illustration",
+      "asset_type": "contextual illustration",
+      "representation": "mixed",
+      "complexity": "medium",
+      "use_constraints": [
+        "Pair with plain-language text; do not rely on colour alone.",
+        "Use at 128px or larger and check with intended users.",
+        "Illustration only; does not establish ownership, legal status, agreement or consent."
+      ],
+      "metadata_embedding": "External JSON; original retained",
+      "original_printed_label": "member-discussion",
+      "evidence_binding_status": "Inherited candidate references from batch 03; not newly validated or direct symbol evidence"
+    }
+  ]
+}

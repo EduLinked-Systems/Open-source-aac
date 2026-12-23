@@ -1,0 +1,428 @@
+{
+  "schema_version": "2.0.0",
+  "collection_id": "EL-DIGITAL-SAFETY-HISTORICAL-14",
+  "title": "Digital safety: Wi-Fi, passwords, blocking and reporting",
+  "asset_count": 5,
+  "release_status": "review-only",
+  "assets": [
+    {
+      "id": "historical-14-trusted-wifi",
+      "id_authority": "Provisional package-local ID; not a canonical SharePoint or repository ID",
+      "collection_id": "EL-DIGITAL-SAFETY-HISTORICAL-14",
+      "version": "unknown historical version",
+      "style": "flat full-colour thick dark outline, transparent background",
+      "topic": "digital-confidence",
+      "subtopic": "digital-safety",
+      "title": "Trusted Wi-Fi",
+      "primary_concept": "Trusted Wi-Fi",
+      "plain_language_label": "Use a trusted Wi-Fi network",
+      "alt_text": "A laptop showing a blue Wi-Fi symbol and a green tick.",
+      "description": "A laptop showing a blue Wi-Fi symbol and a green tick.",
+      "keywords": [
+        "Wi-Fi",
+        "trusted network",
+        "connection",
+        "internet safety",
+        "AAC",
+        "Easy Read",
+        "EduLinked"
+      ],
+      "language": "en-AU",
+      "communication_function": "choose a network",
+      "canonical_filename": "trusted-wifi.png",
+      "repo_path": "collections/illustrated-aac/historical/digital-safety-14/images/trusted-wifi.png",
+      "path": "collections/illustrated-aac/historical/digital-safety-14/images/trusted-wifi.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/digital-safety-14/images/trusted-wifi.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/digital-safety-14/images/trusted-wifi.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/digital-safety-14/assets.json",
+      "licence": "CC-BY-NC-4.0",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "release_status": "review-only; not approved for publication",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "Visual inspection at 64 and 128 px; label recommended; learner validation pending",
+      "media_type": "image/png",
+      "width_px": 330,
+      "height_px": 330,
+      "transparent_alpha": true,
+      "sha256": "e31779f25199a66778466152334fee0ae797e0b16a6eb97d54898c91181cdf99",
+      "original_sha256": "e31779f25199a66778466152334fee0ae797e0b16a6eb97d54898c91181cdf99",
+      "source_filenames": [
+        "trusted-wifi.png"
+      ],
+      "original_filename": "trusted-wifi.png",
+      "source_file_id": "file_0000000044a8820bb96533e9276383a1",
+      "library_created_at": "2026-11-03T04:03:16.071240+00:00",
+      "original_generation_date": null,
+      "source": "ChatGPT Library model-generated original; byte-for-byte preserved",
+      "original_prompt_status": "Historical chat search returned no exact prompt; inferred from original filename and visible content",
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "canonical_binding_status": "pending",
+      "mr3_asset_specific_binding": "pending; inherited references are candidate context only",
+      "approval_status": "candidate",
+      "semantic_review_required": true,
+      "learning_outcomes_verified": false,
+      "co_brands": [],
+      "copyright_holder": "NOASSERTION",
+      "attribution": "EduLinked (project association; rights pending)",
+      "asset_kind": "individual illustration",
+      "related_published_asset_ids": [
+        "el-digital-tools-wifi-mobile-data-v01",
+        "EL-DIG-Community-WiFi-v01"
+      ],
+      "safeguarding_review": "A tick does not prove network security; verify network identity.",
+      "duplicate_review": "No exact filename or SHA-256 match in live catalogue; related concepts exist; visual equivalence to published art not independently established; review before release",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "id": "historical-14-wifi-settings",
+      "id_authority": "Provisional package-local ID; not a canonical SharePoint or repository ID",
+      "collection_id": "EL-DIGITAL-SAFETY-HISTORICAL-14",
+      "version": "unknown historical version",
+      "style": "flat full-colour thick dark outline, transparent background",
+      "topic": "digital-confidence",
+      "subtopic": "digital-safety",
+      "title": "Wi-Fi settings",
+      "primary_concept": "Wi-Fi settings",
+      "plain_language_label": "Open Wi-Fi settings",
+      "alt_text": "A laptop with a gear on its screen and a blue Wi-Fi symbol above it.",
+      "description": "A laptop with a gear on its screen and a blue Wi-Fi symbol above it.",
+      "keywords": [
+        "Wi-Fi",
+        "settings",
+        "connection",
+        "network",
+        "AAC",
+        "Easy Read",
+        "EduLinked"
+      ],
+      "language": "en-AU",
+      "communication_function": "request or locate settings",
+      "canonical_filename": "wifi-settings.png",
+      "repo_path": "collections/illustrated-aac/historical/digital-safety-14/images/wifi-settings.png",
+      "path": "collections/illustrated-aac/historical/digital-safety-14/images/wifi-settings.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/digital-safety-14/images/wifi-settings.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/digital-safety-14/images/wifi-settings.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/digital-safety-14/assets.json",
+      "licence": "CC-BY-NC-4.0",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "release_status": "review-only; not approved for publication",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "Visual inspection at 64 and 128 px; label recommended; learner validation pending",
+      "media_type": "image/png",
+      "width_px": 345,
+      "height_px": 345,
+      "transparent_alpha": true,
+      "sha256": "2d085a5888f45142cb7a3f0dc5a8684a1fd83b56a007baeb4fb627d82ffb93db",
+      "original_sha256": "2d085a5888f45142cb7a3f0dc5a8684a1fd83b56a007baeb4fb627d82ffb93db",
+      "source_filenames": [
+        "wifi-settings.png"
+      ],
+      "original_filename": "wifi-settings.png",
+      "source_file_id": "file_000000007ef8820bacffbc8840b7b419",
+      "library_created_at": "2026-11-03T04:03:18.833107+00:00",
+      "original_generation_date": null,
+      "source": "ChatGPT Library model-generated original; byte-for-byte preserved",
+      "original_prompt_status": "Historical chat search returned no exact prompt; inferred from original filename and visible content",
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "canonical_binding_status": "pending",
+      "mr3_asset_specific_binding": "pending; inherited references are candidate context only",
+      "approval_status": "candidate",
+      "semantic_review_required": true,
+      "learning_outcomes_verified": false,
+      "co_brands": [],
+      "copyright_holder": "NOASSERTION",
+      "attribution": "EduLinked (project association; rights pending)",
+      "asset_kind": "individual illustration",
+      "related_published_asset_ids": [
+        "el-digital-wifi-mobile-data-on-v01"
+      ],
+      "safeguarding_review": "Gear may mean general settings; use a label.",
+      "duplicate_review": "No exact filename or SHA-256 match in live catalogue; related concepts exist; visual equivalence to published art not independently established; review before release",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "id": "historical-14-password-privacy",
+      "id_authority": "Provisional package-local ID; not a canonical SharePoint or repository ID",
+      "collection_id": "EL-DIGITAL-SAFETY-HISTORICAL-14",
+      "version": "unknown historical version",
+      "style": "flat full-colour thick dark outline, transparent background",
+      "topic": "digital-confidence",
+      "subtopic": "digital-safety",
+      "title": "Password privacy",
+      "primary_concept": "Password privacy",
+      "plain_language_label": "Keep my password private",
+      "alt_text": "A yellow closed padlock above a field containing four black dots.",
+      "description": "A yellow closed padlock above a field containing four black dots.",
+      "keywords": [
+        "password",
+        "privacy",
+        "security",
+        "protect credentials",
+        "AAC",
+        "Easy Read",
+        "EduLinked"
+      ],
+      "language": "en-AU",
+      "communication_function": "express a privacy boundary",
+      "canonical_filename": "password-privacy.png",
+      "repo_path": "collections/illustrated-aac/historical/digital-safety-14/images/password-privacy.png",
+      "path": "collections/illustrated-aac/historical/digital-safety-14/images/password-privacy.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/digital-safety-14/images/password-privacy.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/digital-safety-14/images/password-privacy.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/digital-safety-14/assets.json",
+      "licence": "CC-BY-NC-4.0",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "release_status": "review-only; not approved for publication",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "Visual inspection at 64 and 128 px; label recommended; learner validation pending",
+      "media_type": "image/png",
+      "width_px": 339,
+      "height_px": 339,
+      "transparent_alpha": true,
+      "sha256": "519fc151e820acfa2af3a3236478a22d350a3c3f6aafa32bb6ef8c5de373e7e6",
+      "original_sha256": "519fc151e820acfa2af3a3236478a22d350a3c3f6aafa32bb6ef8c5de373e7e6",
+      "source_filenames": [
+        "password-privacy.png"
+      ],
+      "original_filename": "password-privacy.png",
+      "source_file_id": "file_00000000a31c820b82f186087fbd8bb1",
+      "library_created_at": "2026-11-03T04:03:21.089655+00:00",
+      "original_generation_date": null,
+      "source": "ChatGPT Library model-generated original; byte-for-byte preserved",
+      "original_prompt_status": "Historical chat search returned no exact prompt; inferred from original filename and visible content",
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "canonical_binding_status": "pending",
+      "mr3_asset_specific_binding": "pending; inherited references are candidate context only",
+      "approval_status": "candidate",
+      "semantic_review_required": true,
+      "learning_outcomes_verified": false,
+      "co_brands": [],
+      "copyright_holder": "NOASSERTION",
+      "attribution": "EduLinked (project association; rights pending)",
+      "asset_kind": "individual illustration",
+      "related_published_asset_ids": [
+        "EL-DIG-Private-Password-v01",
+        "el-online-safety-money-password-codes-request-v01"
+      ],
+      "safeguarding_review": "Do not use to request or disclose credentials.",
+      "duplicate_review": "No exact filename or SHA-256 match in live catalogue; related concepts exist; visual equivalence to published art not independently established; review before release",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "id": "historical-14-block",
+      "id_authority": "Provisional package-local ID; not a canonical SharePoint or repository ID",
+      "collection_id": "EL-DIGITAL-SAFETY-HISTORICAL-14",
+      "version": "unknown historical version",
+      "style": "flat full-colour thick dark outline, transparent background",
+      "topic": "digital-confidence",
+      "subtopic": "digital-safety",
+      "title": "Block contact",
+      "primary_concept": "Block contact",
+      "plain_language_label": "Block this contact",
+      "alt_text": "A profile silhouette in a purple square partly covered by a red prohibition symbol.",
+      "description": "A profile silhouette in a purple square partly covered by a red prohibition symbol.",
+      "keywords": [
+        "block",
+        "contact",
+        "online safety",
+        "boundary",
+        "AAC",
+        "Easy Read",
+        "EduLinked"
+      ],
+      "language": "en-AU",
+      "communication_function": "refuse contact or request blocking",
+      "canonical_filename": "block.png",
+      "repo_path": "collections/illustrated-aac/historical/digital-safety-14/images/block.png",
+      "path": "collections/illustrated-aac/historical/digital-safety-14/images/block.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/digital-safety-14/images/block.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/digital-safety-14/images/block.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/digital-safety-14/assets.json",
+      "licence": "CC-BY-NC-4.0",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "release_status": "review-only; not approved for publication",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "Visual inspection at 64 and 128 px; label recommended; learner validation pending",
+      "media_type": "image/png",
+      "width_px": 328,
+      "height_px": 328,
+      "transparent_alpha": true,
+      "sha256": "3242b053ded9ea41dceb1803277b866b26cef4b714d404de988e2564b43ae5ad",
+      "original_sha256": "3242b053ded9ea41dceb1803277b866b26cef4b714d404de988e2564b43ae5ad",
+      "source_filenames": [
+        "block.png"
+      ],
+      "original_filename": "block.png",
+      "source_file_id": "file_000000000fd8820b831f7a21513253c2",
+      "library_created_at": "2026-11-03T04:03:23.401095+00:00",
+      "original_generation_date": null,
+      "source": "ChatGPT Library model-generated original; byte-for-byte preserved",
+      "original_prompt_status": "Historical chat search returned no exact prompt; inferred from original filename and visible content",
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "canonical_binding_status": "pending",
+      "mr3_asset_specific_binding": "pending; inherited references are candidate context only",
+      "approval_status": "candidate",
+      "semantic_review_required": true,
+      "learning_outcomes_verified": false,
+      "co_brands": [],
+      "copyright_holder": "NOASSERTION",
+      "attribution": "EduLinked (project association; rights pending)",
+      "asset_kind": "individual illustration",
+      "related_published_asset_ids": [
+        "el-dc-block-report-message-v01",
+        "el-online-safety-block-or-report-v01"
+      ],
+      "safeguarding_review": "Distinguish blocking a contact from reporting; preserve learner choice.",
+      "duplicate_review": "No exact filename or SHA-256 match in live catalogue; related concepts exist; visual equivalence to published art not independently established; review before release",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "id": "historical-14-report",
+      "id_authority": "Provisional package-local ID; not a canonical SharePoint or repository ID",
+      "collection_id": "EL-DIGITAL-SAFETY-HISTORICAL-14",
+      "version": "unknown historical version",
+      "style": "flat full-colour thick dark outline, transparent background",
+      "topic": "digital-confidence",
+      "subtopic": "digital-safety",
+      "title": "Report a concern",
+      "primary_concept": "Report a concern",
+      "plain_language_label": "Report this problem",
+      "alt_text": "A document with a yellow warning triangle, black lines and a pointer arrow.",
+      "description": "A document with a yellow warning triangle, black lines and a pointer arrow.",
+      "keywords": [
+        "report",
+        "warning",
+        "online safety",
+        "safeguarding",
+        "AAC",
+        "Easy Read",
+        "EduLinked"
+      ],
+      "language": "en-AU",
+      "communication_function": "report a concern or request help",
+      "canonical_filename": "report.png",
+      "repo_path": "collections/illustrated-aac/historical/digital-safety-14/images/report.png",
+      "path": "collections/illustrated-aac/historical/digital-safety-14/images/report.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/digital-safety-14/images/report.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/digital-safety-14/images/report.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/digital-safety-14/assets.json",
+      "licence": "CC-BY-NC-4.0",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "release_status": "review-only; not approved for publication",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "Visual inspection at 64 and 128 px; label recommended; learner validation pending",
+      "media_type": "image/png",
+      "width_px": 330,
+      "height_px": 330,
+      "transparent_alpha": true,
+      "sha256": "1dcd039a550b8a24e3f5c6f4b91a606ca3fe7e12006dc65d2092d2d22f4280ab",
+      "original_sha256": "1dcd039a550b8a24e3f5c6f4b91a606ca3fe7e12006dc65d2092d2d22f4280ab",
+      "source_filenames": [
+        "report.png"
+      ],
+      "original_filename": "report.png",
+      "source_file_id": "file_000000007a84820b801014277786c071",
+      "library_created_at": "2026-11-03T04:03:25.693573+00:00",
+      "original_generation_date": null,
+      "source": "ChatGPT Library model-generated original; byte-for-byte preserved",
+      "original_prompt_status": "Historical chat search returned no exact prompt; inferred from original filename and visible content",
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "canonical_binding_status": "pending",
+      "mr3_asset_specific_binding": "pending; inherited references are candidate context only",
+      "approval_status": "candidate",
+      "semantic_review_required": true,
+      "learning_outcomes_verified": false,
+      "co_brands": [],
+      "copyright_holder": "NOASSERTION",
+      "attribution": "EduLinked (project association; rights pending)",
+      "asset_kind": "individual illustration",
+      "related_published_asset_ids": [
+        "el-dc-block-report-message-v01",
+        "el-online-safety-block-or-report-v01"
+      ],
+      "safeguarding_review": "May be interpreted as a warning notice; use explicit label and accessible reporting route.",
+      "duplicate_review": "No exact filename or SHA-256 match in live catalogue; related concepts exist; visual equivalence to published art not independently established; review before release",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    }
+  ]
+}

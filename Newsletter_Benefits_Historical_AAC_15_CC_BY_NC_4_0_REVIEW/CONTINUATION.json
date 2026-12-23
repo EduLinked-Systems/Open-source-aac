@@ -1,0 +1,61 @@
+{
+  "package_id": "EL-NEWSLETTER-BENEFITS-HISTORICAL-15",
+  "date": "2026-12-19",
+  "status": "verified ZIP; review-only",
+  "previous_package": "EL-DIGITAL-SAFETY-HISTORICAL-14",
+  "completed_august_october_source_members": [
+    "older_aac/bb-aac-015-supplier-agreement-centered-transparent.png",
+    "older_aac/bb-aac-017-business-setup-checklist-centered-transparent.png",
+    "older_aac/Rainbow Business Compliance Icon Set.png",
+    "older_aac/Rainbow Outline Business Icon Set.png",
+    "older_aac/AAC Communication Icons Grid.png",
+    "older_aac/EduLinked Communication Access Cards.png",
+    "older_aac/Inclusive AAC Communication Icon Sheet.png",
+    "older_aac/Amplify Youth AAC Icon Gallery.png",
+    "older_aac/Amplify Youth AAC Icon Set.png",
+    "older_aac/AAC Pictogram Icon Grid.png",
+    "older_aac/AAC Zine and Consent Icon Set.png",
+    "older_aac/Auslan Icon Set Resource Sheet.png",
+    "older_aac/business-bytes-original-aac-contact-sheet.png"
+  ],
+  "remaining_originals_in_recovery_zip": 0,
+  "source": "ChatGPT Library",
+  "selected_original_count": 3,
+  "source_file_ids": [
+    "file_000000001938820bbcabe6b7b175ea22",
+    "file_000000001e7c820ba6e8292be02e0ff5",
+    "file_000000009824820babe8156cb79f218a"
+  ],
+  "source_members": [
+    "edulinked-newsletter-curated-updates.png",
+    "edulinked-newsletter-resources-and-guides.png",
+    "edulinked-newsletter-early-access.png"
+  ],
+  "source_hashes": [
+    "2e6cadee25ad5c6e01aba6cae60212f734f9c628f28cd41bceadfd1b0e6331b2",
+    "ed4ba7d964245fca796df6ca85c3118a9cc4dc96fb2ee2df1215d144fdcef5ff",
+    "077d8ab627dc234fc19a2c5809581fd5952ba1e9d7eb7aa425b00040bb527201"
+  ],
+  "asset_ids": [
+    "historical-15-curated-updates",
+    "historical-15-resources-and-guides",
+    "historical-15-early-access"
+  ],
+  "derived_asset_count": 3,
+  "cumulative_packages": 15,
+  "cumulative_individual_assets": 145,
+  "cumulative_additional_cards": 8,
+  "catalogue_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/aac-seo/catalog.json",
+  "catalogue_blob_sha": "52e26c36322b8376b6501a984748c4ab6c1c4e5a",
+  "catalogue_source_tree_sha": "eaf5e394d1b6516e02bce313d5ee9df9487544d8",
+  "catalogue_asset_count": 247,
+  "supplemental_count": 2,
+  "next_action": "Exclude all three newsletter-benefits originals, prior receipts and related contact sheets where duplicate. August-October complete. Select next distinct November or early December family; no gallery or SharePoint repeat. Review gates pending.",
+  "rights": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+  "external_mutations": false,
+  "actions_dispatches": 0,
+  "regeneration": 0,
+  "licence": "CC-BY-NC-4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending."
+}

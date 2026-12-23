@@ -1,0 +1,90 @@
+{
+  "schema_version": "2.0.0",
+  "collection_id": "EL-INDEPENDENT-DRAFT-REVISION-HISTORICAL-18",
+  "title": "Independent draft revision",
+  "asset_count": 1,
+  "release_status": "review-only",
+  "assets": [
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "language": "en-AU",
+      "licence": "CC-BY-NC-4.0",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "copyright_holder": "NOASSERTION",
+      "attribution": "EduLinked (project association; rights pending)",
+      "co_brands": [],
+      "approval_status": "candidate",
+      "learning_outcomes_verified": false,
+      "semantic_review_required": true,
+      "canonical_binding_status": "pending",
+      "mr3_asset_specific_binding": "pending; inherited references are candidate context only",
+      "id_authority": "Provisional package-local identifier; no canonical binding",
+      "version": "unknown historical version",
+      "release_status": "review-only; not approved for publication",
+      "retrieval_status": "staged_not_uploaded",
+      "media_type": "image/png",
+      "original_generation_date": null,
+      "id": "historical-18-review-own-draft",
+      "collection_id": "EL-INDEPENDENT-DRAFT-REVISION-HISTORICAL-18",
+      "style": "realistic editorial Easy Read teaching illustration; landscape opaque background",
+      "topic": "accessible-learning",
+      "subtopic": "independent-draft-revision",
+      "title": "I can review my own draft",
+      "primary_concept": "Review my own draft",
+      "plain_language_label": "I can review my own draft",
+      "alt_text": "A person writes on a printed draft at a table beside a checklist and a tablet.",
+      "description": "A person writes on a printed draft at a table beside a checklist and a tablet.",
+      "keywords": [
+        "Easy Read",
+        "EduLinked",
+        "draft revision",
+        "self editing",
+        "checklist",
+        "writing",
+        "independent learning",
+        "learner autonomy"
+      ],
+      "communication_function": "express intention to review or revise own work",
+      "canonical_filename": "independent-draft-revision.png",
+      "path": "collections/illustrated-aac/historical/independent-draft-revision-18/images/independent-draft-revision.png",
+      "repo_path": "collections/illustrated-aac/historical/independent-draft-revision-18/images/independent-draft-revision.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/independent-draft-revision-18/images/independent-draft-revision.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/independent-draft-revision-18/images/independent-draft-revision.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/independent-draft-revision-18/assets.json",
+      "accessibility_review": "Visual preview inspected at 64, 128 and 256 px; writing and checklist details are indistinct at small sizes. Use larger display with adjacent plain-language text. Not validated standalone AAC.",
+      "width_px": 1536,
+      "height_px": 1024,
+      "transparent_alpha": false,
+      "sha256": "493ec681c6489833e6719f8d6f29ab0d3ca8f170cf925aaac4dae5c15cbad278",
+      "original_sha256": "493ec681c6489833e6719f8d6f29ab0d3ca8f170cf925aaac4dae5c15cbad278",
+      "source_filenames": [
+        "Quietly revising a personal draft.png"
+      ],
+      "original_filename": "Quietly revising a personal draft.png",
+      "source_file_id": "file_00000000f340820ba96cc444037d724f",
+      "library_created_at": "2026-11-04T10:28:01.829112+00:00",
+      "source": "ChatGPT Library model-generated original; byte-for-byte preserved under proposed portable filename",
+      "original_prompt_status": "Targeted historical chat retrieval returned no match; meaning inferred from filename and image.",
+      "asset_kind": "Easy Read teaching illustration; not validated standalone AAC",
+      "safeguarding_review": "Do not imply that writing or independent revision is mandatory; allow assistance, AAC and alternative modalities. No identified real participants.",
+      "duplicate_review": "No exact PNG match across 107 PNG members in mounted packages 08–17; current catalogue blob 52e26c36322b8376b6501a984748c4ab6c1c4e5a (247 assets) has no matching checksum or targeted draft-revision name. Peer support-message revision already in package 16 excluded. Earlier unmounted packages and visual-equivalence checks pending.",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    }
+  ]
+}

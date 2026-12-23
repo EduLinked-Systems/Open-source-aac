@@ -1,0 +1,65 @@
+{
+  "completed_august_october_source_members": [
+    "older_aac/bb-aac-015-supplier-agreement-centered-transparent.png",
+    "older_aac/bb-aac-017-business-setup-checklist-centered-transparent.png",
+    "older_aac/Rainbow Business Compliance Icon Set.png",
+    "older_aac/Rainbow Outline Business Icon Set.png",
+    "older_aac/AAC Communication Icons Grid.png",
+    "older_aac/EduLinked Communication Access Cards.png",
+    "older_aac/Inclusive AAC Communication Icon Sheet.png",
+    "older_aac/Amplify Youth AAC Icon Gallery.png",
+    "older_aac/Amplify Youth AAC Icon Set.png",
+    "older_aac/AAC Pictogram Icon Grid.png",
+    "older_aac/AAC Zine and Consent Icon Set.png",
+    "older_aac/Auslan Icon Set Resource Sheet.png",
+    "older_aac/business-bytes-original-aac-contact-sheet.png"
+  ],
+  "remaining_originals_in_recovery_zip": 0,
+  "catalogue_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/aac-seo/catalog.json",
+  "catalogue_blob_sha": "52e26c36322b8376b6501a984748c4ab6c1c4e5a",
+  "catalogue_source_tree_sha": "eaf5e394d1b6516e02bce313d5ee9df9487544d8",
+  "catalogue_asset_count": 247,
+  "supplemental_count": 2,
+  "cumulative_additional_cards": 8,
+  "package_id": "EL-CLEAR-COMMUNICATION-HISTORICAL-16",
+  "date": "2026-12-19",
+  "status": "verified ZIP; review-only",
+  "previous_package": "EL-NEWSLETTER-BENEFITS-HISTORICAL-15",
+  "source": "ChatGPT Library",
+  "selected_original_count": 4,
+  "source_file_ids": [
+    "file_00000000cb148211a52cfec01b5e78c7",
+    "file_000000002fc8820b818a149a7f31728d",
+    "file_0000000013a4820bac29f6ecc2a0a522",
+    "file_00000000a5588230b440518a2e74135a"
+  ],
+  "source_members": [
+    "Closure notices: decoration versus explanation.png",
+    "Comparing crowded and clear community notices.png",
+    "Hands simplifying a communication toolkit.png",
+    "Peers revise a support message together.png"
+  ],
+  "source_hashes": [
+    "af0d56231a502d8dc6cfb9b2c4415f5b09433f88bf77fdd795f86537d3052d8d",
+    "1648e2f40ed99d8b938a67641d5d16bfaed0e3fbfec68302bdcc83ddc84d0b4a",
+    "0a79184b2fe19bae226b371f4620e615960560a22e9d48c4f1bb104bb5ba1823",
+    "b83530dfb93ea1ebd10e7b3a50b13f66c4bfd577007a5fd78e1656a61181dbed"
+  ],
+  "asset_ids": [
+    "historical-16-meaningful-images",
+    "historical-16-missing-date",
+    "historical-16-simplify-toolkit",
+    "historical-16-support-person-choice"
+  ],
+  "derived_asset_count": 4,
+  "cumulative_packages": 16,
+  "cumulative_individual_assets": 149,
+  "rights": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+  "external_mutations": false,
+  "actions_dispatches": 0,
+  "regeneration": 0,
+  "next_action": "Exclude completed batches 01–16 and the source IDs above. Select next distinct November family, e.g. self-directed learning examples from 4 November; do not repeat gallery or SharePoint probes. Review gates pending.",
+  "licence": "CC-BY-NC-4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending."
+}

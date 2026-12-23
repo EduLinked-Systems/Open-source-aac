@@ -1,0 +1,263 @@
+{
+  "schema_version": "2.0.0",
+  "collection_id": "EL-NEWSLETTER-BENEFITS-HISTORICAL-15",
+  "title": "Newsletter benefits: curated updates, resources and guides, early access",
+  "asset_count": 3,
+  "release_status": "review-only",
+  "assets": [
+    {
+      "id": "historical-15-curated-updates",
+      "id_authority": "Provisional package-local ID; not a canonical SharePoint or repository ID",
+      "collection_id": "EL-NEWSLETTER-BENEFITS-HISTORICAL-15",
+      "version": "unknown historical version",
+      "style": "realistic photographic Easy Read tile; navy rounded border and white printed label; opaque background",
+      "topic": "accessible-communication",
+      "subtopic": "newsletter-benefits",
+      "title": "Curated updates",
+      "primary_concept": "Curated updates",
+      "plain_language_label": "Read selected updates",
+      "alt_text": "A laptop displays a news webpage, above the printed label Curated updates.",
+      "description": "A laptop displays a news webpage, above the printed label Curated updates.",
+      "keywords": [
+        "news",
+        "newsletter",
+        "updates",
+        "selected information",
+        "Easy Read",
+        "AAC-supported learning",
+        "EduLinked"
+      ],
+      "language": "en-AU",
+      "communication_function": "request or choose news updates",
+      "canonical_filename": "edulinked-newsletter-curated-updates.png",
+      "repo_path": "collections/illustrated-aac/historical/newsletter-benefits-15/images/edulinked-newsletter-curated-updates.png",
+      "path": "collections/illustrated-aac/historical/newsletter-benefits-15/images/edulinked-newsletter-curated-updates.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/newsletter-benefits-15/images/edulinked-newsletter-curated-updates.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/newsletter-benefits-15/images/edulinked-newsletter-curated-updates.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/newsletter-benefits-15/assets.json",
+      "licence": "CC-BY-NC-4.0",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "release_status": "review-only; not approved for publication",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "Visually inspected at 240, 128 and 64 px. At 64 px printed labels are very small; use separate readable labels and larger display; learner validation pending.",
+      "media_type": "image/png",
+      "width_px": 724,
+      "height_px": 724,
+      "transparent_alpha": false,
+      "sha256": "2e6cadee25ad5c6e01aba6cae60212f734f9c628f28cd41bceadfd1b0e6331b2",
+      "original_sha256": "2e6cadee25ad5c6e01aba6cae60212f734f9c628f28cd41bceadfd1b0e6331b2",
+      "source_filenames": [
+        "edulinked-newsletter-curated-updates.png"
+      ],
+      "original_filename": "edulinked-newsletter-curated-updates.png",
+      "source_file_id": "file_000000001938820bbcabe6b7b175ea22",
+      "library_created_at": "2026-11-03T05:16:14.421760+00:00",
+      "original_generation_date": null,
+      "source": "ChatGPT Library model-generated original; byte-for-byte preserved",
+      "original_prompt_status": "Exact historical prompt not recovered; intent inferred from original printed labels and filenames.",
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "canonical_binding_status": "pending",
+      "mr3_asset_specific_binding": "pending; inherited references are candidate context only",
+      "approval_status": "candidate",
+      "semantic_review_required": true,
+      "learning_outcomes_verified": false,
+      "co_brands": [],
+      "copyright_holder": "NOASSERTION",
+      "attribution": "EduLinked (project association; rights pending)",
+      "asset_kind": "labelled realistic Easy Read illustration; candidate AAC support, not validated standalone AAC symbol",
+      "related_published_asset_ids": [
+        "MV-AAC-016"
+      ],
+      "safeguarding_review": "News selection is not a guarantee of accuracy; retain the label.",
+      "duplicate_review": "No exact name or checksum match in live catalogue 52e26c36322b8376b6501a984748c4ab6c1c4e5a or prior mounted ZIP PNGs (05-14). Related community newsletter concept exists; visual equivalence not established.",
+      "embedded_label": "Curated updates",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "id": "historical-15-resources-and-guides",
+      "id_authority": "Provisional package-local ID; not a canonical SharePoint or repository ID",
+      "collection_id": "EL-NEWSLETTER-BENEFITS-HISTORICAL-15",
+      "version": "unknown historical version",
+      "style": "realistic photographic Easy Read tile; navy rounded border and white printed label; opaque background",
+      "topic": "accessible-communication",
+      "subtopic": "newsletter-benefits",
+      "title": "Resources and guides",
+      "primary_concept": "Resources and guides",
+      "plain_language_label": "Find resources and guides",
+      "alt_text": "A spiral-bound EduLinked User Guide and a checklist with green ticks and a pen, above the printed label Resources and guides.",
+      "description": "A spiral-bound EduLinked User Guide and a checklist with green ticks and a pen, above the printed label Resources and guides.",
+      "keywords": [
+        "resources",
+        "guide",
+        "instructions",
+        "checklist",
+        "newsletter",
+        "Easy Read",
+        "AAC-supported learning",
+        "EduLinked"
+      ],
+      "language": "en-AU",
+      "communication_function": "request resources or guidance",
+      "canonical_filename": "edulinked-newsletter-resources-and-guides.png",
+      "repo_path": "collections/illustrated-aac/historical/newsletter-benefits-15/images/edulinked-newsletter-resources-and-guides.png",
+      "path": "collections/illustrated-aac/historical/newsletter-benefits-15/images/edulinked-newsletter-resources-and-guides.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/newsletter-benefits-15/images/edulinked-newsletter-resources-and-guides.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/newsletter-benefits-15/images/edulinked-newsletter-resources-and-guides.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/newsletter-benefits-15/assets.json",
+      "licence": "CC-BY-NC-4.0",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "release_status": "review-only; not approved for publication",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "Visually inspected at 240, 128 and 64 px. At 64 px printed labels are very small; use separate readable labels and larger display; learner validation pending.",
+      "media_type": "image/png",
+      "width_px": 724,
+      "height_px": 724,
+      "transparent_alpha": false,
+      "sha256": "ed4ba7d964245fca796df6ca85c3118a9cc4dc96fb2ee2df1215d144fdcef5ff",
+      "original_sha256": "ed4ba7d964245fca796df6ca85c3118a9cc4dc96fb2ee2df1215d144fdcef5ff",
+      "source_filenames": [
+        "edulinked-newsletter-resources-and-guides.png"
+      ],
+      "original_filename": "edulinked-newsletter-resources-and-guides.png",
+      "source_file_id": "file_000000001e7c820ba6e8292be02e0ff5",
+      "library_created_at": "2026-11-03T05:16:16.707505+00:00",
+      "original_generation_date": null,
+      "source": "ChatGPT Library model-generated original; byte-for-byte preserved",
+      "original_prompt_status": "Exact historical prompt not recovered; intent inferred from original printed labels and filenames.",
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "canonical_binding_status": "pending",
+      "mr3_asset_specific_binding": "pending; inherited references are candidate context only",
+      "approval_status": "candidate",
+      "semantic_review_required": true,
+      "learning_outcomes_verified": false,
+      "co_brands": [],
+      "copyright_holder": "NOASSERTION",
+      "attribution": "EduLinked (project association; rights pending)",
+      "asset_kind": "labelled realistic Easy Read illustration; candidate AAC support, not validated standalone AAC symbol",
+      "related_published_asset_ids": [
+        "MV-AAC-016"
+      ],
+      "safeguarding_review": "The pictured guide is illustrative; do not imply a specific guide is available.",
+      "duplicate_review": "No exact name or checksum match in live catalogue 52e26c36322b8376b6501a984748c4ab6c1c4e5a or prior mounted ZIP PNGs (05-14). Related community newsletter concept exists; visual equivalence not established.",
+      "embedded_label": "Resources and guides",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "id": "historical-15-early-access",
+      "id_authority": "Provisional package-local ID; not a canonical SharePoint or repository ID",
+      "collection_id": "EL-NEWSLETTER-BENEFITS-HISTORICAL-15",
+      "version": "unknown historical version",
+      "style": "realistic photographic Easy Read tile; navy rounded border and white printed label; opaque background",
+      "topic": "accessible-communication",
+      "subtopic": "newsletter-benefits",
+      "title": "Early access",
+      "primary_concept": "Early access",
+      "plain_language_label": "Find out early",
+      "alt_text": "A desk calendar with a circled star and a megaphone, above the printed label Early access.",
+      "description": "A desk calendar with a circled star and a megaphone, above the printed label Early access.",
+      "keywords": [
+        "early access",
+        "calendar",
+        "announcement",
+        "advance notice",
+        "newsletter",
+        "Easy Read",
+        "AAC-supported learning",
+        "EduLinked"
+      ],
+      "language": "en-AU",
+      "communication_function": "request advance information",
+      "canonical_filename": "edulinked-newsletter-early-access.png",
+      "repo_path": "collections/illustrated-aac/historical/newsletter-benefits-15/images/edulinked-newsletter-early-access.png",
+      "path": "collections/illustrated-aac/historical/newsletter-benefits-15/images/edulinked-newsletter-early-access.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/newsletter-benefits-15/images/edulinked-newsletter-early-access.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/newsletter-benefits-15/images/edulinked-newsletter-early-access.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/newsletter-benefits-15/assets.json",
+      "licence": "CC-BY-NC-4.0",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "release_status": "review-only; not approved for publication",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "Visually inspected at 240, 128 and 64 px. At 64 px printed labels are very small; use separate readable labels and larger display; learner validation pending.",
+      "media_type": "image/png",
+      "width_px": 724,
+      "height_px": 724,
+      "transparent_alpha": false,
+      "sha256": "077d8ab627dc234fc19a2c5809581fd5952ba1e9d7eb7aa425b00040bb527201",
+      "original_sha256": "077d8ab627dc234fc19a2c5809581fd5952ba1e9d7eb7aa425b00040bb527201",
+      "source_filenames": [
+        "edulinked-newsletter-early-access.png"
+      ],
+      "original_filename": "edulinked-newsletter-early-access.png",
+      "source_file_id": "file_000000009824820babe8156cb79f218a",
+      "library_created_at": "2026-11-03T05:16:18.966259+00:00",
+      "original_generation_date": null,
+      "source": "ChatGPT Library model-generated original; byte-for-byte preserved",
+      "original_prompt_status": "Exact historical prompt not recovered; intent inferred from original printed labels and filenames.",
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "canonical_binding_status": "pending",
+      "mr3_asset_specific_binding": "pending; inherited references are candidate context only",
+      "approval_status": "candidate",
+      "semantic_review_required": true,
+      "learning_outcomes_verified": false,
+      "co_brands": [],
+      "copyright_holder": "NOASSERTION",
+      "attribution": "EduLinked (project association; rights pending)",
+      "asset_kind": "labelled realistic Easy Read illustration; candidate AAC support, not validated standalone AAC symbol",
+      "related_published_asset_ids": [
+        "MV-AAC-016"
+      ],
+      "safeguarding_review": "Does not establish priority eligibility or promise access.",
+      "duplicate_review": "No exact name or checksum match in live catalogue 52e26c36322b8376b6501a984748c4ab6c1c4e5a or prior mounted ZIP PNGs (05-14). Related community newsletter concept exists; visual equivalence not established.",
+      "embedded_label": "Early access",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    }
+  ]
+}

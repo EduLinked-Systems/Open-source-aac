@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/asset.schema.json",
+  "title": "Open-source AAC canonical catalogue asset",
+  "type": "object",
+  "required": [
+    "id",
+    "collection_id",
+    "canonical_filename",
+    "repo_path",
+    "primary_concept",
+    "plain_language_label",
+    "alt_text",
+    "keywords",
+    "language",
+    "image_url",
+    "canonical_url",
+    "metadata_url",
+    "licence",
+    "licence_status",
+    "release_status",
+    "retrieval_status",
+    "accessibility_review"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "collection_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "canonical_filename": {
+      "type": "string",
+      "minLength": 1
+    },
+    "repo_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "primary_concept": {
+      "type": "string",
+      "minLength": 1
+    },
+    "plain_language_label": {
+      "type": "string",
+      "minLength": 1
+    },
+    "alt_text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "language": {
+      "type": "string",
+      "minLength": 1
+    },
+    "image_url": {
+      "type": "string",
+      "minLength": 1
+    },
+    "canonical_url": {
+      "type": "string",
+      "minLength": 1
+    },
+    "metadata_url": {
+      "type": "string",
+      "minLength": 1
+    },
+    "licence": {
+      "type": "string",
+      "minLength": 1
+    },
+    "licence_status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "release_status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "retrieval_status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "accessibility_review": {
+      "type": "string",
+      "minLength": 1
+    },
+    "keywords": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "co_brands": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  },
+  "additionalProperties": true
+}

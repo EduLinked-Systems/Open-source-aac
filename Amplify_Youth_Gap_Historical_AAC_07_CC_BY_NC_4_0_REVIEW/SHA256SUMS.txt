@@ -1,0 +1,19 @@
+f0382293e715caee1867330a2f508eb07a4f02008d53df7ca1ff861462a20752  CONTINUATION.json
+bf2060eacd6306c5d86d3bb80d68ed486d7a7192c8ee7ce0d31fb097fb9c83b1  README.md
+41601dcda01fa4170abd90df4caf000c037c517c873a534e94fe69e73ecef24a  repository-upload/collections/illustrated-aac/historical/amplify-youth-gap-07/LICENSE.md
+0c02a5d2a002245c5f73b39b368ad4a2d859b670fd3490f3086fb878f03d7fd6  repository-upload/collections/illustrated-aac/historical/amplify-youth-gap-07/assets.json
+7d79cc5dd667b1c7c652c7252262f35a21219e6d710456796bccd3e109347ae5  repository-upload/collections/illustrated-aac/historical/amplify-youth-gap-07/images/ay-icon-gap-013.png
+54de8e89248fc895315116bcc643a1e86ba3ecca177769aefebb20510f257412  repository-upload/collections/illustrated-aac/historical/amplify-youth-gap-07/images/ay-icon-gap-015.png
+a91aaa686c6ed25a747ce2778ff03585aa5131e3e56a56b91bd2a021a0ff975e  repository-upload/collections/illustrated-aac/historical/amplify-youth-gap-07/images/ay-icon-gap-016.png
+7c8c3059a713b9796233f4d361e9cf52d6b881789df5f20ed0bbecea60627182  repository-upload/collections/illustrated-aac/historical/amplify-youth-gap-07/images/ay-icon-gap-017.png
+ae0b94b20910257985e3aa9ba6884cd70acf940b4341b4715f50878a29958433  repository-upload/collections/illustrated-aac/historical/amplify-youth-gap-07/images/ay-icon-gap-018.png
+4f71571c6ff995936ab56c0a8ede402a6f86d9f1136f12a217e5506bc356d99b  repository-upload/collections/illustrated-aac/historical/amplify-youth-gap-07/images/ay-icon-gap-019.png
+95e029aee485ae76f98b8d06ddf836c1ecb4dc276b896e12d8bd869fd633bc21  repository-upload/collections/illustrated-aac/historical/amplify-youth-gap-07/images/ay-icon-gap-020.png
+11252336d58b4a19d2d35b6dfdd12e920147e07ad13a69282d9dbc8db232ce22  repository-upload/collections/illustrated-aac/historical/amplify-youth-gap-07/images/ay-icon-gap-021.png
+4ff409d3bd059e4d785f77536fe58ec1c626a7f9be0963e94b8955086731fd14  repository-upload/collections/illustrated-aac/historical/amplify-youth-gap-07/images/ay-icon-gap-022.png
+bb29e6ee2ef3170cdfe972708a58956242c4a5cbc4f9e89003a6069fd8dec85f  repository-upload/collections/illustrated-aac/historical/amplify-youth-gap-07/images/ay-icon-gap-023.png
+43313b6a198ae853bb3faf4091fa3227c5105f2a7d2004edb4eb54175907441c  review/QA.md
+7efc7f15ec124e2ff9c9cec28e3ae3232904aada0666ebb7f7eae38c182a4824  review/asset.schema.json
+cfc7c07cd1b47383b701b57deaa7387a88b9d144c35714a358bec25893b30e19  review/catalog-delta.csv
+bf1b56b5f9bf5afaf2730fb3d81271352aa34c7256c4df0480f272b9a660a6a4  review/originals/Amplify Youth AAC Icon Gallery.png
+766e90bfdc123b829a228d6c92b83bf4831d39dba1b2942aca6fc37e96945729  review/size-check.png

@@ -1,0 +1,28 @@
+{
+  "package_id": "EL-INDEPENDENT-DRAFT-REVISION-HISTORICAL-18",
+  "title": "Independent draft revision",
+  "created_date": "2026-12-19",
+  "status": "review-only",
+  "asset_count": 1,
+  "repository": "https://github.com/EduLinked-Systems/Open-source-aac",
+  "collection_path": "collections/illustrated-aac/historical/independent-draft-revision-18",
+  "source_file_ids": [
+    "file_00000000f340820ba96cc444037d724f"
+  ],
+  "provisional_asset_ids": [
+    "historical-18-review-own-draft"
+  ],
+  "gates_pending": [
+    "repository-wide licence compatibility and any applicable third-party rights",
+    "publication approval",
+    "semantic and learner validation",
+    "canonical IDs",
+    "asset-specific MR3 binding",
+    "visual duplicate review"
+  ],
+  "suggested_commit_message": "Add historical independent draft revision Easy Read illustration (batch 18)",
+  "catalogue_snapshot": "52e26c36322b8376b6501a984748c4ab6c1c4e5a",
+  "licence": "CC-BY-NC-4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending."
+}

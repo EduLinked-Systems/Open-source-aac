@@ -1,0 +1,1480 @@
+{
+  "schema_version": "2.0.0",
+  "collection_id": "EL-PICTOGRAM-COMMUNICATION-HISTORICAL-09",
+  "title": "Historical pictogram communication and booklet use",
+  "asset_count": 21,
+  "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+  "assets": [
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-PICT-HIST09-ILLUSTRATED-BOOKLET",
+      "id_authority": "Provisional local identifier; canonical binding pending",
+      "collection_id": "EL-PICTOGRAM-COMMUNICATION-HISTORICAL-09",
+      "canonical_filename": "el-pictogram-illustrated-booklet-historical-09.png",
+      "repo_path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-illustrated-booklet-historical-09.png",
+      "path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-illustrated-booklet-historical-09.png",
+      "primary_concept": "Illustrated booklet",
+      "plain_language_label": "Illustrated booklet",
+      "alt_text": "An open booklet with a landscape picture on one page and lines of text on the other.",
+      "keywords": [
+        "booklet",
+        "Easy Read",
+        "reading",
+        "AAC",
+        "EduLinked",
+        "pictogram",
+        "visual communication"
+      ],
+      "communication_function": "Read an illustrated resource",
+      "topic": "Visual communication, choice and booklet use",
+      "style": "Full-colour dark-outline flat illustrated pictogram, transparent background",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-illustrated-booklet-historical-09.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-illustrated-booklet-historical-09.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/assets.json",
+      "url_status": "proposed paths, not live verified",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "Visual size inspection; labels and learner validation pending",
+      "sha256": "95311abd0b12c1f86a6ce9274a4e6f1be30c1a7ebc5a4fca442afae4e815b89c",
+      "source_member": "older_aac/AAC Pictogram Icon Grid.png",
+      "source_sha256": "55edeb9876fca4371bc988bb23f40683c4f4ca24822c0236672226edacaa44f5",
+      "source_crop_box": [
+        0,
+        0,
+        270,
+        280
+      ],
+      "crop_transform": "Alpha-bounds trim and 12 px minimum transparent padding; no redraw or resampling",
+      "width": 253,
+      "height": 253,
+      "semantic_authority": "inferred from image; original prompt not recovered",
+      "canonical_sharepoint_id": null,
+      "mr3_binding_status": "inherited candidate evidence only; asset-level binding pending"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-PICT-HIST09-PICTURE-BOOKLET",
+      "id_authority": "Provisional local identifier; canonical binding pending",
+      "collection_id": "EL-PICTOGRAM-COMMUNICATION-HISTORICAL-09",
+      "canonical_filename": "el-pictogram-picture-booklet-historical-09.png",
+      "repo_path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-picture-booklet-historical-09.png",
+      "path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-picture-booklet-historical-09.png",
+      "primary_concept": "Picture booklet",
+      "plain_language_label": "Picture booklet",
+      "alt_text": "A folded booklet with a landscape picture on its cover.",
+      "keywords": [
+        "booklet",
+        "zine",
+        "picture",
+        "AAC",
+        "EduLinked",
+        "pictogram",
+        "visual communication"
+      ],
+      "communication_function": "Choose a picture booklet",
+      "topic": "Visual communication, choice and booklet use",
+      "style": "Full-colour dark-outline flat illustrated pictogram, transparent background",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-picture-booklet-historical-09.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-picture-booklet-historical-09.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/assets.json",
+      "url_status": "proposed paths, not live verified",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "Visual size inspection; labels and learner validation pending",
+      "sha256": "301a1044583fb1e53a482c8d26860050bb7a3160e4de76471c17ce1cde5d4526",
+      "source_member": "older_aac/AAC Pictogram Icon Grid.png",
+      "source_sha256": "55edeb9876fca4371bc988bb23f40683c4f4ca24822c0236672226edacaa44f5",
+      "source_crop_box": [
+        270,
+        0,
+        467,
+        280
+      ],
+      "crop_transform": "Alpha-bounds trim and 12 px minimum transparent padding; no redraw or resampling",
+      "width": 253,
+      "height": 253,
+      "semantic_authority": "inferred from image; original prompt not recovered",
+      "canonical_sharepoint_id": null,
+      "mr3_binding_status": "inherited candidate evidence only; asset-level binding pending"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-PICT-HIST09-SHOW-A-PICTURE",
+      "id_authority": "Provisional local identifier; canonical binding pending",
+      "collection_id": "EL-PICTOGRAM-COMMUNICATION-HISTORICAL-09",
+      "canonical_filename": "el-pictogram-show-a-picture-historical-09.png",
+      "repo_path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-show-a-picture-historical-09.png",
+      "path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-show-a-picture-historical-09.png",
+      "primary_concept": "Show a picture",
+      "plain_language_label": "Show a picture",
+      "alt_text": "A person holds a page with a landscape picture.",
+      "keywords": [
+        "picture",
+        "show",
+        "visual communication",
+        "AAC",
+        "EduLinked",
+        "pictogram",
+        "visual communication"
+      ],
+      "communication_function": "Show a picture",
+      "topic": "Visual communication, choice and booklet use",
+      "style": "Full-colour dark-outline flat illustrated pictogram, transparent background",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-show-a-picture-historical-09.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-show-a-picture-historical-09.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/assets.json",
+      "url_status": "proposed paths, not live verified",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "Visual size inspection; labels and learner validation pending",
+      "sha256": "2312380c23c5e3a3cd2fe8addfc8c0dce13b1b465bbc2164a908f208fa6c4ed1",
+      "source_member": "older_aac/AAC Pictogram Icon Grid.png",
+      "source_sha256": "55edeb9876fca4371bc988bb23f40683c4f4ca24822c0236672226edacaa44f5",
+      "source_crop_box": [
+        467,
+        0,
+        734,
+        280
+      ],
+      "crop_transform": "Alpha-bounds trim and 12 px minimum transparent padding; no redraw or resampling",
+      "width": 254,
+      "height": 254,
+      "semantic_authority": "inferred from image; original prompt not recovered",
+      "canonical_sharepoint_id": null,
+      "mr3_binding_status": "inherited candidate evidence only; asset-level binding pending"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-PICT-HIST09-GOAL",
+      "id_authority": "Provisional local identifier; canonical binding pending",
+      "collection_id": "EL-PICTOGRAM-COMMUNICATION-HISTORICAL-09",
+      "canonical_filename": "el-pictogram-goal-historical-09.png",
+      "repo_path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-goal-historical-09.png",
+      "path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-goal-historical-09.png",
+      "primary_concept": "Goal",
+      "plain_language_label": "Goal",
+      "alt_text": "A person points to a red target on a board.",
+      "keywords": [
+        "target",
+        "goal",
+        "aim",
+        "AAC",
+        "EduLinked",
+        "pictogram",
+        "visual communication"
+      ],
+      "communication_function": "Identify a goal",
+      "topic": "Visual communication, choice and booklet use",
+      "style": "Full-colour dark-outline flat illustrated pictogram, transparent background",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-goal-historical-09.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-goal-historical-09.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/assets.json",
+      "url_status": "proposed paths, not live verified",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "Visual size inspection; labels and learner validation pending",
+      "sha256": "20cd6741cfa1953b9ed9b94f5cc2c54cc6a54b532c370c3f8592b4f095c8d8f7",
+      "source_member": "older_aac/AAC Pictogram Icon Grid.png",
+      "source_sha256": "55edeb9876fca4371bc988bb23f40683c4f4ca24822c0236672226edacaa44f5",
+      "source_crop_box": [
+        734,
+        0,
+        1025,
+        280
+      ],
+      "crop_transform": "Alpha-bounds trim and 12 px minimum transparent padding; no redraw or resampling",
+      "width": 282,
+      "height": 282,
+      "semantic_authority": "inferred from image; original prompt not recovered",
+      "canonical_sharepoint_id": null,
+      "mr3_binding_status": "inherited candidate evidence only; asset-level binding pending"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-PICT-HIST09-PLAN-STEPS",
+      "id_authority": "Provisional local identifier; canonical binding pending",
+      "collection_id": "EL-PICTOGRAM-COMMUNICATION-HISTORICAL-09",
+      "canonical_filename": "el-pictogram-plan-steps-historical-09.png",
+      "repo_path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-plan-steps-historical-09.png",
+      "path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-plan-steps-historical-09.png",
+      "primary_concept": "Plan steps",
+      "plain_language_label": "Plan steps",
+      "alt_text": "A page with three coloured dots and a dotted path ending in an arrow.",
+      "keywords": [
+        "plan",
+        "sequence",
+        "steps",
+        "AAC",
+        "EduLinked",
+        "pictogram",
+        "visual communication"
+      ],
+      "communication_function": "Plan steps",
+      "topic": "Visual communication, choice and booklet use",
+      "style": "Full-colour dark-outline flat illustrated pictogram, transparent background",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-plan-steps-historical-09.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-plan-steps-historical-09.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/assets.json",
+      "url_status": "proposed paths, not live verified",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "Visual size inspection; labels and learner validation pending",
+      "sha256": "df080f4e2c0ad586b3a25e659bb20e46fcff5a0d49ff63b04939bc1d9868fa86",
+      "source_member": "older_aac/AAC Pictogram Icon Grid.png",
+      "source_sha256": "55edeb9876fca4371bc988bb23f40683c4f4ca24822c0236672226edacaa44f5",
+      "source_crop_box": [
+        1025,
+        0,
+        1250,
+        280
+      ],
+      "crop_transform": "Alpha-bounds trim and 12 px minimum transparent padding; no redraw or resampling",
+      "width": 264,
+      "height": 264,
+      "semantic_authority": "inferred from image; original prompt not recovered",
+      "canonical_sharepoint_id": null,
+      "mr3_binding_status": "inherited candidate evidence only; asset-level binding pending"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-PICT-HIST09-HOLD-A-PICTURE",
+      "id_authority": "Provisional local identifier; canonical binding pending",
+      "collection_id": "EL-PICTOGRAM-COMMUNICATION-HISTORICAL-09",
+      "canonical_filename": "el-pictogram-hold-a-picture-historical-09.png",
+      "repo_path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-hold-a-picture-historical-09.png",
+      "path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-hold-a-picture-historical-09.png",
+      "primary_concept": "Hold a picture",
+      "plain_language_label": "Hold a picture",
+      "alt_text": "Two hands hold a landscape picture.",
+      "keywords": [
+        "picture",
+        "hold",
+        "media",
+        "AAC",
+        "EduLinked",
+        "pictogram",
+        "visual communication"
+      ],
+      "communication_function": "Hold or present a picture",
+      "topic": "Visual communication, choice and booklet use",
+      "style": "Full-colour dark-outline flat illustrated pictogram, transparent background",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-hold-a-picture-historical-09.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-hold-a-picture-historical-09.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/assets.json",
+      "url_status": "proposed paths, not live verified",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "Visual size inspection; labels and learner validation pending",
+      "sha256": "c8200b82439af6fd9120d2d611d78489e785c0cd0786f150184895402b8f2c06",
+      "source_member": "older_aac/AAC Pictogram Icon Grid.png",
+      "source_sha256": "55edeb9876fca4371bc988bb23f40683c4f4ca24822c0236672226edacaa44f5",
+      "source_crop_box": [
+        1250,
+        0,
+        1536,
+        280
+      ],
+      "crop_transform": "Alpha-bounds trim and 12 px minimum transparent padding; no redraw or resampling",
+      "width": 287,
+      "height": 287,
+      "semantic_authority": "inferred from image; original prompt not recovered",
+      "canonical_sharepoint_id": null,
+      "mr3_binding_status": "inherited candidate evidence only; asset-level binding pending"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-PICT-HIST09-SELECT-A-PICTURE",
+      "id_authority": "Provisional local identifier; canonical binding pending",
+      "collection_id": "EL-PICTOGRAM-COMMUNICATION-HISTORICAL-09",
+      "canonical_filename": "el-pictogram-select-a-picture-historical-09.png",
+      "repo_path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-select-a-picture-historical-09.png",
+      "path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-select-a-picture-historical-09.png",
+      "primary_concept": "Select a picture",
+      "plain_language_label": "Select a picture",
+      "alt_text": "A hand points to a landscape picture.",
+      "keywords": [
+        "choose",
+        "select",
+        "picture",
+        "AAC",
+        "EduLinked",
+        "pictogram",
+        "visual communication"
+      ],
+      "communication_function": "Choose a picture",
+      "topic": "Visual communication, choice and booklet use",
+      "style": "Full-colour dark-outline flat illustrated pictogram, transparent background",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-select-a-picture-historical-09.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-select-a-picture-historical-09.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/assets.json",
+      "url_status": "proposed paths, not live verified",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "Visual size inspection; labels and learner validation pending",
+      "sha256": "a8066d07903e64baf23eb3e8c30291d3fbdce42d1285b8b765d78396b805ed6f",
+      "source_member": "older_aac/AAC Pictogram Icon Grid.png",
+      "source_sha256": "55edeb9876fca4371bc988bb23f40683c4f4ca24822c0236672226edacaa44f5",
+      "source_crop_box": [
+        0,
+        280,
+        240,
+        540
+      ],
+      "crop_transform": "Alpha-bounds trim and 12 px minimum transparent padding; no redraw or resampling",
+      "width": 226,
+      "height": 226,
+      "semantic_authority": "inferred from image; original prompt not recovered",
+      "canonical_sharepoint_id": null,
+      "mr3_binding_status": "inherited candidate evidence only; asset-level binding pending"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-PICT-HIST09-PLAY-MEDIA",
+      "id_authority": "Provisional local identifier; canonical binding pending",
+      "collection_id": "EL-PICTOGRAM-COMMUNICATION-HISTORICAL-09",
+      "canonical_filename": "el-pictogram-play-media-historical-09.png",
+      "repo_path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-play-media-historical-09.png",
+      "path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-play-media-historical-09.png",
+      "primary_concept": "Play media",
+      "plain_language_label": "Play media",
+      "alt_text": "A blue screen with a play triangle and sound waves.",
+      "keywords": [
+        "play",
+        "video",
+        "audio",
+        "media",
+        "AAC",
+        "EduLinked",
+        "pictogram",
+        "visual communication"
+      ],
+      "communication_function": "Play video or audio",
+      "topic": "Visual communication, choice and booklet use",
+      "style": "Full-colour dark-outline flat illustrated pictogram, transparent background",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-play-media-historical-09.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-play-media-historical-09.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/assets.json",
+      "url_status": "proposed paths, not live verified",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "Visual size inspection; labels and learner validation pending",
+      "sha256": "333e8d6542c39be58f7d75678b602e943c9fa311f33b75b749a17bdf8b69181a",
+      "source_member": "older_aac/AAC Pictogram Icon Grid.png",
+      "source_sha256": "55edeb9876fca4371bc988bb23f40683c4f4ca24822c0236672226edacaa44f5",
+      "source_crop_box": [
+        240,
+        280,
+        523,
+        540
+      ],
+      "crop_transform": "Alpha-bounds trim and 12 px minimum transparent padding; no redraw or resampling",
+      "width": 266,
+      "height": 266,
+      "semantic_authority": "inferred from image; original prompt not recovered",
+      "canonical_sharepoint_id": null,
+      "mr3_binding_status": "inherited candidate evidence only; asset-level binding pending"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-PICT-HIST09-LOOK-CLOSELY-AT-A-BOOKLET",
+      "id_authority": "Provisional local identifier; canonical binding pending",
+      "collection_id": "EL-PICTOGRAM-COMMUNICATION-HISTORICAL-09",
+      "canonical_filename": "el-pictogram-look-closely-at-a-booklet-historical-09.png",
+      "repo_path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-look-closely-at-a-booklet-historical-09.png",
+      "path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-look-closely-at-a-booklet-historical-09.png",
+      "primary_concept": "Look closely at a booklet",
+      "plain_language_label": "Look closely at a booklet",
+      "alt_text": "A magnifying glass over a folded booklet.",
+      "keywords": [
+        "review",
+        "inspect",
+        "read",
+        "AAC",
+        "EduLinked",
+        "pictogram",
+        "visual communication"
+      ],
+      "communication_function": "Inspect a resource",
+      "topic": "Visual communication, choice and booklet use",
+      "style": "Full-colour dark-outline flat illustrated pictogram, transparent background",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-look-closely-at-a-booklet-historical-09.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-look-closely-at-a-booklet-historical-09.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/assets.json",
+      "url_status": "proposed paths, not live verified",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "Visual size inspection; labels and learner validation pending",
+      "sha256": "79d7f1815865e2e313533aa8102d3ff57fddbf1a2c536d8917454b0c8ec1fbe3",
+      "source_member": "older_aac/AAC Pictogram Icon Grid.png",
+      "source_sha256": "55edeb9876fca4371bc988bb23f40683c4f4ca24822c0236672226edacaa44f5",
+      "source_crop_box": [
+        523,
+        280,
+        775,
+        540
+      ],
+      "crop_transform": "Alpha-bounds trim and 12 px minimum transparent padding; no redraw or resampling",
+      "width": 253,
+      "height": 253,
+      "semantic_authority": "inferred from image; original prompt not recovered",
+      "canonical_sharepoint_id": null,
+      "mr3_binding_status": "inherited candidate evidence only; asset-level binding pending"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-PICT-HIST09-STOP",
+      "id_authority": "Provisional local identifier; canonical binding pending",
+      "collection_id": "EL-PICTOGRAM-COMMUNICATION-HISTORICAL-09",
+      "canonical_filename": "el-pictogram-stop-historical-09.png",
+      "repo_path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-stop-historical-09.png",
+      "path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-stop-historical-09.png",
+      "primary_concept": "Stop",
+      "plain_language_label": "Stop",
+      "alt_text": "A raised red open hand.",
+      "keywords": [
+        "stop",
+        "pause",
+        "boundary",
+        "AAC",
+        "EduLinked",
+        "pictogram",
+        "visual communication"
+      ],
+      "communication_function": "Ask to stop",
+      "topic": "Visual communication, choice and booklet use",
+      "style": "Full-colour dark-outline flat illustrated pictogram, transparent background",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-stop-historical-09.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-stop-historical-09.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/assets.json",
+      "url_status": "proposed paths, not live verified",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "Visual size inspection; labels and learner validation pending",
+      "sha256": "67cd37793d628e3e9c08cbd080094ad72ed3a7ab8c9ccc074908701ed6a43103",
+      "source_member": "older_aac/AAC Pictogram Icon Grid.png",
+      "source_sha256": "55edeb9876fca4371bc988bb23f40683c4f4ca24822c0236672226edacaa44f5",
+      "source_crop_box": [
+        775,
+        280,
+        1012,
+        540
+      ],
+      "crop_transform": "Alpha-bounds trim and 12 px minimum transparent padding; no redraw or resampling",
+      "width": 242,
+      "height": 242,
+      "semantic_authority": "inferred from image; original prompt not recovered",
+      "canonical_sharepoint_id": null,
+      "mr3_binding_status": "inherited candidate evidence only; asset-level binding pending"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-PICT-HIST09-YES",
+      "id_authority": "Provisional local identifier; canonical binding pending",
+      "collection_id": "EL-PICTOGRAM-COMMUNICATION-HISTORICAL-09",
+      "canonical_filename": "el-pictogram-yes-historical-09.png",
+      "repo_path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-yes-historical-09.png",
+      "path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-yes-historical-09.png",
+      "primary_concept": "Yes",
+      "plain_language_label": "Yes",
+      "alt_text": "A white tick inside a green circle.",
+      "keywords": [
+        "yes",
+        "agree",
+        "confirm",
+        "AAC",
+        "EduLinked",
+        "pictogram",
+        "visual communication"
+      ],
+      "communication_function": "Indicate yes or agreement",
+      "topic": "Visual communication, choice and booklet use",
+      "style": "Full-colour dark-outline flat illustrated pictogram, transparent background",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-yes-historical-09.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-yes-historical-09.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/assets.json",
+      "url_status": "proposed paths, not live verified",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "Visual size inspection; labels and learner validation pending",
+      "sha256": "14bf3bddda7c5109739e017fa447e364ea52f6cdfce2d89176a775a924abac06",
+      "source_member": "older_aac/AAC Pictogram Icon Grid.png",
+      "source_sha256": "55edeb9876fca4371bc988bb23f40683c4f4ca24822c0236672226edacaa44f5",
+      "source_crop_box": [
+        1012,
+        280,
+        1269,
+        540
+      ],
+      "crop_transform": "Alpha-bounds trim and 12 px minimum transparent padding; no redraw or resampling",
+      "width": 234,
+      "height": 234,
+      "semantic_authority": "inferred from image; original prompt not recovered",
+      "canonical_sharepoint_id": null,
+      "mr3_binding_status": "inherited candidate evidence only; asset-level binding pending"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-PICT-HIST09-NO",
+      "id_authority": "Provisional local identifier; canonical binding pending",
+      "collection_id": "EL-PICTOGRAM-COMMUNICATION-HISTORICAL-09",
+      "canonical_filename": "el-pictogram-no-historical-09.png",
+      "repo_path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-no-historical-09.png",
+      "path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-no-historical-09.png",
+      "primary_concept": "No",
+      "plain_language_label": "No",
+      "alt_text": "A white cross inside a red circle.",
+      "keywords": [
+        "no",
+        "decline",
+        "refuse",
+        "AAC",
+        "EduLinked",
+        "pictogram",
+        "visual communication"
+      ],
+      "communication_function": "Indicate no or disagreement",
+      "topic": "Visual communication, choice and booklet use",
+      "style": "Full-colour dark-outline flat illustrated pictogram, transparent background",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-no-historical-09.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-no-historical-09.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/assets.json",
+      "url_status": "proposed paths, not live verified",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "Visual size inspection; labels and learner validation pending",
+      "sha256": "02edcb0a28dab90694732054e12b2a2f14c3198f6f9fd0c6301f06021080b4cc",
+      "source_member": "older_aac/AAC Pictogram Icon Grid.png",
+      "source_sha256": "55edeb9876fca4371bc988bb23f40683c4f4ca24822c0236672226edacaa44f5",
+      "source_crop_box": [
+        1269,
+        280,
+        1536,
+        540
+      ],
+      "crop_transform": "Alpha-bounds trim and 12 px minimum transparent padding; no redraw or resampling",
+      "width": 234,
+      "height": 234,
+      "semantic_authority": "inferred from image; original prompt not recovered",
+      "canonical_sharepoint_id": null,
+      "mr3_binding_status": "inherited candidate evidence only; asset-level binding pending"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-PICT-HIST09-TAKE-TURNS",
+      "id_authority": "Provisional local identifier; canonical binding pending",
+      "collection_id": "EL-PICTOGRAM-COMMUNICATION-HISTORICAL-09",
+      "canonical_filename": "el-pictogram-take-turns-historical-09.png",
+      "repo_path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-take-turns-historical-09.png",
+      "path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-take-turns-historical-09.png",
+      "primary_concept": "Take turns",
+      "plain_language_label": "Take turns",
+      "alt_text": "Blue and yellow circles connected by curved arrows.",
+      "keywords": [
+        "turns",
+        "exchange",
+        "alternate",
+        "AAC",
+        "EduLinked",
+        "pictogram",
+        "visual communication"
+      ],
+      "communication_function": "Request turn-taking",
+      "topic": "Visual communication, choice and booklet use",
+      "style": "Full-colour dark-outline flat illustrated pictogram, transparent background",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-take-turns-historical-09.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-take-turns-historical-09.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/assets.json",
+      "url_status": "proposed paths, not live verified",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "Visual size inspection; labels and learner validation pending",
+      "sha256": "21d2876904af60e7024760b8a253aee87f216bf2d7ce865ab389f7540acfec83",
+      "source_member": "older_aac/AAC Pictogram Icon Grid.png",
+      "source_sha256": "55edeb9876fca4371bc988bb23f40683c4f4ca24822c0236672226edacaa44f5",
+      "source_crop_box": [
+        0,
+        540,
+        260,
+        800
+      ],
+      "crop_transform": "Alpha-bounds trim and 12 px minimum transparent padding; no redraw or resampling",
+      "width": 238,
+      "height": 238,
+      "semantic_authority": "inferred from image; original prompt not recovered",
+      "canonical_sharepoint_id": null,
+      "mr3_binding_status": "inherited candidate evidence only; asset-level binding pending"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-PICT-HIST09-SHARE-A-PICTURE",
+      "id_authority": "Provisional local identifier; canonical binding pending",
+      "collection_id": "EL-PICTOGRAM-COMMUNICATION-HISTORICAL-09",
+      "canonical_filename": "el-pictogram-share-a-picture-historical-09.png",
+      "repo_path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-share-a-picture-historical-09.png",
+      "path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-share-a-picture-historical-09.png",
+      "primary_concept": "Share a picture",
+      "plain_language_label": "Share a picture",
+      "alt_text": "Two people with a picture between them and a green arrow pointing right.",
+      "keywords": [
+        "share",
+        "offer",
+        "picture",
+        "AAC",
+        "EduLinked",
+        "pictogram",
+        "visual communication"
+      ],
+      "communication_function": "Offer or share a picture",
+      "topic": "Visual communication, choice and booklet use",
+      "style": "Full-colour dark-outline flat illustrated pictogram, transparent background",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-share-a-picture-historical-09.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-share-a-picture-historical-09.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/assets.json",
+      "url_status": "proposed paths, not live verified",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "Visual size inspection; labels and learner validation pending",
+      "sha256": "a1f77ce0bbe2fe979904347ae299a7acf2a4d624ef1ef156719429f831c18102",
+      "source_member": "older_aac/AAC Pictogram Icon Grid.png",
+      "source_sha256": "55edeb9876fca4371bc988bb23f40683c4f4ca24822c0236672226edacaa44f5",
+      "source_crop_box": [
+        260,
+        540,
+        519,
+        800
+      ],
+      "crop_transform": "Alpha-bounds trim and 12 px minimum transparent padding; no redraw or resampling",
+      "width": 264,
+      "height": 264,
+      "semantic_authority": "inferred from image; original prompt not recovered",
+      "canonical_sharepoint_id": null,
+      "mr3_binding_status": "inherited candidate evidence only; asset-level binding pending"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-PICT-HIST09-TAKE-BACK-A-PICTURE",
+      "id_authority": "Provisional local identifier; canonical binding pending",
+      "collection_id": "EL-PICTOGRAM-COMMUNICATION-HISTORICAL-09",
+      "canonical_filename": "el-pictogram-take-back-a-picture-historical-09.png",
+      "repo_path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-take-back-a-picture-historical-09.png",
+      "path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-take-back-a-picture-historical-09.png",
+      "primary_concept": "Take back a picture",
+      "plain_language_label": "Take back a picture",
+      "alt_text": "Two people with a picture between them and a red arrow pointing left.",
+      "keywords": [
+        "return",
+        "withdraw",
+        "stop sharing",
+        "AAC",
+        "EduLinked",
+        "pictogram",
+        "visual communication"
+      ],
+      "communication_function": "Request return of a picture",
+      "topic": "Visual communication, choice and booklet use",
+      "style": "Full-colour dark-outline flat illustrated pictogram, transparent background",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-take-back-a-picture-historical-09.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-take-back-a-picture-historical-09.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/assets.json",
+      "url_status": "proposed paths, not live verified",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "Visual size inspection; labels and learner validation pending",
+      "sha256": "92ec1d514f0c6ce03e3704077cc381bb1d3dcbaacc851b5101514b43a8422def",
+      "source_member": "older_aac/AAC Pictogram Icon Grid.png",
+      "source_sha256": "55edeb9876fca4371bc988bb23f40683c4f4ca24822c0236672226edacaa44f5",
+      "source_crop_box": [
+        519,
+        540,
+        777,
+        800
+      ],
+      "crop_transform": "Alpha-bounds trim and 12 px minimum transparent padding; no redraw or resampling",
+      "width": 249,
+      "height": 249,
+      "semantic_authority": "inferred from image; original prompt not recovered",
+      "canonical_sharepoint_id": null,
+      "mr3_binding_status": "inherited candidate evidence only; asset-level binding pending"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-PICT-HIST09-MORE-TIME",
+      "id_authority": "Provisional local identifier; canonical binding pending",
+      "collection_id": "EL-PICTOGRAM-COMMUNICATION-HISTORICAL-09",
+      "canonical_filename": "el-pictogram-more-time-historical-09.png",
+      "repo_path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-more-time-historical-09.png",
+      "path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-more-time-historical-09.png",
+      "primary_concept": "More time",
+      "plain_language_label": "More time",
+      "alt_text": "A person beside a clock and curved yellow arrow.",
+      "keywords": [
+        "time",
+        "wait",
+        "processing time",
+        "AAC",
+        "EduLinked",
+        "pictogram",
+        "visual communication"
+      ],
+      "communication_function": "Ask for more time",
+      "topic": "Visual communication, choice and booklet use",
+      "style": "Full-colour dark-outline flat illustrated pictogram, transparent background",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-more-time-historical-09.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-more-time-historical-09.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/assets.json",
+      "url_status": "proposed paths, not live verified",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "Visual size inspection; labels and learner validation pending",
+      "sha256": "061dd38eb4a6c946eb552985c8d66d3b687982bc05bbf00c41ba586111136593",
+      "source_member": "older_aac/AAC Pictogram Icon Grid.png",
+      "source_sha256": "55edeb9876fca4371bc988bb23f40683c4f4ca24822c0236672226edacaa44f5",
+      "source_crop_box": [
+        777,
+        540,
+        1020,
+        800
+      ],
+      "crop_transform": "Alpha-bounds trim and 12 px minimum transparent padding; no redraw or resampling",
+      "width": 234,
+      "height": 234,
+      "semantic_authority": "inferred from image; original prompt not recovered",
+      "canonical_sharepoint_id": null,
+      "mr3_binding_status": "inherited candidate evidence only; asset-level binding pending"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-PICT-HIST09-DISCUSS-A-PICTURE",
+      "id_authority": "Provisional local identifier; canonical binding pending",
+      "collection_id": "EL-PICTOGRAM-COMMUNICATION-HISTORICAL-09",
+      "canonical_filename": "el-pictogram-discuss-a-picture-historical-09.png",
+      "repo_path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-discuss-a-picture-historical-09.png",
+      "path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-discuss-a-picture-historical-09.png",
+      "primary_concept": "Discuss a picture",
+      "plain_language_label": "Discuss a picture",
+      "alt_text": "Two people beneath a picture speech bubble and green circular arrows.",
+      "keywords": [
+        "discussion",
+        "picture",
+        "exchange",
+        "AAC",
+        "EduLinked",
+        "pictogram",
+        "visual communication"
+      ],
+      "communication_function": "Discuss or exchange ideas about a picture",
+      "topic": "Visual communication, choice and booklet use",
+      "style": "Full-colour dark-outline flat illustrated pictogram, transparent background",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-discuss-a-picture-historical-09.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-discuss-a-picture-historical-09.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/assets.json",
+      "url_status": "proposed paths, not live verified",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "Visual size inspection; labels and learner validation pending",
+      "sha256": "1426bd7dbf7fa3e8ee1bfb3b768e7bd51b2c11a61ecd4388f7af637eaf0db44c",
+      "source_member": "older_aac/AAC Pictogram Icon Grid.png",
+      "source_sha256": "55edeb9876fca4371bc988bb23f40683c4f4ca24822c0236672226edacaa44f5",
+      "source_crop_box": [
+        1020,
+        540,
+        1269,
+        800
+      ],
+      "crop_transform": "Alpha-bounds trim and 12 px minimum transparent padding; no redraw or resampling",
+      "width": 255,
+      "height": 255,
+      "semantic_authority": "inferred from image; original prompt not recovered",
+      "canonical_sharepoint_id": null,
+      "mr3_binding_status": "inherited candidate evidence only; asset-level binding pending"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-PICT-HIST09-I-DO-NOT-WANT-THAT",
+      "id_authority": "Provisional local identifier; canonical binding pending",
+      "collection_id": "EL-PICTOGRAM-COMMUNICATION-HISTORICAL-09",
+      "canonical_filename": "el-pictogram-i-do-not-want-that-historical-09.png",
+      "repo_path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-i-do-not-want-that-historical-09.png",
+      "path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-i-do-not-want-that-historical-09.png",
+      "primary_concept": "I do not want that",
+      "plain_language_label": "I do not want that",
+      "alt_text": "A person with a thought bubble containing a red cross.",
+      "keywords": [
+        "no",
+        "preference",
+        "refusal",
+        "AAC",
+        "EduLinked",
+        "pictogram",
+        "visual communication"
+      ],
+      "communication_function": "Express refusal or a negative preference",
+      "topic": "Visual communication, choice and booklet use",
+      "style": "Full-colour dark-outline flat illustrated pictogram, transparent background",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-i-do-not-want-that-historical-09.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-i-do-not-want-that-historical-09.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/assets.json",
+      "url_status": "proposed paths, not live verified",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "Visual size inspection; labels and learner validation pending",
+      "sha256": "19ea819f6c5d4bb91754c62bd4316e80ede4fe4ed7bed1c16f4f4d400a87abd0",
+      "source_member": "older_aac/AAC Pictogram Icon Grid.png",
+      "source_sha256": "55edeb9876fca4371bc988bb23f40683c4f4ca24822c0236672226edacaa44f5",
+      "source_crop_box": [
+        1269,
+        540,
+        1536,
+        800
+      ],
+      "crop_transform": "Alpha-bounds trim and 12 px minimum transparent padding; no redraw or resampling",
+      "width": 270,
+      "height": 270,
+      "semantic_authority": "inferred from image; original prompt not recovered",
+      "canonical_sharepoint_id": null,
+      "mr3_binding_status": "inherited candidate evidence only; asset-level binding pending"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-PICT-HIST09-ARCHIVE-A-BOOKLET",
+      "id_authority": "Provisional local identifier; canonical binding pending",
+      "collection_id": "EL-PICTOGRAM-COMMUNICATION-HISTORICAL-09",
+      "canonical_filename": "el-pictogram-archive-a-booklet-historical-09.png",
+      "repo_path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-archive-a-booklet-historical-09.png",
+      "path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-archive-a-booklet-historical-09.png",
+      "primary_concept": "Archive a booklet",
+      "plain_language_label": "Archive a booklet",
+      "alt_text": "A booklet and green arrow pointing to a shelving unit.",
+      "keywords": [
+        "archive",
+        "store",
+        "library",
+        "AAC",
+        "EduLinked",
+        "pictogram",
+        "visual communication"
+      ],
+      "communication_function": "Store or archive a booklet",
+      "topic": "Visual communication, choice and booklet use",
+      "style": "Full-colour dark-outline flat illustrated pictogram, transparent background",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-archive-a-booklet-historical-09.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-archive-a-booklet-historical-09.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/assets.json",
+      "url_status": "proposed paths, not live verified",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "Visual size inspection; labels and learner validation pending",
+      "sha256": "753900367cb49600c4f71b26e804b61e6c41f5ffac6019e851f7f8a0c434c040",
+      "source_member": "older_aac/AAC Pictogram Icon Grid.png",
+      "source_sha256": "55edeb9876fca4371bc988bb23f40683c4f4ca24822c0236672226edacaa44f5",
+      "source_crop_box": [
+        0,
+        800,
+        330,
+        1024
+      ],
+      "crop_transform": "Alpha-bounds trim and 12 px minimum transparent padding; no redraw or resampling",
+      "width": 305,
+      "height": 305,
+      "semantic_authority": "inferred from image; original prompt not recovered",
+      "canonical_sharepoint_id": null,
+      "mr3_binding_status": "inherited candidate evidence only; asset-level binding pending"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-PICT-HIST09-SEND-A-BOOKLET",
+      "id_authority": "Provisional local identifier; canonical binding pending",
+      "collection_id": "EL-PICTOGRAM-COMMUNICATION-HISTORICAL-09",
+      "canonical_filename": "el-pictogram-send-a-booklet-historical-09.png",
+      "repo_path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-send-a-booklet-historical-09.png",
+      "path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-send-a-booklet-historical-09.png",
+      "primary_concept": "Send a booklet",
+      "plain_language_label": "Send a booklet",
+      "alt_text": "A booklet with a landscape picture and a green arrow pointing right.",
+      "keywords": [
+        "send",
+        "distribute",
+        "publish",
+        "AAC",
+        "EduLinked",
+        "pictogram",
+        "visual communication"
+      ],
+      "communication_function": "Send or distribute a booklet",
+      "topic": "Visual communication, choice and booklet use",
+      "style": "Full-colour dark-outline flat illustrated pictogram, transparent background",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-send-a-booklet-historical-09.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-send-a-booklet-historical-09.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/assets.json",
+      "url_status": "proposed paths, not live verified",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "Visual size inspection; labels and learner validation pending",
+      "sha256": "dc8db8edf5ccace0736f7416a6079253d68590b34ddfceb1f1330c7939bdfd5a",
+      "source_member": "older_aac/AAC Pictogram Icon Grid.png",
+      "source_sha256": "55edeb9876fca4371bc988bb23f40683c4f4ca24822c0236672226edacaa44f5",
+      "source_crop_box": [
+        330,
+        800,
+        607,
+        1024
+      ],
+      "crop_transform": "Alpha-bounds trim and 12 px minimum transparent padding; no redraw or resampling",
+      "width": 264,
+      "height": 264,
+      "semantic_authority": "inferred from image; original prompt not recovered",
+      "canonical_sharepoint_id": null,
+      "mr3_binding_status": "inherited candidate evidence only; asset-level binding pending"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-PICT-HIST09-IDENTITY-CARD",
+      "id_authority": "Provisional local identifier; canonical binding pending",
+      "collection_id": "EL-PICTOGRAM-COMMUNICATION-HISTORICAL-09",
+      "canonical_filename": "el-pictogram-identity-card-historical-09.png",
+      "repo_path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-identity-card-historical-09.png",
+      "path": "collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-identity-card-historical-09.png",
+      "primary_concept": "Identity card",
+      "plain_language_label": "Identity card",
+      "alt_text": "A person beside a card with a profile symbol and lines.",
+      "keywords": [
+        "identity",
+        "ID",
+        "personal information",
+        "AAC",
+        "EduLinked",
+        "pictogram",
+        "visual communication"
+      ],
+      "communication_function": "Identify an identity card",
+      "topic": "Visual communication, choice and booklet use",
+      "style": "Full-colour dark-outline flat illustrated pictogram, transparent background",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-identity-card-historical-09.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/pictogram-communication-09/images/el-pictogram-identity-card-historical-09.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/pictogram-communication-09/assets.json",
+      "url_status": "proposed paths, not live verified",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "Visual size inspection; labels and learner validation pending",
+      "sha256": "6aa75ea54aeef13ebadd02c805068e704f88112ab13ac08a490e4f53ca7d6ac2",
+      "source_member": "older_aac/AAC Pictogram Icon Grid.png",
+      "source_sha256": "55edeb9876fca4371bc988bb23f40683c4f4ca24822c0236672226edacaa44f5",
+      "source_crop_box": [
+        607,
+        800,
+        950,
+        1024
+      ],
+      "crop_transform": "Alpha-bounds trim and 12 px minimum transparent padding; no redraw or resampling",
+      "width": 327,
+      "height": 327,
+      "semantic_authority": "inferred from image; original prompt not recovered",
+      "canonical_sharepoint_id": null,
+      "mr3_binding_status": "inherited candidate evidence only; asset-level binding pending"
+    }
+  ]
+}

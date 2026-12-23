@@ -1,0 +1,69 @@
+{
+  "package_id": "EL-DIGITAL-SAFETY-HISTORICAL-14",
+  "date": "2026-12-19",
+  "status": "verified ZIP; review-only",
+  "previous_package": "EL-PROJECT-COMMUNICATION-REVIEW-HISTORICAL-13",
+  "completed_august_october_source_members": [
+    "older_aac/bb-aac-015-supplier-agreement-centered-transparent.png",
+    "older_aac/bb-aac-017-business-setup-checklist-centered-transparent.png",
+    "older_aac/Rainbow Business Compliance Icon Set.png",
+    "older_aac/Rainbow Outline Business Icon Set.png",
+    "older_aac/AAC Communication Icons Grid.png",
+    "older_aac/EduLinked Communication Access Cards.png",
+    "older_aac/Inclusive AAC Communication Icon Sheet.png",
+    "older_aac/Amplify Youth AAC Icon Gallery.png",
+    "older_aac/Amplify Youth AAC Icon Set.png",
+    "older_aac/AAC Pictogram Icon Grid.png",
+    "older_aac/AAC Zine and Consent Icon Set.png",
+    "older_aac/Auslan Icon Set Resource Sheet.png",
+    "older_aac/business-bytes-original-aac-contact-sheet.png"
+  ],
+  "remaining_originals_in_recovery_zip": 0,
+  "source": "ChatGPT Library",
+  "selected_original_count": 5,
+  "source_file_ids": [
+    "file_0000000044a8820bb96533e9276383a1",
+    "file_000000007ef8820bacffbc8840b7b419",
+    "file_00000000a31c820b82f186087fbd8bb1",
+    "file_000000000fd8820b831f7a21513253c2",
+    "file_000000007a84820b801014277786c071"
+  ],
+  "source_members": [
+    "trusted-wifi.png",
+    "wifi-settings.png",
+    "password-privacy.png",
+    "block.png",
+    "report.png"
+  ],
+  "source_hashes": [
+    "e31779f25199a66778466152334fee0ae797e0b16a6eb97d54898c91181cdf99",
+    "2d085a5888f45142cb7a3f0dc5a8684a1fd83b56a007baeb4fb627d82ffb93db",
+    "519fc151e820acfa2af3a3236478a22d350a3c3f6aafa32bb6ef8c5de373e7e6",
+    "3242b053ded9ea41dceb1803277b866b26cef4b714d404de988e2564b43ae5ad",
+    "1dcd039a550b8a24e3f5c6f4b91a606ca3fe7e12006dc65d2092d2d22f4280ab"
+  ],
+  "asset_ids": [
+    "historical-14-trusted-wifi",
+    "historical-14-wifi-settings",
+    "historical-14-password-privacy",
+    "historical-14-block",
+    "historical-14-report"
+  ],
+  "derived_asset_count": 5,
+  "cumulative_packages": 14,
+  "cumulative_individual_assets": 142,
+  "cumulative_additional_cards": 8,
+  "catalogue_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/aac-seo/catalog.json",
+  "catalogue_blob_sha": "52e26c36322b8376b6501a984748c4ab6c1c4e5a",
+  "catalogue_source_tree_sha": "eaf5e394d1b6516e02bce313d5ee9df9487544d8",
+  "catalogue_asset_count": 247,
+  "supplemental_count": 2,
+  "next_action": "Exclude all five 3 November digital safety source filenames and IDs plus previous receipts. August–October complete. Select one next coherent November or early December unpublished family; do not repeat gallery or SharePoint discovery. Review gates remain pending.",
+  "rights": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+  "external_mutations": false,
+  "actions_dispatches": 0,
+  "regeneration": 0,
+  "licence": "CC-BY-NC-4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending."
+}

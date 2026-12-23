@@ -1,0 +1,935 @@
+{
+  "schema_version": "2.0.0",
+  "collection_id": "EL-AMPLIFY-YOUTH-DEAF-CO-DESIGN-HISTORICAL-08",
+  "title": "Amplify Youth Deaf-led co-design and funding roles",
+  "asset_count": 12,
+  "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+  "assets": [
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-AY-HIST08-DEAF-PROJECT-LEADERSHIP",
+      "id_authority": "Provisional package identifier; no original printed ID or canonical binding verified",
+      "collection_id": "EL-AMPLIFY-YOUTH-DEAF-CO-DESIGN-HISTORICAL-08",
+      "style": "Full-colour dark-outline illustrated pictogram on white",
+      "topic": "Amplify Youth Deaf-led co-design and funding roles",
+      "primary_concept": "Deaf project leadership",
+      "plain_language_label": "Deaf project leadership",
+      "alt_text": "A person gesturing in front of a group, with emphasis lines around the leader.",
+      "keywords": [
+        "Deaf leadership",
+        "project leadership",
+        "governance",
+        "AAC",
+        "Easy Read",
+        "Amplify Youth",
+        "EduLinked"
+      ],
+      "communication_function": "Identify Deaf leadership",
+      "canonical_filename": "el-ay-deaf-project-leadership-historical-08.png",
+      "repo_path": "collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-deaf-project-leadership-historical-08.png",
+      "path": "collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-deaf-project-leadership-historical-08.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-deaf-project-leadership-historical-08.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-deaf-project-leadership-historical-08.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/assets.json",
+      "width_px": 354,
+      "height_px": 204,
+      "transparent_alpha": false,
+      "sha256": "254332fa8e7d3da70288f3fe3c87100ff9dbed5167b4a00fcad7ac17e2a64609",
+      "source_filenames": [
+        "Amplify Youth AAC Icon Set.png"
+      ],
+      "source_archive_member": "older_aac/Amplify Youth AAC Icon Set.png",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "694b10599851718d891a06a9db59eddc399d5c28c47b2fb89ff16f683fab824c",
+      "source_crop_box_px": [
+        25,
+        94,
+        379,
+        298
+      ],
+      "source": "Byte-preserved historical sheet; rectangular crop of illustration above printed label; comparative role labels retained in tile 7; no regeneration",
+      "original_generation_date": null,
+      "original_prompt_status": "Exact historical prompt unavailable; original printed title and labels provide intent, not proof of approval",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "64/128 px visual inspection; external labels and learner/Deaf-led review required",
+      "safeguarding": "Illustration only; no verified Auslan vocabulary, approval, actual funding, identity or endorsement implied. Keep language access distinct from Deaf authority.",
+      "url_status": "prospective, not live",
+      "sharepoint_binding_status": "pending",
+      "mr3_asset_validation_status": "pending; inherited candidate references only"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-AY-HIST08-DEAF-TEACHING-FACILITATION",
+      "id_authority": "Provisional package identifier; no original printed ID or canonical binding verified",
+      "collection_id": "EL-AMPLIFY-YOUTH-DEAF-CO-DESIGN-HISTORICAL-08",
+      "style": "Full-colour dark-outline illustrated pictogram on white",
+      "topic": "Amplify Youth Deaf-led co-design and funding roles",
+      "primary_concept": "Deaf teaching and facilitation",
+      "plain_language_label": "Deaf teaching and facilitation",
+      "alt_text": "A person gesturing beside a presentation board and two learners.",
+      "keywords": [
+        "Deaf teaching",
+        "facilitation",
+        "learning",
+        "AAC",
+        "Easy Read",
+        "Amplify Youth",
+        "EduLinked"
+      ],
+      "communication_function": "Identify Deaf-led teaching",
+      "canonical_filename": "el-ay-deaf-teaching-facilitation-historical-08.png",
+      "repo_path": "collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-deaf-teaching-facilitation-historical-08.png",
+      "path": "collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-deaf-teaching-facilitation-historical-08.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-deaf-teaching-facilitation-historical-08.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-deaf-teaching-facilitation-historical-08.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/assets.json",
+      "width_px": 364,
+      "height_px": 204,
+      "transparent_alpha": false,
+      "sha256": "28f0bfae6054cb4c7027fe5417195523822cc3dee484e7f96a52ea44d55d7245",
+      "source_filenames": [
+        "Amplify Youth AAC Icon Set.png"
+      ],
+      "source_archive_member": "older_aac/Amplify Youth AAC Icon Set.png",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "694b10599851718d891a06a9db59eddc399d5c28c47b2fb89ff16f683fab824c",
+      "source_crop_box_px": [
+        395,
+        94,
+        759,
+        298
+      ],
+      "source": "Byte-preserved historical sheet; rectangular crop of illustration above printed label; comparative role labels retained in tile 7; no regeneration",
+      "original_generation_date": null,
+      "original_prompt_status": "Exact historical prompt unavailable; original printed title and labels provide intent, not proof of approval",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "64/128 px visual inspection; external labels and learner/Deaf-led review required",
+      "safeguarding": "Illustration only; no verified Auslan vocabulary, approval, actual funding, identity or endorsement implied. Keep language access distinct from Deaf authority.",
+      "url_status": "prospective, not live",
+      "sharepoint_binding_status": "pending",
+      "mr3_asset_validation_status": "pending; inherited candidate references only"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-AY-HIST08-PAID-CO-DESIGN",
+      "id_authority": "Provisional package identifier; no original printed ID or canonical binding verified",
+      "collection_id": "EL-AMPLIFY-YOUTH-DEAF-CO-DESIGN-HISTORICAL-08",
+      "style": "Full-colour dark-outline illustrated pictogram on white",
+      "topic": "Amplify Youth Deaf-led co-design and funding roles",
+      "primary_concept": "Co-design as paid work",
+      "plain_language_label": "Co-design as paid work",
+      "alt_text": "Three people at a table with papers and a light bulb above them.",
+      "keywords": [
+        "co-design",
+        "paid work",
+        "collaboration",
+        "compensation",
+        "AAC",
+        "Easy Read",
+        "Amplify Youth",
+        "EduLinked"
+      ],
+      "communication_function": "Discuss paid participation",
+      "canonical_filename": "el-ay-paid-co-design-historical-08.png",
+      "repo_path": "collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-paid-co-design-historical-08.png",
+      "path": "collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-paid-co-design-historical-08.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-paid-co-design-historical-08.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-paid-co-design-historical-08.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/assets.json",
+      "width_px": 364,
+      "height_px": 204,
+      "transparent_alpha": false,
+      "sha256": "6e82a17e6b378b90dfb32085ae8fd16fb3c91a03f6607d3a70df75ef5be9c9c2",
+      "source_filenames": [
+        "Amplify Youth AAC Icon Set.png"
+      ],
+      "source_archive_member": "older_aac/Amplify Youth AAC Icon Set.png",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "694b10599851718d891a06a9db59eddc399d5c28c47b2fb89ff16f683fab824c",
+      "source_crop_box_px": [
+        776,
+        94,
+        1140,
+        298
+      ],
+      "source": "Byte-preserved historical sheet; rectangular crop of illustration above printed label; comparative role labels retained in tile 7; no regeneration",
+      "original_generation_date": null,
+      "original_prompt_status": "Exact historical prompt unavailable; original printed title and labels provide intent, not proof of approval",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "64/128 px visual inspection; external labels and learner/Deaf-led review required",
+      "safeguarding": "Illustration only; no verified Auslan vocabulary, approval, actual funding, identity or endorsement implied. Keep language access distinct from Deaf authority.",
+      "url_status": "prospective, not live",
+      "sharepoint_binding_status": "pending",
+      "mr3_asset_validation_status": "pending; inherited candidate references only"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-AY-HIST08-DEAF-CREATIVE-STORY-DEVELOPMENT",
+      "id_authority": "Provisional package identifier; no original printed ID or canonical binding verified",
+      "collection_id": "EL-AMPLIFY-YOUTH-DEAF-CO-DESIGN-HISTORICAL-08",
+      "style": "Full-colour dark-outline illustrated pictogram on white",
+      "topic": "Amplify Youth Deaf-led co-design and funding roles",
+      "primary_concept": "Deaf creative and story development",
+      "plain_language_label": "Deaf creative and story development",
+      "alt_text": "A person beneath a clapperboard, paintbrush and picture.",
+      "keywords": [
+        "Deaf creatives",
+        "story development",
+        "filmmaking",
+        "AAC",
+        "Easy Read",
+        "Amplify Youth",
+        "EduLinked"
+      ],
+      "communication_function": "Identify Deaf creative work",
+      "canonical_filename": "el-ay-deaf-creative-story-development-historical-08.png",
+      "repo_path": "collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-deaf-creative-story-development-historical-08.png",
+      "path": "collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-deaf-creative-story-development-historical-08.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-deaf-creative-story-development-historical-08.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-deaf-creative-story-development-historical-08.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/assets.json",
+      "width_px": 355,
+      "height_px": 204,
+      "transparent_alpha": false,
+      "sha256": "8399e0d55483d4a19cfdfa77f6ed4db5641b49b9ab50fc15ccd1b1cdb0d2f1da",
+      "source_filenames": [
+        "Amplify Youth AAC Icon Set.png"
+      ],
+      "source_archive_member": "older_aac/Amplify Youth AAC Icon Set.png",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "694b10599851718d891a06a9db59eddc399d5c28c47b2fb89ff16f683fab824c",
+      "source_crop_box_px": [
+        1157,
+        94,
+        1512,
+        298
+      ],
+      "source": "Byte-preserved historical sheet; rectangular crop of illustration above printed label; comparative role labels retained in tile 7; no regeneration",
+      "original_generation_date": null,
+      "original_prompt_status": "Exact historical prompt unavailable; original printed title and labels provide intent, not proof of approval",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "64/128 px visual inspection; external labels and learner/Deaf-led review required",
+      "safeguarding": "Illustration only; no verified Auslan vocabulary, approval, actual funding, identity or endorsement implied. Keep language access distinct from Deaf authority.",
+      "url_status": "prospective, not live",
+      "sharepoint_binding_status": "pending",
+      "mr3_asset_validation_status": "pending; inherited candidate references only"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-AY-HIST08-DEAF-REVIEW-REFLECTION-SHOWCASE",
+      "id_authority": "Provisional package identifier; no original printed ID or canonical binding verified",
+      "collection_id": "EL-AMPLIFY-YOUTH-DEAF-CO-DESIGN-HISTORICAL-08",
+      "style": "Full-colour dark-outline illustrated pictogram on white",
+      "topic": "Amplify Youth Deaf-led co-design and funding roles",
+      "primary_concept": "Deaf review, reflection and showcase work",
+      "plain_language_label": "Deaf review, reflection and showcase work",
+      "alt_text": "A person beside a star and a checklist.",
+      "keywords": [
+        "Deaf review",
+        "reflection",
+        "showcase",
+        "AAC",
+        "Easy Read",
+        "Amplify Youth",
+        "EduLinked"
+      ],
+      "communication_function": "Discuss review and showcase work",
+      "canonical_filename": "el-ay-deaf-review-reflection-showcase-historical-08.png",
+      "repo_path": "collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-deaf-review-reflection-showcase-historical-08.png",
+      "path": "collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-deaf-review-reflection-showcase-historical-08.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-deaf-review-reflection-showcase-historical-08.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-deaf-review-reflection-showcase-historical-08.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/assets.json",
+      "width_px": 354,
+      "height_px": 201,
+      "transparent_alpha": false,
+      "sha256": "d68d6f65f26139ebbac5a8da1fcd18da7324307da64961757ea7e02ac1801370",
+      "source_filenames": [
+        "Amplify Youth AAC Icon Set.png"
+      ],
+      "source_archive_member": "older_aac/Amplify Youth AAC Icon Set.png",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "694b10599851718d891a06a9db59eddc399d5c28c47b2fb89ff16f683fab824c",
+      "source_crop_box_px": [
+        25,
+        372,
+        379,
+        573
+      ],
+      "source": "Byte-preserved historical sheet; rectangular crop of illustration above printed label; comparative role labels retained in tile 7; no regeneration",
+      "original_generation_date": null,
+      "original_prompt_status": "Exact historical prompt unavailable; original printed title and labels provide intent, not proof of approval",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "64/128 px visual inspection; external labels and learner/Deaf-led review required",
+      "safeguarding": "Illustration only; no verified Auslan vocabulary, approval, actual funding, identity or endorsement implied. Keep language access distinct from Deaf authority.",
+      "url_status": "prospective, not live",
+      "sharepoint_binding_status": "pending",
+      "mr3_asset_validation_status": "pending; inherited candidate references only"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-AY-HIST08-AUSLAN-INTERPRETING",
+      "id_authority": "Provisional package identifier; no original printed ID or canonical binding verified",
+      "collection_id": "EL-AMPLIFY-YOUTH-DEAF-CO-DESIGN-HISTORICAL-08",
+      "style": "Full-colour dark-outline illustrated pictogram on white",
+      "topic": "Amplify Youth Deaf-led co-design and funding roles",
+      "primary_concept": "Auslan interpreting (language access)",
+      "plain_language_label": "Auslan interpreting (language access)",
+      "alt_text": "Two people with a speech bubble and opposing arrows; one person gestures.",
+      "keywords": [
+        "Auslan",
+        "interpreter",
+        "language access",
+        "AAC",
+        "Easy Read",
+        "Amplify Youth",
+        "EduLinked"
+      ],
+      "communication_function": "Request or discuss interpreting",
+      "canonical_filename": "el-ay-auslan-interpreting-historical-08.png",
+      "repo_path": "collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-auslan-interpreting-historical-08.png",
+      "path": "collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-auslan-interpreting-historical-08.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-auslan-interpreting-historical-08.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-auslan-interpreting-historical-08.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/assets.json",
+      "width_px": 364,
+      "height_px": 201,
+      "transparent_alpha": false,
+      "sha256": "4680a7db93a5dcb7df33cbca6b45356b05fb8995970c0f02b141883f49c37e50",
+      "source_filenames": [
+        "Amplify Youth AAC Icon Set.png"
+      ],
+      "source_archive_member": "older_aac/Amplify Youth AAC Icon Set.png",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "694b10599851718d891a06a9db59eddc399d5c28c47b2fb89ff16f683fab824c",
+      "source_crop_box_px": [
+        395,
+        372,
+        759,
+        573
+      ],
+      "source": "Byte-preserved historical sheet; rectangular crop of illustration above printed label; comparative role labels retained in tile 7; no regeneration",
+      "original_generation_date": null,
+      "original_prompt_status": "Exact historical prompt unavailable; original printed title and labels provide intent, not proof of approval",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "64/128 px visual inspection; external labels and learner/Deaf-led review required",
+      "safeguarding": "Illustration only; no verified Auslan vocabulary, approval, actual funding, identity or endorsement implied. Keep language access distinct from Deaf authority.",
+      "url_status": "prospective, not live",
+      "sharepoint_binding_status": "pending",
+      "mr3_asset_validation_status": "pending; inherited candidate references only"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-AY-HIST08-ACCESS-SUPPORT-DEAF-AUTHORITY",
+      "id_authority": "Provisional package identifier; no original printed ID or canonical binding verified",
+      "collection_id": "EL-AMPLIFY-YOUTH-DEAF-CO-DESIGN-HISTORICAL-08",
+      "style": "Full-colour dark-outline illustrated pictogram on white",
+      "topic": "Amplify Youth Deaf-led co-design and funding roles",
+      "primary_concept": "Access support is separate from Deaf authority",
+      "plain_language_label": "Access support is separate from Deaf authority",
+      "alt_text": "An open hand labelled Access support is separated from a person labelled Deaf teaching and authority by a not-equal symbol.",
+      "keywords": [
+        "access support",
+        "Deaf authority",
+        "roles",
+        "governance",
+        "AAC",
+        "Easy Read",
+        "Amplify Youth",
+        "EduLinked"
+      ],
+      "communication_function": "Distinguish access support from Deaf authority",
+      "canonical_filename": "el-ay-access-support-deaf-authority-historical-08.png",
+      "repo_path": "collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-access-support-deaf-authority-historical-08.png",
+      "path": "collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-access-support-deaf-authority-historical-08.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-access-support-deaf-authority-historical-08.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-access-support-deaf-authority-historical-08.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/assets.json",
+      "width_px": 364,
+      "height_px": 201,
+      "transparent_alpha": false,
+      "sha256": "c81c04be9fd037c98b4df8f7a28939856bee855b66c745f158dd4033dad01320",
+      "source_filenames": [
+        "Amplify Youth AAC Icon Set.png"
+      ],
+      "source_archive_member": "older_aac/Amplify Youth AAC Icon Set.png",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "694b10599851718d891a06a9db59eddc399d5c28c47b2fb89ff16f683fab824c",
+      "source_crop_box_px": [
+        776,
+        372,
+        1140,
+        573
+      ],
+      "source": "Byte-preserved historical sheet; rectangular crop of illustration above printed label; comparative role labels retained in tile 7; no regeneration",
+      "original_generation_date": null,
+      "original_prompt_status": "Exact historical prompt unavailable; original printed title and labels provide intent, not proof of approval",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "64/128 px visual inspection; external labels and learner/Deaf-led review required",
+      "safeguarding": "Illustration only; no verified Auslan vocabulary, approval, actual funding, identity or endorsement implied. Keep language access distinct from Deaf authority.",
+      "url_status": "prospective, not live",
+      "sharepoint_binding_status": "pending",
+      "mr3_asset_validation_status": "pending; inherited candidate references only"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-AY-HIST08-FUNDING-SPONSORSHIP-REQUEST",
+      "id_authority": "Provisional package identifier; no original printed ID or canonical binding verified",
+      "collection_id": "EL-AMPLIFY-YOUTH-DEAF-CO-DESIGN-HISTORICAL-08",
+      "style": "Full-colour dark-outline illustrated pictogram on white",
+      "topic": "Amplify Youth Deaf-led co-design and funding roles",
+      "primary_concept": "Funding / sponsorship request",
+      "plain_language_label": "Funding / sponsorship request",
+      "alt_text": "Two hands shaking in front of a document with a dollar sign.",
+      "keywords": [
+        "funding",
+        "sponsorship",
+        "request",
+        "AAC",
+        "Easy Read",
+        "Amplify Youth",
+        "EduLinked"
+      ],
+      "communication_function": "Discuss a funding request",
+      "canonical_filename": "el-ay-funding-sponsorship-request-historical-08.png",
+      "repo_path": "collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-funding-sponsorship-request-historical-08.png",
+      "path": "collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-funding-sponsorship-request-historical-08.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-funding-sponsorship-request-historical-08.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-funding-sponsorship-request-historical-08.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/assets.json",
+      "width_px": 355,
+      "height_px": 201,
+      "transparent_alpha": false,
+      "sha256": "b87ff7404e30268de64183d6bbc1bfc5c29e66aa32ecea2b50ef371ebb51734d",
+      "source_filenames": [
+        "Amplify Youth AAC Icon Set.png"
+      ],
+      "source_archive_member": "older_aac/Amplify Youth AAC Icon Set.png",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "694b10599851718d891a06a9db59eddc399d5c28c47b2fb89ff16f683fab824c",
+      "source_crop_box_px": [
+        1157,
+        372,
+        1512,
+        573
+      ],
+      "source": "Byte-preserved historical sheet; rectangular crop of illustration above printed label; comparative role labels retained in tile 7; no regeneration",
+      "original_generation_date": null,
+      "original_prompt_status": "Exact historical prompt unavailable; original printed title and labels provide intent, not proof of approval",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "64/128 px visual inspection; external labels and learner/Deaf-led review required",
+      "safeguarding": "Illustration only; no verified Auslan vocabulary, approval, actual funding, identity or endorsement implied. Keep language access distinct from Deaf authority.",
+      "url_status": "prospective, not live",
+      "sharepoint_binding_status": "pending",
+      "mr3_asset_validation_status": "pending; inherited candidate references only"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-AY-HIST08-SEPARATE-FUNDING-STREAMS",
+      "id_authority": "Provisional package identifier; no original printed ID or canonical binding verified",
+      "collection_id": "EL-AMPLIFY-YOUTH-DEAF-CO-DESIGN-HISTORICAL-08",
+      "style": "Full-colour dark-outline illustrated pictogram on white",
+      "topic": "Amplify Youth Deaf-led co-design and funding roles",
+      "primary_concept": "Separate funding streams",
+      "plain_language_label": "Separate funding streams",
+      "alt_text": "Two differently coloured financial documents separated by a vertical line.",
+      "keywords": [
+        "funding streams",
+        "budget",
+        "financial separation",
+        "AAC",
+        "Easy Read",
+        "Amplify Youth",
+        "EduLinked"
+      ],
+      "communication_function": "Distinguish funding sources",
+      "canonical_filename": "el-ay-separate-funding-streams-historical-08.png",
+      "repo_path": "collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-separate-funding-streams-historical-08.png",
+      "path": "collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-separate-funding-streams-historical-08.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-separate-funding-streams-historical-08.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-separate-funding-streams-historical-08.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/assets.json",
+      "width_px": 354,
+      "height_px": 193,
+      "transparent_alpha": false,
+      "sha256": "cb7be230da16385b2fbf399f8cffcd7598b26e2d67d315fff04ff61be12a4b86",
+      "source_filenames": [
+        "Amplify Youth AAC Icon Set.png"
+      ],
+      "source_archive_member": "older_aac/Amplify Youth AAC Icon Set.png",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "694b10599851718d891a06a9db59eddc399d5c28c47b2fb89ff16f683fab824c",
+      "source_crop_box_px": [
+        25,
+        650,
+        379,
+        843
+      ],
+      "source": "Byte-preserved historical sheet; rectangular crop of illustration above printed label; comparative role labels retained in tile 7; no regeneration",
+      "original_generation_date": null,
+      "original_prompt_status": "Exact historical prompt unavailable; original printed title and labels provide intent, not proof of approval",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "64/128 px visual inspection; external labels and learner/Deaf-led review required",
+      "safeguarding": "Illustration only; no verified Auslan vocabulary, approval, actual funding, identity or endorsement implied. Keep language access distinct from Deaf authority.",
+      "url_status": "prospective, not live",
+      "sharepoint_binding_status": "pending",
+      "mr3_asset_validation_status": "pending; inherited candidate references only"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-AY-HIST08-PREVENT-DOUBLE-FUNDING",
+      "id_authority": "Provisional package identifier; no original printed ID or canonical binding verified",
+      "collection_id": "EL-AMPLIFY-YOUTH-DEAF-CO-DESIGN-HISTORICAL-08",
+      "style": "Full-colour dark-outline illustrated pictogram on white",
+      "topic": "Amplify Youth Deaf-led co-design and funding roles",
+      "primary_concept": "Prevent double funding",
+      "plain_language_label": "Prevent double funding",
+      "alt_text": "A financial document covered by a red prohibition circle and slash.",
+      "keywords": [
+        "double funding",
+        "budget",
+        "financial controls",
+        "AAC",
+        "Easy Read",
+        "Amplify Youth",
+        "EduLinked"
+      ],
+      "communication_function": "Discuss prevention of double funding",
+      "canonical_filename": "el-ay-prevent-double-funding-historical-08.png",
+      "repo_path": "collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-prevent-double-funding-historical-08.png",
+      "path": "collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-prevent-double-funding-historical-08.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-prevent-double-funding-historical-08.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-prevent-double-funding-historical-08.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/assets.json",
+      "width_px": 364,
+      "height_px": 193,
+      "transparent_alpha": false,
+      "sha256": "e9f927f7b9fee717d2a8484aad1949c0fc581fe5ede113e82d6fff4ee7f25ca8",
+      "source_filenames": [
+        "Amplify Youth AAC Icon Set.png"
+      ],
+      "source_archive_member": "older_aac/Amplify Youth AAC Icon Set.png",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "694b10599851718d891a06a9db59eddc399d5c28c47b2fb89ff16f683fab824c",
+      "source_crop_box_px": [
+        395,
+        650,
+        759,
+        843
+      ],
+      "source": "Byte-preserved historical sheet; rectangular crop of illustration above printed label; comparative role labels retained in tile 7; no regeneration",
+      "original_generation_date": null,
+      "original_prompt_status": "Exact historical prompt unavailable; original printed title and labels provide intent, not proof of approval",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "64/128 px visual inspection; external labels and learner/Deaf-led review required",
+      "safeguarding": "Illustration only; no verified Auslan vocabulary, approval, actual funding, identity or endorsement implied. Keep language access distinct from Deaf authority.",
+      "url_status": "prospective, not live",
+      "sharepoint_binding_status": "pending",
+      "mr3_asset_validation_status": "pending; inherited candidate references only"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-AY-HIST08-SCALABLE-WORK-PACKAGE",
+      "id_authority": "Provisional package identifier; no original printed ID or canonical binding verified",
+      "collection_id": "EL-AMPLIFY-YOUTH-DEAF-CO-DESIGN-HISTORICAL-08",
+      "style": "Full-colour dark-outline illustrated pictogram on white",
+      "topic": "Amplify Youth Deaf-led co-design and funding roles",
+      "primary_concept": "Work package can scale",
+      "plain_language_label": "Work package can scale",
+      "alt_text": "Four ascending bars and an upward arrow.",
+      "keywords": [
+        "scale",
+        "work package",
+        "growth",
+        "AAC",
+        "Easy Read",
+        "Amplify Youth",
+        "EduLinked"
+      ],
+      "communication_function": "Discuss potential scale",
+      "canonical_filename": "el-ay-scalable-work-package-historical-08.png",
+      "repo_path": "collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-scalable-work-package-historical-08.png",
+      "path": "collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-scalable-work-package-historical-08.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-scalable-work-package-historical-08.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-scalable-work-package-historical-08.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/assets.json",
+      "width_px": 364,
+      "height_px": 193,
+      "transparent_alpha": false,
+      "sha256": "9c7046adb3df14b136e76ad491294871b129688871ba817db78aec8da3f05436",
+      "source_filenames": [
+        "Amplify Youth AAC Icon Set.png"
+      ],
+      "source_archive_member": "older_aac/Amplify Youth AAC Icon Set.png",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "694b10599851718d891a06a9db59eddc399d5c28c47b2fb89ff16f683fab824c",
+      "source_crop_box_px": [
+        776,
+        650,
+        1140,
+        843
+      ],
+      "source": "Byte-preserved historical sheet; rectangular crop of illustration above printed label; comparative role labels retained in tile 7; no regeneration",
+      "original_generation_date": null,
+      "original_prompt_status": "Exact historical prompt unavailable; original printed title and labels provide intent, not proof of approval",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "64/128 px visual inspection; external labels and learner/Deaf-led review required",
+      "safeguarding": "Illustration only; no verified Auslan vocabulary, approval, actual funding, identity or endorsement implied. Keep language access distinct from Deaf authority.",
+      "url_status": "prospective, not live",
+      "sharepoint_binding_status": "pending",
+      "mr3_asset_validation_status": "pending; inherited candidate references only"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "version": "historical-unversioned",
+      "media_type": "image/png",
+      "id": "EL-AY-HIST08-HUMAN-REVIEW-REQUIRED",
+      "id_authority": "Provisional package identifier; no original printed ID or canonical binding verified",
+      "collection_id": "EL-AMPLIFY-YOUTH-DEAF-CO-DESIGN-HISTORICAL-08",
+      "style": "Full-colour dark-outline illustrated pictogram on white",
+      "topic": "Amplify Youth Deaf-led co-design and funding roles",
+      "primary_concept": "Human review required",
+      "plain_language_label": "Human review required",
+      "alt_text": "A person beside a checklist and a green tick.",
+      "keywords": [
+        "human review",
+        "quality assurance",
+        "approval gate",
+        "AAC",
+        "Easy Read",
+        "Amplify Youth",
+        "EduLinked"
+      ],
+      "communication_function": "Request human review",
+      "canonical_filename": "el-ay-human-review-required-historical-08.png",
+      "repo_path": "collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-human-review-required-historical-08.png",
+      "path": "collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-human-review-required-historical-08.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-human-review-required-historical-08.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-human-review-required-historical-08.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/assets.json",
+      "width_px": 355,
+      "height_px": 193,
+      "transparent_alpha": false,
+      "sha256": "35d7a33e0d49ee9b397a098d3bfc2250db84635419336fb2e6e9f96ce7951a54",
+      "source_filenames": [
+        "Amplify Youth AAC Icon Set.png"
+      ],
+      "source_archive_member": "older_aac/Amplify Youth AAC Icon Set.png",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "694b10599851718d891a06a9db59eddc399d5c28c47b2fb89ff16f683fab824c",
+      "source_crop_box_px": [
+        1157,
+        650,
+        1512,
+        843
+      ],
+      "source": "Byte-preserved historical sheet; rectangular crop of illustration above printed label; comparative role labels retained in tile 7; no regeneration",
+      "original_generation_date": null,
+      "original_prompt_status": "Exact historical prompt unavailable; original printed title and labels provide intent, not proof of approval",
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "not uploaded",
+      "accessibility_review": "64/128 px visual inspection; external labels and learner/Deaf-led review required",
+      "safeguarding": "Illustration only; no verified Auslan vocabulary, approval, actual funding, identity or endorsement implied. Keep language access distinct from Deaf authority.",
+      "url_status": "prospective, not live",
+      "sharepoint_binding_status": "pending",
+      "mr3_asset_validation_status": "pending; inherited candidate references only"
+    }
+  ]
+}

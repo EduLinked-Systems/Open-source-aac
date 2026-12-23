@@ -1,0 +1,2154 @@
+{
+  "schema_version": "2.0.0",
+  "collection_id": "EL-INCLUSIVE-ZINE-COMMUNICATION-RAINBOW-HISTORICAL-06",
+  "title": "Inclusive zine communication and self-advocacy",
+  "asset_count": 24,
+  "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+  "assets": [
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-izc-h06-make-my-zine",
+      "id_authority": "Package-local provisional ID; canonical binding pending",
+      "collection_id": "EL-INCLUSIVE-ZINE-COMMUNICATION-RAINBOW-HISTORICAL-06",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-dark-outline-rainbow-ring-gradient-background",
+      "topic": "zine-communication-and-self-advocacy",
+      "subtopic": "make-my-zine",
+      "primary_concept": "Make my zine",
+      "plain_language_label": "Make my zine",
+      "title": "Make my zine",
+      "alt_text": "A person holding an open purple and blue booklet.",
+      "description": "A person holding an open purple and blue booklet.",
+      "keywords": [
+        "zine",
+        "make",
+        "booklet",
+        "create",
+        "AAC",
+        "Easy Read",
+        "EduLinked",
+        "rainbow ring"
+      ],
+      "synonyms": [
+        "Make my zine"
+      ],
+      "communication_function": "express creative goal",
+      "canonical_filename": "el-izc-h06-make-my-zine.png",
+      "repo_path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-make-my-zine.png",
+      "path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-make-my-zine.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-make-my-zine.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-make-my-zine.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/assets.json",
+      "media_type": "image/png",
+      "width_px": 217,
+      "height_px": 204,
+      "transparent_alpha": false,
+      "sha256": "d90edf601d50d489378a768ef087fc0332bca3d9375cb7d85d349930a22a193d",
+      "source_filenames": [
+        "Inclusive AAC Communication Icon Sheet.png"
+      ],
+      "source_archive_member": "older_aac/Inclusive AAC Communication Icon Sheet.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "0437ae8ecb1f2e12ef92b37f0360082a7d6f045f2ac4cd808b5c40a3c6c38d59",
+      "source_crop_box_px": [
+        22,
+        5,
+        239,
+        209
+      ],
+      "source": "Original sheet preserved byte-for-byte; rectangular crop of symbol without text; no recolouring, masking or regeneration",
+      "original_generation_date": null,
+      "original_generation_date_range": "September 2026 (prior recovery report; exact date unverified)",
+      "original_prompt_status": "Targeted history search found prior recovery note, not original prompt; intent based on explicit printed labels",
+      "classification": [
+        "AAC",
+        "Easy Read",
+        "zine",
+        "self-advocacy"
+      ],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128 px visual preview; retain text label; learner validation pending",
+      "safeguarding": "Never infer consent from symbol alone; respect stop, no, withdrawal, privacy and chosen name; check actual intent.",
+      "url_status": "prospective, not live"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-izc-h06-my-idea",
+      "id_authority": "Package-local provisional ID; canonical binding pending",
+      "collection_id": "EL-INCLUSIVE-ZINE-COMMUNICATION-RAINBOW-HISTORICAL-06",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-dark-outline-rainbow-ring-gradient-background",
+      "topic": "zine-communication-and-self-advocacy",
+      "subtopic": "my-idea",
+      "primary_concept": "My idea",
+      "plain_language_label": "My idea",
+      "title": "My idea",
+      "alt_text": "A yellow light bulb with dark rays.",
+      "description": "A yellow light bulb with dark rays.",
+      "keywords": [
+        "idea",
+        "brainstorm",
+        "creativity",
+        "AAC",
+        "Easy Read",
+        "EduLinked",
+        "rainbow ring"
+      ],
+      "synonyms": [
+        "My idea"
+      ],
+      "communication_function": "express idea",
+      "canonical_filename": "el-izc-h06-my-idea.png",
+      "repo_path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-my-idea.png",
+      "path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-my-idea.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-my-idea.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-my-idea.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/assets.json",
+      "media_type": "image/png",
+      "width_px": 220,
+      "height_px": 204,
+      "transparent_alpha": false,
+      "sha256": "80248089a9b4f1e5267a345fa045c057485d8828a7c70ec500fb099df5964e54",
+      "source_filenames": [
+        "Inclusive AAC Communication Icon Sheet.png"
+      ],
+      "source_archive_member": "older_aac/Inclusive AAC Communication Icon Sheet.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "0437ae8ecb1f2e12ef92b37f0360082a7d6f045f2ac4cd808b5c40a3c6c38d59",
+      "source_crop_box_px": [
+        272,
+        5,
+        492,
+        209
+      ],
+      "source": "Original sheet preserved byte-for-byte; rectangular crop of symbol without text; no recolouring, masking or regeneration",
+      "original_generation_date": null,
+      "original_generation_date_range": "September 2026 (prior recovery report; exact date unverified)",
+      "original_prompt_status": "Targeted history search found prior recovery note, not original prompt; intent based on explicit printed labels",
+      "classification": [
+        "AAC",
+        "Easy Read",
+        "zine",
+        "self-advocacy"
+      ],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128 px visual preview; retain text label; learner validation pending",
+      "safeguarding": "Never infer consent from symbol alone; respect stop, no, withdrawal, privacy and chosen name; check actual intent.",
+      "url_status": "prospective, not live"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-izc-h06-plan-my-zine",
+      "id_authority": "Package-local provisional ID; canonical binding pending",
+      "collection_id": "EL-INCLUSIVE-ZINE-COMMUNICATION-RAINBOW-HISTORICAL-06",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-dark-outline-rainbow-ring-gradient-background",
+      "topic": "zine-communication-and-self-advocacy",
+      "subtopic": "plan-my-zine",
+      "primary_concept": "Plan my zine",
+      "plain_language_label": "Plan my zine",
+      "title": "Plan my zine",
+      "alt_text": "A sheet of writing and a purple pencil.",
+      "description": "A sheet of writing and a purple pencil.",
+      "keywords": [
+        "plan",
+        "writing",
+        "storyboard",
+        "zine",
+        "AAC",
+        "Easy Read",
+        "EduLinked",
+        "rainbow ring"
+      ],
+      "synonyms": [
+        "Plan my zine"
+      ],
+      "communication_function": "plan activity",
+      "canonical_filename": "el-izc-h06-plan-my-zine.png",
+      "repo_path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-plan-my-zine.png",
+      "path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-plan-my-zine.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-plan-my-zine.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-plan-my-zine.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/assets.json",
+      "media_type": "image/png",
+      "width_px": 218,
+      "height_px": 204,
+      "transparent_alpha": false,
+      "sha256": "685a51140dca310b508e5eb0a3820c247865be2203e25b5f4b0025c7441c95a9",
+      "source_filenames": [
+        "Inclusive AAC Communication Icon Sheet.png"
+      ],
+      "source_archive_member": "older_aac/Inclusive AAC Communication Icon Sheet.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "0437ae8ecb1f2e12ef92b37f0360082a7d6f045f2ac4cd808b5c40a3c6c38d59",
+      "source_crop_box_px": [
+        526,
+        5,
+        744,
+        209
+      ],
+      "source": "Original sheet preserved byte-for-byte; rectangular crop of symbol without text; no recolouring, masking or regeneration",
+      "original_generation_date": null,
+      "original_generation_date_range": "September 2026 (prior recovery report; exact date unverified)",
+      "original_prompt_status": "Targeted history search found prior recovery note, not original prompt; intent based on explicit printed labels",
+      "classification": [
+        "AAC",
+        "Easy Read",
+        "zine",
+        "self-advocacy"
+      ],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128 px visual preview; retain text label; learner validation pending",
+      "safeguarding": "Never infer consent from symbol alone; respect stop, no, withdrawal, privacy and chosen name; check actual intent.",
+      "url_status": "prospective, not live"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-izc-h06-check-my-work",
+      "id_authority": "Package-local provisional ID; canonical binding pending",
+      "collection_id": "EL-INCLUSIVE-ZINE-COMMUNICATION-RAINBOW-HISTORICAL-06",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-dark-outline-rainbow-ring-gradient-background",
+      "topic": "zine-communication-and-self-advocacy",
+      "subtopic": "check-my-work",
+      "primary_concept": "Check my work",
+      "plain_language_label": "Check my work",
+      "title": "Check my work",
+      "alt_text": "A blue magnifying glass with a purple handle.",
+      "description": "A blue magnifying glass with a purple handle.",
+      "keywords": [
+        "check",
+        "review",
+        "work",
+        "proofread",
+        "AAC",
+        "Easy Read",
+        "EduLinked",
+        "rainbow ring"
+      ],
+      "synonyms": [
+        "Check my work"
+      ],
+      "communication_function": "request review",
+      "canonical_filename": "el-izc-h06-check-my-work.png",
+      "repo_path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-check-my-work.png",
+      "path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-check-my-work.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-check-my-work.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-check-my-work.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/assets.json",
+      "media_type": "image/png",
+      "width_px": 220,
+      "height_px": 204,
+      "transparent_alpha": false,
+      "sha256": "9d6f5afb315a836afe7d06933e5a3f7f687953fc1a69a976a402066eb17222f2",
+      "source_filenames": [
+        "Inclusive AAC Communication Icon Sheet.png"
+      ],
+      "source_archive_member": "older_aac/Inclusive AAC Communication Icon Sheet.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "0437ae8ecb1f2e12ef92b37f0360082a7d6f045f2ac4cd808b5c40a3c6c38d59",
+      "source_crop_box_px": [
+        780,
+        5,
+        1000,
+        209
+      ],
+      "source": "Original sheet preserved byte-for-byte; rectangular crop of symbol without text; no recolouring, masking or regeneration",
+      "original_generation_date": null,
+      "original_generation_date_range": "September 2026 (prior recovery report; exact date unverified)",
+      "original_prompt_status": "Targeted history search found prior recovery note, not original prompt; intent based on explicit printed labels",
+      "classification": [
+        "AAC",
+        "Easy Read",
+        "zine",
+        "self-advocacy"
+      ],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128 px visual preview; retain text label; learner validation pending",
+      "safeguarding": "Never infer consent from symbol alone; respect stop, no, withdrawal, privacy and chosen name; check actual intent.",
+      "url_status": "prospective, not live"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-izc-h06-publish",
+      "id_authority": "Package-local provisional ID; canonical binding pending",
+      "collection_id": "EL-INCLUSIVE-ZINE-COMMUNICATION-RAINBOW-HISTORICAL-06",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-dark-outline-rainbow-ring-gradient-background",
+      "topic": "zine-communication-and-self-advocacy",
+      "subtopic": "publish",
+      "primary_concept": "Publish",
+      "plain_language_label": "Publish",
+      "title": "Publish",
+      "alt_text": "A green upward arrow emerging from a blue tray.",
+      "description": "A green upward arrow emerging from a blue tray.",
+      "keywords": [
+        "publish",
+        "upload",
+        "release",
+        "AAC",
+        "Easy Read",
+        "EduLinked",
+        "rainbow ring"
+      ],
+      "synonyms": [
+        "Publish"
+      ],
+      "communication_function": "express publishing choice",
+      "canonical_filename": "el-izc-h06-publish.png",
+      "repo_path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-publish.png",
+      "path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-publish.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-publish.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-publish.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/assets.json",
+      "media_type": "image/png",
+      "width_px": 220,
+      "height_px": 204,
+      "transparent_alpha": false,
+      "sha256": "4ca9f2a62bbe186b2ce039a3c47c9a63a893663d75617079891654c03b8de924",
+      "source_filenames": [
+        "Inclusive AAC Communication Icon Sheet.png"
+      ],
+      "source_archive_member": "older_aac/Inclusive AAC Communication Icon Sheet.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "0437ae8ecb1f2e12ef92b37f0360082a7d6f045f2ac4cd808b5c40a3c6c38d59",
+      "source_crop_box_px": [
+        1034,
+        5,
+        1254,
+        209
+      ],
+      "source": "Original sheet preserved byte-for-byte; rectangular crop of symbol without text; no recolouring, masking or regeneration",
+      "original_generation_date": null,
+      "original_generation_date_range": "September 2026 (prior recovery report; exact date unverified)",
+      "original_prompt_status": "Targeted history search found prior recovery note, not original prompt; intent based on explicit printed labels",
+      "classification": [
+        "AAC",
+        "Easy Read",
+        "zine",
+        "self-advocacy"
+      ],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128 px visual preview; retain text label; learner validation pending",
+      "safeguarding": "Never infer consent from symbol alone; respect stop, no, withdrawal, privacy and chosen name; check actual intent.",
+      "url_status": "prospective, not live"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-izc-h06-share-this",
+      "id_authority": "Package-local provisional ID; canonical binding pending",
+      "collection_id": "EL-INCLUSIVE-ZINE-COMMUNICATION-RAINBOW-HISTORICAL-06",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-dark-outline-rainbow-ring-gradient-background",
+      "topic": "zine-communication-and-self-advocacy",
+      "subtopic": "share-this",
+      "primary_concept": "Share this",
+      "plain_language_label": "Share this",
+      "title": "Share this",
+      "alt_text": "Three coloured circles linked by dark lines.",
+      "description": "Three coloured circles linked by dark lines.",
+      "keywords": [
+        "share",
+        "permission",
+        "distribution",
+        "AAC",
+        "Easy Read",
+        "EduLinked",
+        "rainbow ring"
+      ],
+      "synonyms": [
+        "Share this"
+      ],
+      "communication_function": "express sharing choice",
+      "canonical_filename": "el-izc-h06-share-this.png",
+      "repo_path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-share-this.png",
+      "path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-share-this.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-share-this.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-share-this.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/assets.json",
+      "media_type": "image/png",
+      "width_px": 218,
+      "height_px": 204,
+      "transparent_alpha": false,
+      "sha256": "bc014eaa9bef73c352508fe7945c1aa59357e99f15d9a52256bbd8cd829a0ad4",
+      "source_filenames": [
+        "Inclusive AAC Communication Icon Sheet.png"
+      ],
+      "source_archive_member": "older_aac/Inclusive AAC Communication Icon Sheet.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "0437ae8ecb1f2e12ef92b37f0360082a7d6f045f2ac4cd808b5c40a3c6c38d59",
+      "source_crop_box_px": [
+        1293,
+        5,
+        1511,
+        209
+      ],
+      "source": "Original sheet preserved byte-for-byte; rectangular crop of symbol without text; no recolouring, masking or regeneration",
+      "original_generation_date": null,
+      "original_generation_date_range": "September 2026 (prior recovery report; exact date unverified)",
+      "original_prompt_status": "Targeted history search found prior recovery note, not original prompt; intent based on explicit printed labels",
+      "classification": [
+        "AAC",
+        "Easy Read",
+        "zine",
+        "self-advocacy"
+      ],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128 px visual preview; retain text label; learner validation pending",
+      "safeguarding": "Never infer consent from symbol alone; respect stop, no, withdrawal, privacy and chosen name; check actual intent.",
+      "url_status": "prospective, not live"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-izc-h06-withdraw-this",
+      "id_authority": "Package-local provisional ID; canonical binding pending",
+      "collection_id": "EL-INCLUSIVE-ZINE-COMMUNICATION-RAINBOW-HISTORICAL-06",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-dark-outline-rainbow-ring-gradient-background",
+      "topic": "zine-communication-and-self-advocacy",
+      "subtopic": "withdraw-this",
+      "primary_concept": "Withdraw this",
+      "plain_language_label": "Withdraw this",
+      "title": "Withdraw this",
+      "alt_text": "A pink curved arrow pointing back to the left.",
+      "description": "A pink curved arrow pointing back to the left.",
+      "keywords": [
+        "withdraw",
+        "undo",
+        "revoke",
+        "consent",
+        "AAC",
+        "Easy Read",
+        "EduLinked",
+        "rainbow ring"
+      ],
+      "synonyms": [
+        "Withdraw this"
+      ],
+      "communication_function": "withdraw permission or content",
+      "canonical_filename": "el-izc-h06-withdraw-this.png",
+      "repo_path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-withdraw-this.png",
+      "path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-withdraw-this.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-withdraw-this.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-withdraw-this.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/assets.json",
+      "media_type": "image/png",
+      "width_px": 217,
+      "height_px": 199,
+      "transparent_alpha": false,
+      "sha256": "ad2b1fc2bd038ac498572be1baffc104c6aec0d76e90eb1164477feb13b4d4aa",
+      "source_filenames": [
+        "Inclusive AAC Communication Icon Sheet.png"
+      ],
+      "source_archive_member": "older_aac/Inclusive AAC Communication Icon Sheet.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "0437ae8ecb1f2e12ef92b37f0360082a7d6f045f2ac4cd808b5c40a3c6c38d59",
+      "source_crop_box_px": [
+        22,
+        246,
+        239,
+        445
+      ],
+      "source": "Original sheet preserved byte-for-byte; rectangular crop of symbol without text; no recolouring, masking or regeneration",
+      "original_generation_date": null,
+      "original_generation_date_range": "September 2026 (prior recovery report; exact date unverified)",
+      "original_prompt_status": "Targeted history search found prior recovery note, not original prompt; intent based on explicit printed labels",
+      "classification": [
+        "AAC",
+        "Easy Read",
+        "zine",
+        "self-advocacy"
+      ],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128 px visual preview; retain text label; learner validation pending",
+      "safeguarding": "Never infer consent from symbol alone; respect stop, no, withdrawal, privacy and chosen name; check actual intent.",
+      "url_status": "prospective, not live"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-izc-h06-use-an-image",
+      "id_authority": "Package-local provisional ID; canonical binding pending",
+      "collection_id": "EL-INCLUSIVE-ZINE-COMMUNICATION-RAINBOW-HISTORICAL-06",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-dark-outline-rainbow-ring-gradient-background",
+      "topic": "zine-communication-and-self-advocacy",
+      "subtopic": "use-an-image",
+      "primary_concept": "Use an image",
+      "plain_language_label": "Use an image",
+      "title": "Use an image",
+      "alt_text": "A framed picture of green mountains and yellow sun.",
+      "description": "A framed picture of green mountains and yellow sun.",
+      "keywords": [
+        "image",
+        "photograph",
+        "illustration",
+        "AAC",
+        "Easy Read",
+        "EduLinked",
+        "rainbow ring"
+      ],
+      "synonyms": [
+        "Use an image"
+      ],
+      "communication_function": "choose medium",
+      "canonical_filename": "el-izc-h06-use-an-image.png",
+      "repo_path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-use-an-image.png",
+      "path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-use-an-image.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-use-an-image.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-use-an-image.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/assets.json",
+      "media_type": "image/png",
+      "width_px": 220,
+      "height_px": 199,
+      "transparent_alpha": false,
+      "sha256": "bb47895bac9531c8642479ce7d69fb989c5405937dcc90d292f19dd53b83129a",
+      "source_filenames": [
+        "Inclusive AAC Communication Icon Sheet.png"
+      ],
+      "source_archive_member": "older_aac/Inclusive AAC Communication Icon Sheet.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "0437ae8ecb1f2e12ef92b37f0360082a7d6f045f2ac4cd808b5c40a3c6c38d59",
+      "source_crop_box_px": [
+        272,
+        246,
+        492,
+        445
+      ],
+      "source": "Original sheet preserved byte-for-byte; rectangular crop of symbol without text; no recolouring, masking or regeneration",
+      "original_generation_date": null,
+      "original_generation_date_range": "September 2026 (prior recovery report; exact date unverified)",
+      "original_prompt_status": "Targeted history search found prior recovery note, not original prompt; intent based on explicit printed labels",
+      "classification": [
+        "AAC",
+        "Easy Read",
+        "zine",
+        "self-advocacy"
+      ],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128 px visual preview; retain text label; learner validation pending",
+      "safeguarding": "Never infer consent from symbol alone; respect stop, no, withdrawal, privacy and chosen name; check actual intent.",
+      "url_status": "prospective, not live"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-izc-h06-use-media",
+      "id_authority": "Package-local provisional ID; canonical binding pending",
+      "collection_id": "EL-INCLUSIVE-ZINE-COMMUNICATION-RAINBOW-HISTORICAL-06",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-dark-outline-rainbow-ring-gradient-background",
+      "topic": "zine-communication-and-self-advocacy",
+      "subtopic": "use-media",
+      "primary_concept": "Use media",
+      "plain_language_label": "Use media",
+      "title": "Use media",
+      "alt_text": "A blue video camera with two circular reels.",
+      "description": "A blue video camera with two circular reels.",
+      "keywords": [
+        "media",
+        "film",
+        "video",
+        "recording",
+        "AAC",
+        "Easy Read",
+        "EduLinked",
+        "rainbow ring"
+      ],
+      "synonyms": [
+        "Use media"
+      ],
+      "communication_function": "choose medium",
+      "canonical_filename": "el-izc-h06-use-media.png",
+      "repo_path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-use-media.png",
+      "path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-use-media.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-use-media.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-use-media.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/assets.json",
+      "media_type": "image/png",
+      "width_px": 218,
+      "height_px": 199,
+      "transparent_alpha": false,
+      "sha256": "89e3bcf907d65baed58956eb50d5fc0013f80dd933395ce1fa68b84721afb876",
+      "source_filenames": [
+        "Inclusive AAC Communication Icon Sheet.png"
+      ],
+      "source_archive_member": "older_aac/Inclusive AAC Communication Icon Sheet.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "0437ae8ecb1f2e12ef92b37f0360082a7d6f045f2ac4cd808b5c40a3c6c38d59",
+      "source_crop_box_px": [
+        526,
+        246,
+        744,
+        445
+      ],
+      "source": "Original sheet preserved byte-for-byte; rectangular crop of symbol without text; no recolouring, masking or regeneration",
+      "original_generation_date": null,
+      "original_generation_date_range": "September 2026 (prior recovery report; exact date unverified)",
+      "original_prompt_status": "Targeted history search found prior recovery note, not original prompt; intent based on explicit printed labels",
+      "classification": [
+        "AAC",
+        "Easy Read",
+        "zine",
+        "self-advocacy"
+      ],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128 px visual preview; retain text label; learner validation pending",
+      "safeguarding": "Never infer consent from symbol alone; respect stop, no, withdrawal, privacy and chosen name; check actual intent.",
+      "url_status": "prospective, not live"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-izc-h06-look-at-this",
+      "id_authority": "Package-local provisional ID; canonical binding pending",
+      "collection_id": "EL-INCLUSIVE-ZINE-COMMUNICATION-RAINBOW-HISTORICAL-06",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-dark-outline-rainbow-ring-gradient-background",
+      "topic": "zine-communication-and-self-advocacy",
+      "subtopic": "look-at-this",
+      "primary_concept": "Look at this",
+      "plain_language_label": "Look at this",
+      "title": "Look at this",
+      "alt_text": "A blue eye with three dark rays above it.",
+      "description": "A blue eye with three dark rays above it.",
+      "keywords": [
+        "look",
+        "see",
+        "attention",
+        "show",
+        "AAC",
+        "Easy Read",
+        "EduLinked",
+        "rainbow ring"
+      ],
+      "synonyms": [
+        "Look at this"
+      ],
+      "communication_function": "direct attention",
+      "canonical_filename": "el-izc-h06-look-at-this.png",
+      "repo_path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-look-at-this.png",
+      "path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-look-at-this.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-look-at-this.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-look-at-this.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/assets.json",
+      "media_type": "image/png",
+      "width_px": 220,
+      "height_px": 199,
+      "transparent_alpha": false,
+      "sha256": "c92d36acf98e25a8a8f2615b2bf00215a83e12f7fa9394153118017bdb210c07",
+      "source_filenames": [
+        "Inclusive AAC Communication Icon Sheet.png"
+      ],
+      "source_archive_member": "older_aac/Inclusive AAC Communication Icon Sheet.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "0437ae8ecb1f2e12ef92b37f0360082a7d6f045f2ac4cd808b5c40a3c6c38d59",
+      "source_crop_box_px": [
+        780,
+        246,
+        1000,
+        445
+      ],
+      "source": "Original sheet preserved byte-for-byte; rectangular crop of symbol without text; no recolouring, masking or regeneration",
+      "original_generation_date": null,
+      "original_generation_date_range": "September 2026 (prior recovery report; exact date unverified)",
+      "original_prompt_status": "Targeted history search found prior recovery note, not original prompt; intent based on explicit printed labels",
+      "classification": [
+        "AAC",
+        "Easy Read",
+        "zine",
+        "self-advocacy"
+      ],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128 px visual preview; retain text label; learner validation pending",
+      "safeguarding": "Never infer consent from symbol alone; respect stop, no, withdrawal, privacy and chosen name; check actual intent.",
+      "url_status": "prospective, not live"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-izc-h06-this-is-what-i-mean",
+      "id_authority": "Package-local provisional ID; canonical binding pending",
+      "collection_id": "EL-INCLUSIVE-ZINE-COMMUNICATION-RAINBOW-HISTORICAL-06",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-dark-outline-rainbow-ring-gradient-background",
+      "topic": "zine-communication-and-self-advocacy",
+      "subtopic": "this-is-what-i-mean",
+      "primary_concept": "This is what I mean",
+      "plain_language_label": "This is what I mean",
+      "title": "This is what I mean",
+      "alt_text": "A purple speech bubble containing three dots.",
+      "description": "A purple speech bubble containing three dots.",
+      "keywords": [
+        "meaning",
+        "clarification",
+        "communication",
+        "AAC",
+        "Easy Read",
+        "EduLinked",
+        "rainbow ring"
+      ],
+      "synonyms": [
+        "This is what I mean"
+      ],
+      "communication_function": "clarify meaning",
+      "canonical_filename": "el-izc-h06-this-is-what-i-mean.png",
+      "repo_path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-this-is-what-i-mean.png",
+      "path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-this-is-what-i-mean.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-this-is-what-i-mean.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-this-is-what-i-mean.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/assets.json",
+      "media_type": "image/png",
+      "width_px": 220,
+      "height_px": 199,
+      "transparent_alpha": false,
+      "sha256": "a6aac758e952a10a03ee3c940b4215fbe8d7e2fac9a5373bad879b00e0fd380b",
+      "source_filenames": [
+        "Inclusive AAC Communication Icon Sheet.png"
+      ],
+      "source_archive_member": "older_aac/Inclusive AAC Communication Icon Sheet.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "0437ae8ecb1f2e12ef92b37f0360082a7d6f045f2ac4cd808b5c40a3c6c38d59",
+      "source_crop_box_px": [
+        1034,
+        246,
+        1254,
+        445
+      ],
+      "source": "Original sheet preserved byte-for-byte; rectangular crop of symbol without text; no recolouring, masking or regeneration",
+      "original_generation_date": null,
+      "original_generation_date_range": "September 2026 (prior recovery report; exact date unverified)",
+      "original_prompt_status": "Targeted history search found prior recovery note, not original prompt; intent based on explicit printed labels",
+      "classification": [
+        "AAC",
+        "Easy Read",
+        "zine",
+        "self-advocacy"
+      ],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128 px visual preview; retain text label; learner validation pending",
+      "safeguarding": "Never infer consent from symbol alone; respect stop, no, withdrawal, privacy and chosen name; check actual intent.",
+      "url_status": "prospective, not live"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-izc-h06-check-what-i-mean",
+      "id_authority": "Package-local provisional ID; canonical binding pending",
+      "collection_id": "EL-INCLUSIVE-ZINE-COMMUNICATION-RAINBOW-HISTORICAL-06",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-dark-outline-rainbow-ring-gradient-background",
+      "topic": "zine-communication-and-self-advocacy",
+      "subtopic": "check-what-i-mean",
+      "primary_concept": "Check what I mean",
+      "plain_language_label": "Check what I mean",
+      "title": "Check what I mean",
+      "alt_text": "Two people with a speech bubble between them.",
+      "description": "Two people with a speech bubble between them.",
+      "keywords": [
+        "check meaning",
+        "conversation",
+        "confirm",
+        "AAC",
+        "Easy Read",
+        "EduLinked",
+        "rainbow ring"
+      ],
+      "synonyms": [
+        "Check what I mean"
+      ],
+      "communication_function": "request clarification",
+      "canonical_filename": "el-izc-h06-check-what-i-mean.png",
+      "repo_path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-check-what-i-mean.png",
+      "path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-check-what-i-mean.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-check-what-i-mean.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-check-what-i-mean.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/assets.json",
+      "media_type": "image/png",
+      "width_px": 218,
+      "height_px": 199,
+      "transparent_alpha": false,
+      "sha256": "d34aa5ab26c33a16af8202114c183c9544c36c9a83d054ecb045960e6569a145",
+      "source_filenames": [
+        "Inclusive AAC Communication Icon Sheet.png"
+      ],
+      "source_archive_member": "older_aac/Inclusive AAC Communication Icon Sheet.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "0437ae8ecb1f2e12ef92b37f0360082a7d6f045f2ac4cd808b5c40a3c6c38d59",
+      "source_crop_box_px": [
+        1293,
+        246,
+        1511,
+        445
+      ],
+      "source": "Original sheet preserved byte-for-byte; rectangular crop of symbol without text; no recolouring, masking or regeneration",
+      "original_generation_date": null,
+      "original_generation_date_range": "September 2026 (prior recovery report; exact date unverified)",
+      "original_prompt_status": "Targeted history search found prior recovery note, not original prompt; intent based on explicit printed labels",
+      "classification": [
+        "AAC",
+        "Easy Read",
+        "zine",
+        "self-advocacy"
+      ],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128 px visual preview; retain text label; learner validation pending",
+      "safeguarding": "Never infer consent from symbol alone; respect stop, no, withdrawal, privacy and chosen name; check actual intent.",
+      "url_status": "prospective, not live"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-izc-h06-i-need-more-time",
+      "id_authority": "Package-local provisional ID; canonical binding pending",
+      "collection_id": "EL-INCLUSIVE-ZINE-COMMUNICATION-RAINBOW-HISTORICAL-06",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-dark-outline-rainbow-ring-gradient-background",
+      "topic": "zine-communication-and-self-advocacy",
+      "subtopic": "i-need-more-time",
+      "primary_concept": "I need more time",
+      "plain_language_label": "I need more time",
+      "title": "I need more time",
+      "alt_text": "A blue clock with a red pause symbol.",
+      "description": "A blue clock with a red pause symbol.",
+      "keywords": [
+        "time",
+        "pause",
+        "wait",
+        "processing",
+        "AAC",
+        "Easy Read",
+        "EduLinked",
+        "rainbow ring"
+      ],
+      "synonyms": [
+        "I need more time"
+      ],
+      "communication_function": "request accommodation",
+      "canonical_filename": "el-izc-h06-i-need-more-time.png",
+      "repo_path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-i-need-more-time.png",
+      "path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-i-need-more-time.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-i-need-more-time.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-i-need-more-time.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/assets.json",
+      "media_type": "image/png",
+      "width_px": 217,
+      "height_px": 199,
+      "transparent_alpha": false,
+      "sha256": "3db3f6ac7910b5ada8695c6f5285d4244181609d227950e7a6cfaec90c125e4a",
+      "source_filenames": [
+        "Inclusive AAC Communication Icon Sheet.png"
+      ],
+      "source_archive_member": "older_aac/Inclusive AAC Communication Icon Sheet.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "0437ae8ecb1f2e12ef92b37f0360082a7d6f045f2ac4cd808b5c40a3c6c38d59",
+      "source_crop_box_px": [
+        22,
+        498,
+        239,
+        697
+      ],
+      "source": "Original sheet preserved byte-for-byte; rectangular crop of symbol without text; no recolouring, masking or regeneration",
+      "original_generation_date": null,
+      "original_generation_date_range": "September 2026 (prior recovery report; exact date unverified)",
+      "original_prompt_status": "Targeted history search found prior recovery note, not original prompt; intent based on explicit printed labels",
+      "classification": [
+        "AAC",
+        "Easy Read",
+        "zine",
+        "self-advocacy"
+      ],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128 px visual preview; retain text label; learner validation pending",
+      "safeguarding": "Never infer consent from symbol alone; respect stop, no, withdrawal, privacy and chosen name; check actual intent.",
+      "url_status": "prospective, not live"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-izc-h06-i-need-a-break",
+      "id_authority": "Package-local provisional ID; canonical binding pending",
+      "collection_id": "EL-INCLUSIVE-ZINE-COMMUNICATION-RAINBOW-HISTORICAL-06",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-dark-outline-rainbow-ring-gradient-background",
+      "topic": "zine-communication-and-self-advocacy",
+      "subtopic": "i-need-a-break",
+      "primary_concept": "I need a break",
+      "plain_language_label": "I need a break",
+      "title": "I need a break",
+      "alt_text": "A person reclining on a purple chair.",
+      "description": "A person reclining on a purple chair.",
+      "keywords": [
+        "break",
+        "rest",
+        "pause",
+        "AAC",
+        "Easy Read",
+        "EduLinked",
+        "rainbow ring"
+      ],
+      "synonyms": [
+        "I need a break"
+      ],
+      "communication_function": "request break",
+      "canonical_filename": "el-izc-h06-i-need-a-break.png",
+      "repo_path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-i-need-a-break.png",
+      "path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-i-need-a-break.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-i-need-a-break.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-i-need-a-break.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/assets.json",
+      "media_type": "image/png",
+      "width_px": 220,
+      "height_px": 199,
+      "transparent_alpha": false,
+      "sha256": "1f794f4faf6592524c545174d6db9dfbbd30ba6ade26ccc567869bd4d47f3486",
+      "source_filenames": [
+        "Inclusive AAC Communication Icon Sheet.png"
+      ],
+      "source_archive_member": "older_aac/Inclusive AAC Communication Icon Sheet.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "0437ae8ecb1f2e12ef92b37f0360082a7d6f045f2ac4cd808b5c40a3c6c38d59",
+      "source_crop_box_px": [
+        272,
+        498,
+        492,
+        697
+      ],
+      "source": "Original sheet preserved byte-for-byte; rectangular crop of symbol without text; no recolouring, masking or regeneration",
+      "original_generation_date": null,
+      "original_generation_date_range": "September 2026 (prior recovery report; exact date unverified)",
+      "original_prompt_status": "Targeted history search found prior recovery note, not original prompt; intent based on explicit printed labels",
+      "classification": [
+        "AAC",
+        "Easy Read",
+        "zine",
+        "self-advocacy"
+      ],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128 px visual preview; retain text label; learner validation pending",
+      "safeguarding": "Never infer consent from symbol alone; respect stop, no, withdrawal, privacy and chosen name; check actual intent.",
+      "url_status": "prospective, not live"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-izc-h06-stop",
+      "id_authority": "Package-local provisional ID; canonical binding pending",
+      "collection_id": "EL-INCLUSIVE-ZINE-COMMUNICATION-RAINBOW-HISTORICAL-06",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-dark-outline-rainbow-ring-gradient-background",
+      "topic": "zine-communication-and-self-advocacy",
+      "subtopic": "stop",
+      "primary_concept": "Stop",
+      "plain_language_label": "Stop",
+      "title": "Stop",
+      "alt_text": "A raised red open hand.",
+      "description": "A raised red open hand.",
+      "keywords": [
+        "stop",
+        "refusal",
+        "boundary",
+        "AAC",
+        "Easy Read",
+        "EduLinked",
+        "rainbow ring"
+      ],
+      "synonyms": [
+        "Stop"
+      ],
+      "communication_function": "refuse or stop",
+      "canonical_filename": "el-izc-h06-stop.png",
+      "repo_path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-stop.png",
+      "path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-stop.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-stop.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-stop.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/assets.json",
+      "media_type": "image/png",
+      "width_px": 218,
+      "height_px": 199,
+      "transparent_alpha": false,
+      "sha256": "eacee5bdebdc841d8c6d7bbe96928cb8aa1646f127f3be289f53ea44dc34d898",
+      "source_filenames": [
+        "Inclusive AAC Communication Icon Sheet.png"
+      ],
+      "source_archive_member": "older_aac/Inclusive AAC Communication Icon Sheet.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "0437ae8ecb1f2e12ef92b37f0360082a7d6f045f2ac4cd808b5c40a3c6c38d59",
+      "source_crop_box_px": [
+        526,
+        498,
+        744,
+        697
+      ],
+      "source": "Original sheet preserved byte-for-byte; rectangular crop of symbol without text; no recolouring, masking or regeneration",
+      "original_generation_date": null,
+      "original_generation_date_range": "September 2026 (prior recovery report; exact date unverified)",
+      "original_prompt_status": "Targeted history search found prior recovery note, not original prompt; intent based on explicit printed labels",
+      "classification": [
+        "AAC",
+        "Easy Read",
+        "zine",
+        "self-advocacy"
+      ],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128 px visual preview; retain text label; learner validation pending",
+      "safeguarding": "Never infer consent from symbol alone; respect stop, no, withdrawal, privacy and chosen name; check actual intent.",
+      "url_status": "prospective, not live"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-izc-h06-yes",
+      "id_authority": "Package-local provisional ID; canonical binding pending",
+      "collection_id": "EL-INCLUSIVE-ZINE-COMMUNICATION-RAINBOW-HISTORICAL-06",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-dark-outline-rainbow-ring-gradient-background",
+      "topic": "zine-communication-and-self-advocacy",
+      "subtopic": "yes",
+      "primary_concept": "Yes",
+      "plain_language_label": "Yes",
+      "title": "Yes",
+      "alt_text": "A white tick inside a green circle.",
+      "description": "A white tick inside a green circle.",
+      "keywords": [
+        "yes",
+        "agree",
+        "choice",
+        "AAC",
+        "Easy Read",
+        "EduLinked",
+        "rainbow ring"
+      ],
+      "synonyms": [
+        "Yes"
+      ],
+      "communication_function": "affirm",
+      "canonical_filename": "el-izc-h06-yes.png",
+      "repo_path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-yes.png",
+      "path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-yes.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-yes.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-yes.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/assets.json",
+      "media_type": "image/png",
+      "width_px": 220,
+      "height_px": 199,
+      "transparent_alpha": false,
+      "sha256": "99779ee8f3c3036f1531c6ee438cc56110fd2900937a5fc5a74e163265e2f8e7",
+      "source_filenames": [
+        "Inclusive AAC Communication Icon Sheet.png"
+      ],
+      "source_archive_member": "older_aac/Inclusive AAC Communication Icon Sheet.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "0437ae8ecb1f2e12ef92b37f0360082a7d6f045f2ac4cd808b5c40a3c6c38d59",
+      "source_crop_box_px": [
+        780,
+        498,
+        1000,
+        697
+      ],
+      "source": "Original sheet preserved byte-for-byte; rectangular crop of symbol without text; no recolouring, masking or regeneration",
+      "original_generation_date": null,
+      "original_generation_date_range": "September 2026 (prior recovery report; exact date unverified)",
+      "original_prompt_status": "Targeted history search found prior recovery note, not original prompt; intent based on explicit printed labels",
+      "classification": [
+        "AAC",
+        "Easy Read",
+        "zine",
+        "self-advocacy"
+      ],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128 px visual preview; retain text label; learner validation pending",
+      "safeguarding": "Never infer consent from symbol alone; respect stop, no, withdrawal, privacy and chosen name; check actual intent.",
+      "url_status": "prospective, not live"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-izc-h06-no",
+      "id_authority": "Package-local provisional ID; canonical binding pending",
+      "collection_id": "EL-INCLUSIVE-ZINE-COMMUNICATION-RAINBOW-HISTORICAL-06",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-dark-outline-rainbow-ring-gradient-background",
+      "topic": "zine-communication-and-self-advocacy",
+      "subtopic": "no",
+      "primary_concept": "No",
+      "plain_language_label": "No",
+      "title": "No",
+      "alt_text": "A white cross inside a red circle.",
+      "description": "A white cross inside a red circle.",
+      "keywords": [
+        "no",
+        "decline",
+        "refusal",
+        "AAC",
+        "Easy Read",
+        "EduLinked",
+        "rainbow ring"
+      ],
+      "synonyms": [
+        "No"
+      ],
+      "communication_function": "refuse",
+      "canonical_filename": "el-izc-h06-no.png",
+      "repo_path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-no.png",
+      "path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-no.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-no.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-no.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/assets.json",
+      "media_type": "image/png",
+      "width_px": 220,
+      "height_px": 199,
+      "transparent_alpha": false,
+      "sha256": "828a7d0c3efc4c069a46c496d3c8466d1a9f7dc3f4e9e94a66dfba43d6f9ea2f",
+      "source_filenames": [
+        "Inclusive AAC Communication Icon Sheet.png"
+      ],
+      "source_archive_member": "older_aac/Inclusive AAC Communication Icon Sheet.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "0437ae8ecb1f2e12ef92b37f0360082a7d6f045f2ac4cd808b5c40a3c6c38d59",
+      "source_crop_box_px": [
+        1034,
+        498,
+        1254,
+        697
+      ],
+      "source": "Original sheet preserved byte-for-byte; rectangular crop of symbol without text; no recolouring, masking or regeneration",
+      "original_generation_date": null,
+      "original_generation_date_range": "September 2026 (prior recovery report; exact date unverified)",
+      "original_prompt_status": "Targeted history search found prior recovery note, not original prompt; intent based on explicit printed labels",
+      "classification": [
+        "AAC",
+        "Easy Read",
+        "zine",
+        "self-advocacy"
+      ],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128 px visual preview; retain text label; learner validation pending",
+      "safeguarding": "Never infer consent from symbol alone; respect stop, no, withdrawal, privacy and chosen name; check actual intent.",
+      "url_status": "prospective, not live"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-izc-h06-i-am-not-sure",
+      "id_authority": "Package-local provisional ID; canonical binding pending",
+      "collection_id": "EL-INCLUSIVE-ZINE-COMMUNICATION-RAINBOW-HISTORICAL-06",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-dark-outline-rainbow-ring-gradient-background",
+      "topic": "zine-communication-and-self-advocacy",
+      "subtopic": "i-am-not-sure",
+      "primary_concept": "I am not sure",
+      "plain_language_label": "I am not sure",
+      "title": "I am not sure",
+      "alt_text": "A person next to a thought bubble with a question mark.",
+      "description": "A person next to a thought bubble with a question mark.",
+      "keywords": [
+        "unsure",
+        "question",
+        "uncertainty",
+        "AAC",
+        "Easy Read",
+        "EduLinked",
+        "rainbow ring"
+      ],
+      "synonyms": [
+        "I am not sure"
+      ],
+      "communication_function": "express uncertainty",
+      "canonical_filename": "el-izc-h06-i-am-not-sure.png",
+      "repo_path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-i-am-not-sure.png",
+      "path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-i-am-not-sure.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-i-am-not-sure.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-i-am-not-sure.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/assets.json",
+      "media_type": "image/png",
+      "width_px": 218,
+      "height_px": 199,
+      "transparent_alpha": false,
+      "sha256": "b78e969e00da415f020fee89c5b209c94e767663ae9e69cf5527522a9683e3f1",
+      "source_filenames": [
+        "Inclusive AAC Communication Icon Sheet.png"
+      ],
+      "source_archive_member": "older_aac/Inclusive AAC Communication Icon Sheet.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "0437ae8ecb1f2e12ef92b37f0360082a7d6f045f2ac4cd808b5c40a3c6c38d59",
+      "source_crop_box_px": [
+        1293,
+        498,
+        1511,
+        697
+      ],
+      "source": "Original sheet preserved byte-for-byte; rectangular crop of symbol without text; no recolouring, masking or regeneration",
+      "original_generation_date": null,
+      "original_generation_date_range": "September 2026 (prior recovery report; exact date unverified)",
+      "original_prompt_status": "Targeted history search found prior recovery note, not original prompt; intent based on explicit printed labels",
+      "classification": [
+        "AAC",
+        "Easy Read",
+        "zine",
+        "self-advocacy"
+      ],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128 px visual preview; retain text label; learner validation pending",
+      "safeguarding": "Never infer consent from symbol alone; respect stop, no, withdrawal, privacy and chosen name; check actual intent.",
+      "url_status": "prospective, not live"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-izc-h06-keep-this-private",
+      "id_authority": "Package-local provisional ID; canonical binding pending",
+      "collection_id": "EL-INCLUSIVE-ZINE-COMMUNICATION-RAINBOW-HISTORICAL-06",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-dark-outline-rainbow-ring-gradient-background",
+      "topic": "zine-communication-and-self-advocacy",
+      "subtopic": "keep-this-private",
+      "primary_concept": "Keep this private",
+      "plain_language_label": "Keep this private",
+      "title": "Keep this private",
+      "alt_text": "A purple padlock with a dark keyhole.",
+      "description": "A purple padlock with a dark keyhole.",
+      "keywords": [
+        "private",
+        "privacy",
+        "confidentiality",
+        "consent",
+        "AAC",
+        "Easy Read",
+        "EduLinked",
+        "rainbow ring"
+      ],
+      "synonyms": [
+        "Keep this private"
+      ],
+      "communication_function": "request privacy",
+      "canonical_filename": "el-izc-h06-keep-this-private.png",
+      "repo_path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-keep-this-private.png",
+      "path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-keep-this-private.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-keep-this-private.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-keep-this-private.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/assets.json",
+      "media_type": "image/png",
+      "width_px": 217,
+      "height_px": 198,
+      "transparent_alpha": false,
+      "sha256": "88711d15b025c2c192f72b77a659e9f790cb9efce3f18bf55ed0c67da9ebf6c1",
+      "source_filenames": [
+        "Inclusive AAC Communication Icon Sheet.png"
+      ],
+      "source_archive_member": "older_aac/Inclusive AAC Communication Icon Sheet.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "0437ae8ecb1f2e12ef92b37f0360082a7d6f045f2ac4cd808b5c40a3c6c38d59",
+      "source_crop_box_px": [
+        22,
+        736,
+        239,
+        934
+      ],
+      "source": "Original sheet preserved byte-for-byte; rectangular crop of symbol without text; no recolouring, masking or regeneration",
+      "original_generation_date": null,
+      "original_generation_date_range": "September 2026 (prior recovery report; exact date unverified)",
+      "original_prompt_status": "Targeted history search found prior recovery note, not original prompt; intent based on explicit printed labels",
+      "classification": [
+        "AAC",
+        "Easy Read",
+        "zine",
+        "self-advocacy"
+      ],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128 px visual preview; retain text label; learner validation pending",
+      "safeguarding": "Never infer consent from symbol alone; respect stop, no, withdrawal, privacy and chosen name; check actual intent.",
+      "url_status": "prospective, not live"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-izc-h06-ask-for-help",
+      "id_authority": "Package-local provisional ID; canonical binding pending",
+      "collection_id": "EL-INCLUSIVE-ZINE-COMMUNICATION-RAINBOW-HISTORICAL-06",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-dark-outline-rainbow-ring-gradient-background",
+      "topic": "zine-communication-and-self-advocacy",
+      "subtopic": "ask-for-help",
+      "primary_concept": "Ask for help",
+      "plain_language_label": "Ask for help",
+      "title": "Ask for help",
+      "alt_text": "Two people, one reaching an arm toward the other.",
+      "description": "Two people, one reaching an arm toward the other.",
+      "keywords": [
+        "help",
+        "support",
+        "assistance",
+        "AAC",
+        "Easy Read",
+        "EduLinked",
+        "rainbow ring"
+      ],
+      "synonyms": [
+        "Ask for help"
+      ],
+      "communication_function": "request support",
+      "canonical_filename": "el-izc-h06-ask-for-help.png",
+      "repo_path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-ask-for-help.png",
+      "path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-ask-for-help.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-ask-for-help.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-ask-for-help.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/assets.json",
+      "media_type": "image/png",
+      "width_px": 220,
+      "height_px": 198,
+      "transparent_alpha": false,
+      "sha256": "1f309e5d7554dc8fb1407a91bdba3e69557964c6537e6addf5e336d7f660aa23",
+      "source_filenames": [
+        "Inclusive AAC Communication Icon Sheet.png"
+      ],
+      "source_archive_member": "older_aac/Inclusive AAC Communication Icon Sheet.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "0437ae8ecb1f2e12ef92b37f0360082a7d6f045f2ac4cd808b5c40a3c6c38d59",
+      "source_crop_box_px": [
+        272,
+        736,
+        492,
+        934
+      ],
+      "source": "Original sheet preserved byte-for-byte; rectangular crop of symbol without text; no recolouring, masking or regeneration",
+      "original_generation_date": null,
+      "original_generation_date_range": "September 2026 (prior recovery report; exact date unverified)",
+      "original_prompt_status": "Targeted history search found prior recovery note, not original prompt; intent based on explicit printed labels",
+      "classification": [
+        "AAC",
+        "Easy Read",
+        "zine",
+        "self-advocacy"
+      ],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128 px visual preview; retain text label; learner validation pending",
+      "safeguarding": "Never infer consent from symbol alone; respect stop, no, withdrawal, privacy and chosen name; check actual intent.",
+      "url_status": "prospective, not live"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-izc-h06-this-helped",
+      "id_authority": "Package-local provisional ID; canonical binding pending",
+      "collection_id": "EL-INCLUSIVE-ZINE-COMMUNICATION-RAINBOW-HISTORICAL-06",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-dark-outline-rainbow-ring-gradient-background",
+      "topic": "zine-communication-and-self-advocacy",
+      "subtopic": "this-helped",
+      "primary_concept": "This helped",
+      "plain_language_label": "This helped",
+      "title": "This helped",
+      "alt_text": "A list with blue and green dots and dark lines.",
+      "description": "A list with blue and green dots and dark lines.",
+      "keywords": [
+        "helped",
+        "useful",
+        "feedback",
+        "AAC",
+        "Easy Read",
+        "EduLinked",
+        "rainbow ring"
+      ],
+      "synonyms": [
+        "This helped"
+      ],
+      "communication_function": "give positive feedback",
+      "canonical_filename": "el-izc-h06-this-helped.png",
+      "repo_path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-this-helped.png",
+      "path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-this-helped.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-this-helped.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-this-helped.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/assets.json",
+      "media_type": "image/png",
+      "width_px": 218,
+      "height_px": 198,
+      "transparent_alpha": false,
+      "sha256": "a1cf975d27a4a9a44699f17ec50a26d4610d6649a0a67638db3fa48ff0410c6d",
+      "source_filenames": [
+        "Inclusive AAC Communication Icon Sheet.png"
+      ],
+      "source_archive_member": "older_aac/Inclusive AAC Communication Icon Sheet.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "0437ae8ecb1f2e12ef92b37f0360082a7d6f045f2ac4cd808b5c40a3c6c38d59",
+      "source_crop_box_px": [
+        526,
+        736,
+        744,
+        934
+      ],
+      "source": "Original sheet preserved byte-for-byte; rectangular crop of symbol without text; no recolouring, masking or regeneration",
+      "original_generation_date": null,
+      "original_generation_date_range": "September 2026 (prior recovery report; exact date unverified)",
+      "original_prompt_status": "Targeted history search found prior recovery note, not original prompt; intent based on explicit printed labels",
+      "classification": [
+        "AAC",
+        "Easy Read",
+        "zine",
+        "self-advocacy"
+      ],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128 px visual preview; retain text label; learner validation pending",
+      "safeguarding": "Never infer consent from symbol alone; respect stop, no, withdrawal, privacy and chosen name; check actual intent.",
+      "url_status": "prospective, not live"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-izc-h06-this-did-not-help",
+      "id_authority": "Package-local provisional ID; canonical binding pending",
+      "collection_id": "EL-INCLUSIVE-ZINE-COMMUNICATION-RAINBOW-HISTORICAL-06",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-dark-outline-rainbow-ring-gradient-background",
+      "topic": "zine-communication-and-self-advocacy",
+      "subtopic": "this-did-not-help",
+      "primary_concept": "This did not help",
+      "plain_language_label": "This did not help",
+      "title": "This did not help",
+      "alt_text": "A list with coloured dots and a red cross.",
+      "description": "A list with coloured dots and a red cross.",
+      "keywords": [
+        "not helpful",
+        "feedback",
+        "change support",
+        "AAC",
+        "Easy Read",
+        "EduLinked",
+        "rainbow ring"
+      ],
+      "synonyms": [
+        "This did not help"
+      ],
+      "communication_function": "give negative feedback",
+      "canonical_filename": "el-izc-h06-this-did-not-help.png",
+      "repo_path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-this-did-not-help.png",
+      "path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-this-did-not-help.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-this-did-not-help.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-this-did-not-help.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/assets.json",
+      "media_type": "image/png",
+      "width_px": 220,
+      "height_px": 198,
+      "transparent_alpha": false,
+      "sha256": "7973c393d6dcd052965157227dfa07419532dbb567af1a5468b5ae74e1faf32f",
+      "source_filenames": [
+        "Inclusive AAC Communication Icon Sheet.png"
+      ],
+      "source_archive_member": "older_aac/Inclusive AAC Communication Icon Sheet.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "0437ae8ecb1f2e12ef92b37f0360082a7d6f045f2ac4cd808b5c40a3c6c38d59",
+      "source_crop_box_px": [
+        780,
+        736,
+        1000,
+        934
+      ],
+      "source": "Original sheet preserved byte-for-byte; rectangular crop of symbol without text; no recolouring, masking or regeneration",
+      "original_generation_date": null,
+      "original_generation_date_range": "September 2026 (prior recovery report; exact date unverified)",
+      "original_prompt_status": "Targeted history search found prior recovery note, not original prompt; intent based on explicit printed labels",
+      "classification": [
+        "AAC",
+        "Easy Read",
+        "zine",
+        "self-advocacy"
+      ],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128 px visual preview; retain text label; learner validation pending",
+      "safeguarding": "Never infer consent from symbol alone; respect stop, no, withdrawal, privacy and chosen name; check actual intent.",
+      "url_status": "prospective, not live"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-izc-h06-my-story",
+      "id_authority": "Package-local provisional ID; canonical binding pending",
+      "collection_id": "EL-INCLUSIVE-ZINE-COMMUNICATION-RAINBOW-HISTORICAL-06",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-dark-outline-rainbow-ring-gradient-background",
+      "topic": "zine-communication-and-self-advocacy",
+      "subtopic": "my-story",
+      "primary_concept": "My story",
+      "plain_language_label": "My story",
+      "title": "My story",
+      "alt_text": "A blue person symbol with a pink heart on the chest.",
+      "description": "A blue person symbol with a pink heart on the chest.",
+      "keywords": [
+        "story",
+        "identity",
+        "personal narrative",
+        "AAC",
+        "Easy Read",
+        "EduLinked",
+        "rainbow ring"
+      ],
+      "synonyms": [
+        "My story"
+      ],
+      "communication_function": "express identity or narrative",
+      "canonical_filename": "el-izc-h06-my-story.png",
+      "repo_path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-my-story.png",
+      "path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-my-story.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-my-story.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-my-story.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/assets.json",
+      "media_type": "image/png",
+      "width_px": 220,
+      "height_px": 198,
+      "transparent_alpha": false,
+      "sha256": "66654fcb05ba9e4d27472526e80ea24ad120a6030cddefa12e63d14892197f15",
+      "source_filenames": [
+        "Inclusive AAC Communication Icon Sheet.png"
+      ],
+      "source_archive_member": "older_aac/Inclusive AAC Communication Icon Sheet.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "0437ae8ecb1f2e12ef92b37f0360082a7d6f045f2ac4cd808b5c40a3c6c38d59",
+      "source_crop_box_px": [
+        1034,
+        736,
+        1254,
+        934
+      ],
+      "source": "Original sheet preserved byte-for-byte; rectangular crop of symbol without text; no recolouring, masking or regeneration",
+      "original_generation_date": null,
+      "original_generation_date_range": "September 2026 (prior recovery report; exact date unverified)",
+      "original_prompt_status": "Targeted history search found prior recovery note, not original prompt; intent based on explicit printed labels",
+      "classification": [
+        "AAC",
+        "Easy Read",
+        "zine",
+        "self-advocacy"
+      ],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128 px visual preview; retain text label; learner validation pending",
+      "safeguarding": "Never infer consent from symbol alone; respect stop, no, withdrawal, privacy and chosen name; check actual intent.",
+      "url_status": "prospective, not live"
+    },
+    {
+      "evidence_refs": [
+        {
+          "id": "MR3-CONVERSATION-SEED-ACCESSIBLE-LEARNING-RESOURCE-ARCHITECTURE-2026-07",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/annotated-bibliographies/raw/conversation-research-seed-accessible-learning-resource-architecture-2026-07.md",
+          "role": "candidate research seed with verified external sources; not validation of these symbols"
+        },
+        {
+          "id": "MR3-RD-MULTIMODAL-COMMUNICATION-001",
+          "url": "https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/12da96624915251e12a003ec4a54ff75848f9a90/research-discovery/requests/accessible-communication-multimodal.json",
+          "role": "research request, not result"
+        }
+      ],
+      "accessibility_requirements_refs": [
+        "https://github.com/EduLinked-Systems/Open-source-aac/blob/47209152768c8d91ca67aad380472226b3b8cbf9/aac-seo/ACCESSIBILITY-METADATA.md",
+        "https://www.w3.org/TR/WCAG22/",
+        "https://www.w3.org/TR/coga-usable/"
+      ],
+      "licence": "CC-BY-NC-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "attribution": "EduLinked Pty Ltd",
+      "copyright_holder": "EduLinked Pty Ltd (attribution designated for collection; copyright subsistence not independently established)",
+      "language": "en-AU",
+      "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies to rights EduLinked controls. Publication approval and repository compatibility remain pending.",
+      "id": "el-izc-h06-my-name-chosen-name",
+      "id_authority": "Package-local provisional ID; canonical binding pending",
+      "collection_id": "EL-INCLUSIVE-ZINE-COMMUNICATION-RAINBOW-HISTORICAL-06",
+      "version": "historical-unversioned",
+      "style": "illustrated-colour-dark-outline-rainbow-ring-gradient-background",
+      "topic": "zine-communication-and-self-advocacy",
+      "subtopic": "my-name-chosen-name",
+      "primary_concept": "My name / chosen name",
+      "plain_language_label": "My name / chosen name",
+      "title": "My name / chosen name",
+      "alt_text": "A person wearing a name badge.",
+      "description": "A person wearing a name badge.",
+      "keywords": [
+        "name",
+        "chosen name",
+        "identity",
+        "introduce",
+        "AAC",
+        "Easy Read",
+        "EduLinked",
+        "rainbow ring"
+      ],
+      "synonyms": [
+        "My name / chosen name"
+      ],
+      "communication_function": "express identity",
+      "canonical_filename": "el-izc-h06-my-name-chosen-name.png",
+      "repo_path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-my-name-chosen-name.png",
+      "path": "collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-my-name-chosen-name.png",
+      "image_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-my-name-chosen-name.png",
+      "canonical_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/images/el-izc-h06-my-name-chosen-name.png",
+      "metadata_url": "https://raw.githubusercontent.com/EduLinked-Systems/Open-source-aac/main/collections/illustrated-aac/historical/inclusive-zine-communication-06/assets.json",
+      "media_type": "image/png",
+      "width_px": 218,
+      "height_px": 198,
+      "transparent_alpha": false,
+      "sha256": "b3e132bd4935cc1918eead62ef3266d4d667f62232c2a8d19aca5386295db64f",
+      "source_filenames": [
+        "Inclusive AAC Communication Icon Sheet.png"
+      ],
+      "source_archive_member": "older_aac/Inclusive AAC Communication Icon Sheet.png",
+      "source_archive_date": "2026-12-18",
+      "source_archive_sha256": "2073dc32e6e292912f44aa0a5c691f76ccba22b6aa970dcd23157604a066bc4e",
+      "source_sheet_sha256": "0437ae8ecb1f2e12ef92b37f0360082a7d6f045f2ac4cd808b5c40a3c6c38d59",
+      "source_crop_box_px": [
+        1293,
+        736,
+        1511,
+        934
+      ],
+      "source": "Original sheet preserved byte-for-byte; rectangular crop of symbol without text; no recolouring, masking or regeneration",
+      "original_generation_date": null,
+      "original_generation_date_range": "September 2026 (prior recovery report; exact date unverified)",
+      "original_prompt_status": "Targeted history search found prior recovery note, not original prompt; intent based on explicit printed labels",
+      "classification": [
+        "AAC",
+        "Easy Read",
+        "zine",
+        "self-advocacy"
+      ],
+      "release_status": "review-only; collection non-commercial authority confirmed; publication pending",
+      "retrieval_status": "staged_not_uploaded",
+      "accessibility_review": "64/128 px visual preview; retain text label; learner validation pending",
+      "safeguarding": "Never infer consent from symbol alone; respect stop, no, withdrawal, privacy and chosen name; check actual intent.",
+      "url_status": "prospective, not live"
+    }
+  ]
+}

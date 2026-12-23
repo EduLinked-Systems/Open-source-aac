@@ -1,0 +1,30 @@
+{
+  "package_id": "EL-EASY-READ-DOCUMENT-COMPARISON-HISTORICAL-19",
+  "title": "Easy Read document comparison",
+  "created_date": "2026-12-19",
+  "status": "review-only",
+  "asset_count": 2,
+  "repository": "https://github.com/EduLinked-Systems/Open-source-aac",
+  "collection_path": "collections/illustrated-aac/historical/easy-read-document-comparison-19",
+  "source_file_ids": [
+    "file_0000000083c4820bb9e14d54473a5b18",
+    "file_000000007fcc820b817e6117345e82e6"
+  ],
+  "provisional_asset_ids": [
+    "historical-19-original-page-comparison",
+    "historical-19-document-layout-comparison"
+  ],
+  "gates_pending": [
+    "repository integration and applicable third-party rights; conditional publication authority received",
+    "semantic and learner validation",
+    "canonical IDs",
+    "asset-specific MR3 binding",
+    "visual duplicate review",
+    "original prompt verification"
+  ],
+  "suggested_commit_message": "Add historical Easy Read document comparison illustrations (batch 19)",
+  "catalogue_snapshot": "52e26c36322b8376b6501a984748c4ab6c1c4e5a",
+  "licence": "CC-BY-NC-4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies only to rights EduLinked controls. Conditional publication authorisation received; repository integration and applicable third-party rights remain unverified."
+}

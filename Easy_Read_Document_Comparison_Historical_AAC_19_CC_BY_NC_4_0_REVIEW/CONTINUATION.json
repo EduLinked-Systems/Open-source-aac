@@ -1,0 +1,63 @@
+{
+  "completed_august_october_source_members": [
+    "older_aac/bb-aac-015-supplier-agreement-centered-transparent.png",
+    "older_aac/bb-aac-017-business-setup-checklist-centered-transparent.png",
+    "older_aac/Rainbow Business Compliance Icon Set.png",
+    "older_aac/Rainbow Outline Business Icon Set.png",
+    "older_aac/AAC Communication Icons Grid.png",
+    "older_aac/EduLinked Communication Access Cards.png",
+    "older_aac/Inclusive AAC Communication Icon Sheet.png",
+    "older_aac/Amplify Youth AAC Icon Gallery.png",
+    "older_aac/Amplify Youth AAC Icon Set.png",
+    "older_aac/AAC Pictogram Icon Grid.png",
+    "older_aac/AAC Zine and Consent Icon Set.png",
+    "older_aac/Auslan Icon Set Resource Sheet.png",
+    "older_aac/business-bytes-original-aac-contact-sheet.png"
+  ],
+  "remaining_originals_in_recovery_zip": 0,
+  "catalogue_url": "https://github.com/EduLinked-Systems/Open-source-aac/blob/main/aac-seo/catalog.json",
+  "catalogue_blob_sha": "52e26c36322b8376b6501a984748c4ab6c1c4e5a",
+  "catalogue_source_tree_sha": "eaf5e394d1b6516e02bce313d5ee9df9487544d8",
+  "catalogue_asset_count": 247,
+  "supplemental_count": 2,
+  "cumulative_additional_cards": 8,
+  "package_id": "EL-EASY-READ-DOCUMENT-COMPARISON-HISTORICAL-19",
+  "date": "2026-12-19",
+  "status": "verified ZIP; review-only",
+  "previous_package": "EL-INDEPENDENT-DRAFT-REVISION-HISTORICAL-18",
+  "source": "ChatGPT Library",
+  "selected_original_count": 2,
+  "source_file_ids": [
+    "file_0000000083c4820bb9e14d54473a5b18",
+    "file_000000007fcc820b817e6117345e82e6"
+  ],
+  "source_members": [
+    "Comparing Original and Easy Read Pages.png",
+    "Comparing Two Document Layouts.png"
+  ],
+  "source_hashes": [
+    "d5d75a34f48d7fe2aa0ce1579644af6e56e4768ebf5d96ae419ad4afe97a827d",
+    "fb01f3eab10914cd0dee3950ecbcbfa77463db9898c274cee8044ae99c437f4a"
+  ],
+  "asset_ids": [
+    "historical-19-original-page-comparison",
+    "historical-19-document-layout-comparison"
+  ],
+  "derived_asset_count": 2,
+  "cumulative_packages": 19,
+  "cumulative_individual_assets": 155,
+  "rights": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies only to rights EduLinked controls. Conditional publication authorisation received; repository integration and applicable third-party rights remain unverified.",
+  "external_mutations": false,
+  "actions_dispatches": 0,
+  "regeneration": 0,
+  "excluded": [
+    {
+      "file": "Earlier communication-choice and missing-date variants",
+      "reason": "deferred for semantic overlap review per batch 18 receipt"
+    }
+  ],
+  "next_action": "Retain this repaired collection as batch 19. Do not repeat completed recovery. Package 01 remains first in publication queue; no upload confirmed.",
+  "licence": "CC-BY-NC-4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "licence_status": "User-authorised collection-level non-commercial licensing (18 December 2026; reaffirmed in bulk correction); applies only to rights EduLinked controls. Conditional publication authorisation received; repository integration and applicable third-party rights remain unverified."
+}

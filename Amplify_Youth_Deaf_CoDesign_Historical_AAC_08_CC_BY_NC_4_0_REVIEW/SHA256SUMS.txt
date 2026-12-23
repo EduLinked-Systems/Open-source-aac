@@ -1,0 +1,21 @@
+1cfb36424331a5b55eebecb6cfb1716b2d4fb5829c0147bb6f73349d43e31942  CONTINUATION.json
+855d188050b3ada832ce089c0781e67f57f37626801c9fc84e7026bdc146e3d1  README.md
+41601dcda01fa4170abd90df4caf000c037c517c873a534e94fe69e73ecef24a  repository-upload/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/LICENSE.md
+c072027c896256f76afb2e26fa0048a07664d7a5a31e9f461178fd3ad7737be3  repository-upload/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/assets.json
+c81c04be9fd037c98b4df8f7a28939856bee855b66c745f158dd4033dad01320  repository-upload/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-access-support-deaf-authority-historical-08.png
+4680a7db93a5dcb7df33cbca6b45356b05fb8995970c0f02b141883f49c37e50  repository-upload/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-auslan-interpreting-historical-08.png
+8399e0d55483d4a19cfdfa77f6ed4db5641b49b9ab50fc15ccd1b1cdb0d2f1da  repository-upload/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-deaf-creative-story-development-historical-08.png
+254332fa8e7d3da70288f3fe3c87100ff9dbed5167b4a00fcad7ac17e2a64609  repository-upload/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-deaf-project-leadership-historical-08.png
+d68d6f65f26139ebbac5a8da1fcd18da7324307da64961757ea7e02ac1801370  repository-upload/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-deaf-review-reflection-showcase-historical-08.png
+28f0bfae6054cb4c7027fe5417195523822cc3dee484e7f96a52ea44d55d7245  repository-upload/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-deaf-teaching-facilitation-historical-08.png
+b87ff7404e30268de64183d6bbc1bfc5c29e66aa32ecea2b50ef371ebb51734d  repository-upload/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-funding-sponsorship-request-historical-08.png
+35d7a33e0d49ee9b397a098d3bfc2250db84635419336fb2e6e9f96ce7951a54  repository-upload/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-human-review-required-historical-08.png
+6e82a17e6b378b90dfb32085ae8fd16fb3c91a03f6607d3a70df75ef5be9c9c2  repository-upload/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-paid-co-design-historical-08.png
+e9f927f7b9fee717d2a8484aad1949c0fc581fe5ede113e82d6fff4ee7f25ca8  repository-upload/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-prevent-double-funding-historical-08.png
+9c7046adb3df14b136e76ad491294871b129688871ba817db78aec8da3f05436  repository-upload/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-scalable-work-package-historical-08.png
+cb7be230da16385b2fbf399f8cffcd7598b26e2d67d315fff04ff61be12a4b86  repository-upload/collections/illustrated-aac/historical/amplify-youth-deaf-co-design-08/images/el-ay-separate-funding-streams-historical-08.png
+e582a2718e37c21fbc74c54f4d80b367eecbf879538150dd92f70bc98f625751  review/QA.md
+7efc7f15ec124e2ff9c9cec28e3ae3232904aada0666ebb7f7eae38c182a4824  review/asset.schema.json
+79bcf487834e70c3934eee57329420134821c709c25d09440a9dadc52a0cf9fd  review/catalog-delta.csv
+694b10599851718d891a06a9db59eddc399d5c28c47b2fb89ff16f683fab824c  review/originals/Amplify Youth AAC Icon Set.png
+8b442939cd3164a1c785690f3a74c9ec88d3576c1350bf8a0ee4ecb788f118aa  review/size-check.png
